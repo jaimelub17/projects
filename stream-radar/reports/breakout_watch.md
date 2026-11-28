@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-11-28T16` (UTC). History: 216 snapshots spanning 1407h.
-Reference windows: short = `2026-11-28T07`, day = `2026-11-27T13`.
+Generated from snapshot `2026-11-28T23` (UTC). History: 217 snapshots spanning 1414h.
+Reference windows: short = `2026-11-28T16`, day = `2026-11-27T22`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Rocket League | +9.32 | 30 | 13,203 | +817% | +585% | 92 | -5% | 0.6589 | IGNITION:peereira7 |
-| 2 | Path of Exile 2 | +7.69 | 34 | 11,149 | +424% | +91% | 99 | +130% | 0.2346 | IGNITION:fubgun,rakin |
-| 3 | Rainbow Six Siege | +6.62 | 40 | 8,609 | +510% | +81% | 98 | +4% | 0.2974 | IGNITION:itsspoit,rainbow6 |
-| 4 | Knight Online | +6.52 | 54 | 6,935 | +193% | +84% | 87 | +107% | 0.261 | IGNITION:yaheljr,levo |
-| 5 | Phantom Blade Zero | +5.82 | 55 | 6,365 | +443% | +106% | 100 | +2% | 0.3133 | IGNITION:singsing |
-| 6 | Hearthstone | +5.76 | 28 | 14,978 | +154% | +132% | 97 | +52% | 0.3811 | IGNITION:qq7925168,rdulive |
-| 7 | EA Sports FC 27 | +5.72 | 21 | 20,139 | +362% | +69% | 96 | -3% | 0.2231 | IGNITION:dannyaarons,auziomf |
-| 8 | ELDEN RING | +5.54 | 58 | 5,896 | +318% | +135% | 100 | +0% | 0.3948 | IGNITION:c_a_k_e |
-| 9 | Delta Force | +5.27 | 20 | 21,775 | +982% | +56% | 98 | +0% | 0.2113 |  |
-| 10 | Rust | +4.62 | 45 | 8,105 | +520% | +82% | 99 | +1% | 0.1684 |  |
-| 11 | Star Citizen | +4.61 | 60 | 5,771 | +141% | +59% | 100 | +4% | 0.349 | IGNITION:knebeltv,arkvenger_tv |
-| 12 | Escape from Tarkov | +4.58 | 16 | 25,978 | +268% | +269% | 100 | +3% | 0.1471 |  |
-| 13 | Street Fighter 6 | +4.49 | 70 | 4,759 | +90% | +121% | 99 | +2% | 0.3459 | IGNITION:qttsix,liang_0714 |
-| 14 | War Thunder | +4.30 | 33 | 11,116 | - | - | 100 | - | 0.5718 | ENTRY IGNITION:warthunder_esports,warthunder_esports_ru |
-| 15 | GeoGuessr | +4.25 | 25 | 16,883 | - | - | 38 | - | 0.412 | ENTRY IGNITION:bastighg,rumathra |
+| 1 | Call of Duty: Modern Warfare 4 | +5.35 | 27 | 11,241 | +247% | +64% | 95 | -5% | 0.2797 | IGNITION:zoomaa,methodz |
+| 2 | Slay the Spire II | +4.15 | 66 | 3,783 | - | +45% | 88 | - | 0.3836 | ENTRY IGNITION:rtgame |
+| 3 | nanos world | +4.11 | 28 | 14,014 | - | +33% | 100 | - | 0.3497 | ENTRY IGNITION:onlyjson,xrick75 |
+| 4 | I'm Only Sleeping | +4.05 | 49 | 5,020 | +61% | +14% | 99 | +0% | 0.5181 | IGNITION:leva2k,misolo3 |
+| 5 | The Legend of Zelda: Ocarina of Time | +3.73 | 23 | 14,868 | +87% | +33% | 96 | -4% | 0.2764 | IGNITION:knekro,zfg1 |
+| 6 | R.E.P.O. | +3.33 | 67 | 3,128 | - | - | 90 | - | 0.39 | ENTRY IGNITION:niekbeats |
+| 7 | Where Winds Meet | +3.26 | 76 | 3,464 | - | +15% | 68 | - | 0.7665 | ENTRY IGNITION:kanonxo |
+| 8 | The Isle | +3.25 | 33 | 10,672 | - | - | 99 | - | 0.8683 | ENTRY IGNITION:hutchmf |
+| 9 | Wonderhop | +3.25 | 47 | 6,175 | - | - | 2 | - | 0.8005 | ENTRY IGNITION:therealmarzaa |
+| 10 | Haishin | +3.25 | 87 | 2,972 | - | - | 1 | - | 1.0 | ENTRY IGNITION:kingwoolz |
+| 11 | Abiotic Factor | +3.25 | 74 | 3,539 | - | - | 20 | - | 0.9845 | ENTRY IGNITION:limealicious |
+| 12 | Fat Goblins | +3.25 | 77 | 3,393 | - | - | 1 | - | 1.0 | ENTRY IGNITION:moonmoon |
+| 13 | Portal 2 | +3.25 | 94 | 2,746 | - | - | 13 | - | 0.969 | ENTRY IGNITION:barbarousking |
+| 14 | DDTank | +3.25 | 84 | 3,029 | - | - | 16 | - | 0.7834 | ENTRY IGNITION:skipnho |
+| 15 | Cyberpunk 2077 | +3.14 | 53 | 5,293 | - | +8% | 96 | - | 0.6448 | ENTRY IGNITION:zentreya |
 
 ## Ignition alerts
 
@@ -30,31 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Rocket League | peereira7 | 235,604 | 8,699 | 66% | 30 |
-| War Thunder | warthunder_esports | 30,042 | 6,356 | 57% | 33 |
-| THE FINALS | thefinals | 5,666 | 5,666 | 66% | 47 |
-| osu! | osulive | 5,430 | 5,091 | 58% | 44 |
-| Pokémon Champions | pokemon | 37,799 | 4,715 | 53% | 43 |
-| SHRED A BILLION | alexelcapo | 6,424 | 4,692 | 98% | 61 |
-| Fatal Fury: City of the Wolves | naru0419045 | 5,979 | 4,558 | 64% | 51 |
-| The Legend of Zelda: Ocarina of Time | forsen | 8,752 | 4,339 | 55% | 46 |
-| Zombies Aren't Real | godjj | 3,588 | 3,445 | 97% | 82 |
-| Oh Deer | sleduck | 4,242 | 3,347 | 67% | 69 |
+| ELDEN RING | krokoboss | 20,057 | 9,464 | 70% | 29 |
+| The Isle | hutchmf | 19,352 | 9,267 | 87% | 33 |
+| Playrooms | locklear | 6,582 | 5,508 | 94% | 52 |
+| Wonderhop | therealmarzaa | 8,456 | 4,943 | 80% | 47 |
+| Queen's Domain | baitybait | 6,412 | 3,990 | 83% | 56 |
+| Abiotic Factor | limealicious | 4,445 | 3,484 | 98% | 74 |
+| Cyberpunk 2077 | zentreya | 5,347 | 3,413 | 64% | 53 |
+| Fat Goblins | moonmoon | 13,202 | 3,393 | 100% | 77 |
+| War Thunder | warthunder_esports | 30,042 | 3,356 | 55% | 46 |
+| Haishin | kingwoolz | 3,529 | 2,972 | 100% | 87 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 0.782 | Escape from Tarkov | 25,978 | 33,228 |
-| 0.779 | Marvel Rivals | 50,304 | 64,614 |
-| 0.538 | THE FINALS | 8,640 | 16,045 |
-| 0.5 | Rocket League | 13,203 | 26,382 |
-| 0.368 | Grand Theft Auto V | 34,077 | 92,478 |
-| 0.045 | Phantom Blade Zero | 6,365 | 140,564 |
-| 0.043 | Apex Legends | 10,462 | 244,203 |
-| 0.038 | Counter-Strike | 46,358 | 1,206,781 |
-| 0.025 | Red Dead Redemption II | 2,017 | 79,848 |
-| 0.006 | PUBG: BATTLEGROUNDS | 4,385 | 748,430 |
+| 0.495 | ELDEN RING | 13,548 | 27,374 |
+| 0.464 | Rainbow Six Siege | 31,669 | 68,280 |
+| 0.393 | Marvel Rivals | 25,362 | 64,614 |
+| 0.298 | Dead by Daylight | 17,660 | 59,199 |
+| 0.289 | Escape from Tarkov | 9,594 | 33,228 |
+| 0.028 | Slay the Spire II | 3,783 | 133,054 |
+| 0.028 | Counter-Strike | 33,575 | 1,206,781 |
+| 0.027 | Delta Force | 2,698 | 98,526 |
+| 0.024 | Phantom Blade Zero | 3,404 | 140,564 |
+| 0.008 | PUBG: BATTLEGROUNDS | 6,223 | 748,430 |
 
 ---
 
