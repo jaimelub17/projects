@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-11-29T07` (UTC). History: 218 snapshots spanning 1422h.
-Reference windows: short = `2026-11-28T23`, day = `2026-11-28T07`.
+Generated from snapshot `2026-11-29T16` (UTC). History: 219 snapshots spanning 1431h.
+Reference windows: short = `2026-11-29T07`, day = `2026-11-28T16`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Street Fighter 6 | +4.42 | 34 | 6,235 | +127% | +149% | 96 | +2% | 0.2818 | IGNITION:liang_0714 |
-| 2 | Moon Sweepers | +4.37 | 43 | 4,142 | - | +200% | 68 | - | 0.6251 | ENTRY |
-| 3 | Azur Promilia | +3.67 | 28 | 7,689 | - | +81% | 100 | - | 0.5413 | ENTRY IGNITION:zrush |
-| 4 | World of Tanks | +3.51 | 22 | 11,203 | +118% | +2% | 93 | -2% | 0.5635 | IGNITION:worldoftanks,dakillzor |
-| 5 | The Legend of Zelda: Ocarina of Time | +3.25 | 56 | 3,641 | - | - | 32 | - | 0.9525 | ENTRY IGNITION:majinphil |
-| 6 | Unpacking | +3.25 | 78 | 1,555 | - | - | 2 | - | 0.9994 | ENTRY IGNITION:gronkhtv |
-| 7 | No Asteroids | +3.25 | 36 | 4,953 | - | - | 43 | - | 0.4835 | ENTRY IGNITION:disguisedtoast |
-| 8 | Halo Infinite | +2.25 | 8 | 35,964 | - | - | 80 | - | 0.9534 | ENTRY |
-| 9 | just volleyball | +2.25 | 77 | 1,631 | - | - | 20 | - | 0.9209 | ENTRY |
-| 10 | X-Men vs. Street Fighter | +2.25 | 66 | 2,114 | - | - | 1 | - | 1.0 | ENTRY |
-| 11 | Uncosy | +2.25 | 71 | 1,876 | - | - | 1 | - | 1.0 | ENTRY |
-| 12 | Super Mario Maker 2 | +2.25 | 74 | 1,749 | - | - | 9 | - | 0.8816 | ENTRY |
-| 13 | The Elder Scrolls V: Skyrim | +2.25 | 73 | 1,859 | - | - | 47 | - | 0.9037 | ENTRY |
-| 14 | Counter-Strike | +2.22 | 3 | 115,451 | +244% | -29% | 100 | +8% | 0.2154 |  |
-| 15 | Rocket League | +2.18 | 52 | 2,817 | -32% | +96% | 93 | -4% | 0.377 | IGNITION:kaydop,mawkzy_ |
+| 1 | PUBG: BATTLEGROUNDS | +7.41 | 32 | 11,493 | +371% | +162% | 99 | +1% | 0.5312 | IGNITION:recrent,liang_0714 |
+| 2 | ELDEN RING | +7.22 | 33 | 11,587 | +462% | +97% | 98 | +2% | 0.43 | IGNITION:bonjwa,c_a_k_e |
+| 3 | Path of Exile 2 | +6.52 | 31 | 12,652 | +429% | +13% | 98 | +88% | 0.2533 | IGNITION:fubgun,zizaran |
+| 4 | Teamfight Tactics | +6.49 | 28 | 13,586 | +238% | +92% | 100 | +33% | 0.2887 | IGNITION:yukiofps14,gssspotted |
+| 5 | Rocket League | +5.81 | 26 | 15,918 | +465% | +21% | 93 | +0% | 0.6664 | IGNITION:peereira7,agustin51 |
+| 6 | Star Citizen | +5.08 | 47 | 6,439 | +215% | +12% | 98 | +13% | 0.3362 | IGNITION:knebeltv,arkvenger_tv |
+| 7 | Dota 2 | +4.87 | 3 | 140,572 | +798% | +33% | 100 | +2% | 0.3863 |  |
+| 8 | EA Sports FC 27 | +4.68 | 27 | 15,922 | +378% | -21% | 96 | +0% | 0.2619 | IGNITION:dannyaarons,auziomf |
+| 9 | HUNGER | +4.45 | 59 | 4,983 | +310% | -5% | 99 | +38% | 0.1421 | IGNITION:psychoghost |
+| 10 | Grand Theft Auto V | +4.39 | 7 | 50,749 | +538% | +49% | 100 | +4% | 0.1411 |  |
+| 11 | Knight Online | +4.35 | 44 | 7,487 | +178% | +8% | 81 | +80% | 0.2267 | IGNITION:yaheljr |
+| 12 | Old School RuneScape | +4.29 | 36 | 11,651 | +151% | +29% | 98 | -2% | 0.2503 | IGNITION:b0aty,sick_nerd |
+| 13 | Arkheron | +4.25 | 49 | 6,222 | - | - | 30 | - | 0.3833 | ENTRY IGNITION:dhalucard,rumathra |
+| 14 | Minecraft | +4.22 | 10 | 36,562 | +482% | +80% | 95 | -1% | 0.1744 |  |
+| 15 | Fatal Fury: City of the Wolves | +4.06 | 35 | 12,290 | - | +72% | 40 | - | 0.5239 | ENTRY IGNITION:naru0419045 |
 
 ## Ignition alerts
 
@@ -30,28 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| World of Tanks | worldoftanks | 20,981 | 6,313 | 56% | 22 |
-| Azur Promilia | zrush | 5,892 | 4,162 | 54% | 28 |
-| The Legend of Zelda: Ocarina of Time | majinphil | 3,468 | 3,468 | 95% | 56 |
-| Teamfight Tactics | greentea | 5,279 | 2,947 | 73% | 47 |
-| Rainbow Six Siege | mingo | 4,987 | 1,793 | 57% | 41 |
-| Unpacking | gronkhtv | 4,125 | 1,554 | 100% | 78 |
-| MARVEL Contest of Champions | cesgod | 3,353 | 1,421 | 63% | 64 |
+| Rocket League | peereira7 | 235,604 | 10,608 | 67% | 26 |
+| The Isle | hutchmf | 19,352 | 6,880 | 87% | 41 |
+| Fatal Fury: City of the Wolves | naru0419045 | 6,439 | 6,439 | 52% | 35 |
+| PUBG: BATTLEGROUNDS | recrent | 12,115 | 6,105 | 53% | 32 |
+| The Room Three | kspksp | 4,106 | 4,106 | 100% | 66 |
+| DreadWood | blackufa | 5,540 | 3,773 | 100% | 74 |
+| RESIDENT EVIL: requiem | akarindao | 3,481 | 3,481 | 87% | 67 |
+| Laysara: Summit Kingdom | pressea | 3,442 | 3,442 | 100% | 82 |
+| Warhammer 40,000: Dawn of War IV | mauriceweber | 3,446 | 3,437 | 81% | 65 |
+| SHRED A BILLION | admiralbahroo | 4,913 | 3,425 | 99% | 81 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 0.276 | Marvel Rivals | 18,894 | 68,360 |
-| 0.218 | Street Fighter 6 | 6,235 | 28,622 |
-| 0.211 | Escape from Tarkov | 7,631 | 36,123 |
-| 0.182 | Dead by Daylight | 11,683 | 64,238 |
-| 0.169 | Overwatch | 8,557 | 50,503 |
-| 0.018 | Dota 2 | 15,650 | 865,927 |
-| 0.016 | Delta Force | 1,606 | 101,826 |
-| 0.01 | Rust | 1,075 | 111,362 |
-| 0.008 | Phantom Blade Zero | 1,106 | 137,317 |
-| 0.003 | PUBG: BATTLEGROUNDS | 2,438 | 752,344 |
+| 1.083 | Marvel Rivals | 74,062 | 68,360 |
+| 0.647 | Escape from Tarkov | 23,354 | 36,123 |
+| 0.616 | Rocket League | 15,918 | 25,833 |
+| 0.548 | Grand Theft Auto V | 50,749 | 92,678 |
+| 0.36 | ELDEN RING | 11,587 | 32,190 |
+| 0.036 | Counter-Strike | 46,767 | 1,281,718 |
+| 0.029 | Rust | 3,264 | 111,362 |
+| 0.019 | Red Dead Redemption II | 1,894 | 97,928 |
+| 0.016 | Cyberpunk 2077 | 1,656 | 101,567 |
+| 0.015 | PUBG: BATTLEGROUNDS | 11,493 | 752,344 |
 
 ---
 
