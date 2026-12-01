@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-11-30T23` (UTC). History: 222 snapshots spanning 1462h.
-Reference windows: short = `2026-11-30T08`, day = `2026-11-30T00`.
+Generated from snapshot `2026-12-01T16` (UTC). History: 92 snapshots spanning 730h.
+Reference windows: short = `2026-11-30T23`, day = `None`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | World of Tanks | +9.93 | 25 | 14,150 | +464% | +404% | 100 | +28% | 0.3417 | IGNITION:dakillzor,quickybaby |
-| 2 | How They Built the Pyramids | +8.76 | 29 | 12,275 | +398% | - | 18 | +800% | 0.8396 | BREADTH ENTRY IGNITION:domingo |
-| 3 | Path of Exile 2 | +5.87 | 38 | 9,054 | +261% | +32% | 99 | +60% | 0.3762 | IGNITION:fubgun,raxxanterax |
-| 4 | Rainbow Six Siege | +5.86 | 13 | 32,258 | +1985% | -11% | 98 | +2% | 0.8177 |  |
-| 5 | Rust | +5.46 | 52 | 5,506 | +302% | +85% | 100 | +5% | 0.3798 | IGNITION:oilrats |
-| 6 | Rocket League | +5.37 | 40 | 7,082 | +432% | +7% | 99 | -1% | 0.451 | IGNITION:kaydop,mawkzy_ |
-| 7 | Teamfight Tactics | +4.97 | 45 | 7,593 | +49% | +103% | 97 | +47% | 0.3017 | IGNITION:boxbox,disguisedtoast |
-| 8 | ROBLOX | +4.77 | 42 | 5,507 | +442% | +188% | 95 | -3% | 0.2303 |  |
-| 9 | The Legend of Zelda: Ocarina of Time | +4.51 | 23 | 14,098 | +224% | +6% | 100 | +11% | 0.3337 | IGNITION:knekro,zfg1 |
-| 10 | Call of Duty: Modern Warfare 4 | +4.44 | 30 | 9,791 | +171% | +33% | 99 | +6% | 0.2949 | IGNITION:zoomaa,methodz |
-| 11 | Old School RuneScape | +4.19 | 35 | 10,082 | +157% | +19% | 100 | +3% | 0.2174 | IGNITION:sick_nerd,faux |
-| 12 | Grand Theft Auto V | +4.18 | 6 | 38,606 | +474% | +63% | 99 | +3% | 0.0796 |  |
-| 13 | ELDEN RING | +4.08 | 31 | 11,511 | +336% | +12% | 99 | +0% | 0.6713 | IGNITION:krokoboss |
-| 14 | Silver Pines | +4.05 | 78 | 2,817 | - | +28% | 13 | - | 0.9695 | ENTRY IGNITION:dariomocciatwitch |
-| 15 | Minecraft | +4.00 | 8 | 34,862 | +528% | +26% | 100 | +8% | 0.1681 |  |
+| 1 | Rust | +6.35 | 7 | 55,804 | +914% | - | 99 | -1% | 0.1874 |  |
+| 2 | Heroes of Might and Magic III: The Restoration of Erathia | +4.70 | 49 | 6,411 | +118% | - | 35 | +52% | 0.3929 | IGNITION:heroes_hub |
+| 3 | The Isle | +3.50 | 23 | 16,468 | - | - | 91 | - | 0.3975 | ENTRY IGNITION:hutchmf,nickmercs |
+| 4 | Oaken Tower | +3.50 | 29 | 12,218 | - | - | 2 | - | 0.8329 | ENTRY IGNITION:handofblood,sterzik |
+| 5 | Street Fighter 6 | +3.13 | 37 | 8,638 | +145% | - | 99 | +5% | 0.2387 |  |
+| 6 | Genshin Impact | +2.99 | 59 | 4,409 | +98% | - | 97 | +7% | 0.1014 |  |
+| 7 | Old School RuneScape | +2.64 | 28 | 12,175 | +21% | - | 99 | -1% | 0.2208 | IGNITION:sick_nerd,b0aty |
+| 8 | WARDOGS | +2.56 | 70 | 3,909 | +60% | - | 97 | -3% | 0.1821 | IGNITION:stodeh |
+| 9 | Jinro Metropolis | +2.50 | 90 | 2,850 | - | - | 16 | - | 0.9326 | ENTRY IGNITION:xhalli4x |
+| 10 | Hollow Knight | +2.50 | 81 | 3,314 | - | - | 70 | - | 0.8862 | ENTRY IGNITION:morphe_ya |
+| 11 | just volleyball | +2.50 | 65 | 4,726 | - | - | 15 | - | 0.7023 | ENTRY IGNITION:zrush |
+| 12 | Honkai: Star Rail | +2.50 | 100 | 2,258 | - | - | 73 | - | 0.8074 | ENTRY IGNITION:godjj |
+| 13 | Hide Zone | +2.50 | 67 | 3,656 | - | - | 3 | - | 0.898 | ENTRY IGNITION:sleduck |
+| 14 | The Witcher 3: Wild Hunt Remastered | +2.50 | 48 | 6,445 | - | - | 100 | - | 0.3299 | ENTRY IGNITION:gtimetv |
+| 15 | Queen's Domain | +2.50 | 39 | 8,010 | - | - | 75 | - | 0.4713 | ENTRY IGNITION:karmikkoala |
 
 ## Ignition alerts
 
@@ -30,31 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| How They Built the Pyramids | domingo | 30,766 | 10,306 | 84% | 29 |
-| Internet Cafe Simulator 2 | mastu | 40,182 | 8,203 | 100% | 41 |
-| ELDEN RING | krokoboss | 20,057 | 7,727 | 67% | 31 |
-| Sobosuba | dougdoug | 6,626 | 6,148 | 100% | 49 |
-| The Factory Must Fall | bonjwa | 10,237 | 5,362 | 100% | 54 |
-| Idle Obelisk Miner | idleobeliskminer | 4,648 | 4,648 | 100% | 60 |
-| The Mercury Man | dawgonosik | 12,022 | 4,501 | 100% | 61 |
-| Merry Nightmares | kingwoolz | 3,614 | 3,614 | 100% | 69 |
-| Abiotic Factor | limealicious | 4,445 | 3,383 | 98% | 71 |
-| Carmageddon TDR 2000 | melharucos | 5,520 | 3,304 | 100% | 77 |
+| Oaken Tower | handofblood | 10,211 | 10,176 | 83% | 29 |
+| Mamon King | ayutarochan | 5,277 | 5,277 | 100% | 57 |
+| Hollow Knight: Silksong | alexelcapo | 4,692 | 3,977 | 83% | 63 |
+| just volleyball | zrush | 5,892 | 3,319 | 70% | 65 |
+| Hide Zone | sleduck | 3,968 | 3,283 | 90% | 67 |
+| La-Mulana | barbarousking | 4,265 | 3,248 | 100% | 83 |
+| Paint the Town | rumathra | 4,128 | 3,008 | 97% | 86 |
+| Hollow Knight | morphe_ya | 19,195 | 2,937 | 89% | 81 |
+| Jinro Metropolis | xhalli4x | 4,609 | 2,658 | 93% | 90 |
+| Honkai: Star Rail | godjj | 3,445 | 1,823 | 81% | 100 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 0.421 | Rainbow Six Siege | 32,258 | 76,551 |
-| 0.42 | Grand Theft Auto V | 38,606 | 91,882 |
-| 0.345 | ELDEN RING | 11,511 | 33,403 |
-| 0.277 | Marvel Rivals | 18,716 | 67,550 |
-| 0.273 | EA Sports FC 27 | 18,877 | 69,133 |
-| 0.033 | Cyberpunk 2077 | 3,652 | 109,077 |
-| 0.03 | Red Dead Redemption II | 3,202 | 105,033 |
-| 0.022 | Phantom Blade Zero | 2,917 | 135,613 |
-| 0.018 | Slay the Spire II | 2,447 | 135,907 |
-| 0.009 | PUBG: BATTLEGROUNDS | 7,114 | 755,582 |
+| 0.634 | Rust | 55,804 | 87,971 |
+| 0.551 | Rainbow Six Siege | 35,804 | 64,972 |
+| 0.434 | Dead by Daylight | 22,529 | 51,879 |
+| 0.405 | Grand Theft Auto V | 30,718 | 75,816 |
+| 0.344 | Escape from Tarkov | 10,953 | 31,803 |
+| 0.062 | Counter-Strike | 67,441 | 1,090,035 |
+| 0.061 | Dota 2 | 46,425 | 759,521 |
+| 0.047 | Cyberpunk 2077 | 3,794 | 80,276 |
+| 0.041 | Phantom Blade Zero | 4,913 | 119,887 |
+| 0.005 | PUBG: BATTLEGROUNDS | 3,366 | 733,453 |
 
 ---
 
