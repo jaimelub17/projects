@@ -1,101 +1,101 @@
 snapshot_hour_utc,game_id,name,is_game,rank,viewers_top100,channels_top100,share_top1,v_short,v_day,c_short,flags,score,components,steam_appid
-2026-12-02T13,19976,MapleStory,True,30,12545,99,0.2064,1.3466751622072022,,0.29105475693042027,"IGNITION:bbbb87,guanweiboy",7.21,channel_growth_short=+0.44;ignition=+2.00;rank_climb=+2.08;viewer_growth_short=+2.69,216150
-2026-12-02T13,493057,PUBG: BATTLEGROUNDS,True,14,22650,97,0.237,1.906434756160429,,0.0,,6.086,channel_growth_short=+0.00;rank_climb=+2.28;steam_growth=-0.01;viewer_growth_short=+3.81,578080
-2026-12-02T13,515024,Diablo IV,True,33,10547,99,0.2025,0.5675881293957098,,0.6248279365824682,BREADTH,3.372,breadth_bonus=+0.50;channel_growth_short=+0.94;rank_climb=+0.80;viewer_growth_short=+1.14,2344520
-2026-12-02T13,515025,Overwatch,True,9,45731,99,0.2608,1.3943519270807332,,-0.01005033585350145,,3.356,channel_growth_short=-0.02;rank_climb=+0.60;steam_growth=-0.02;viewer_growth_short=+2.79,2357570
-2026-12-02T13,498592,I'm Only Sleeping,True,50,5894,100,0.1829,0.7773553212125449,,0.0,,3.355,channel_growth_short=+0.00;rank_climb=+1.80;viewer_growth_short=+1.55,
-2026-12-02T13,513143,Teamfight Tactics,True,12,25387,100,0.1062,0.9838932508325449,,0.02020270731751947,,2.958,channel_growth_short=+0.03;rank_climb=+0.96;viewer_growth_short=+1.97,
-2026-12-02T13,32399,Counter-Strike,True,2,219275,100,0.212,1.1790735082585238,,0.06187540371808745,,2.584,channel_growth_short=+0.09;rank_climb=+0.12;steam_growth=+0.01;viewer_growth_short=+2.36,730
-2026-12-02T13,138585,Hearthstone,True,29,12683,98,0.1974,0.49140905417348035,,0.03109058707003118,IGNITION:rdulive,2.509,channel_growth_short=+0.05;ignition=+1.00;rank_climb=+0.48;viewer_growth_short=+0.98,
-2026-12-02T13,1803891967,Re:Burn The Bonfire of Taiwan,True,99,2126,1,1.0,,,,ENTRY IGNITION:godjj,2.5,entry_short=+1.50;ignition=+1.00,3764290
-2026-12-02T13,1931693784,Pokémon Champions,True,39,7975,96,0.4498,,,,ENTRY IGNITION:pokealexvgc,2.5,entry_short=+1.50;ignition=+1.00,
-2026-12-02T13,423894212,Scawy Game,True,82,2542,2,0.9937,,,,ENTRY IGNITION:sterzik,2.5,entry_short=+1.50;ignition=+1.00,4992660
-2026-12-02T13,867271906,No Asteroids,True,24,16658,30,0.9681,,,,ENTRY IGNITION:indegnasen0706,2.5,entry_short=+1.50;ignition=+1.00,5527800
-2026-12-02T13,592133136,Drawquarium,True,40,7931,1,1.0,,,,ENTRY IGNITION:handofblood,2.5,entry_short=+1.50;ignition=+1.00,4045480
-2026-12-02T13,1189321824,Powerful Pro Yakyuu 2026-2027,True,52,5487,7,0.9969,,,,ENTRY IGNITION:hiiragitsurugi,2.5,entry_short=+1.50;ignition=+1.00,
-2026-12-02T13,497451,Pokémon Sword/Shield,False,47,6490,14,0.9854,,,,ENTRY IGNITION:yuyuta0702,2.5,entry_short=+1.50;ignition=+1.00,
-2026-12-02T13,1515862749,Disney Dreamlight Valley,True,97,2184,87,0.1209,,,,ENTRY IGNITION:lauryn,2.5,entry_short=+1.50;ignition=+1.00,1401590
-2026-12-02T13,1628036538,Sword x Staff,True,80,2635,3,0.86,,,,ENTRY IGNITION:kspksp,2.5,entry_short=+1.50;ignition=+1.00,
-2026-12-02T13,511399,Super Mario Maker 2,True,26,15713,17,0.9677,,,,ENTRY IGNITION:batora324,2.5,entry_short=+1.50;ignition=+1.00,
-2026-12-02T13,1458157556,Hard Truck 2: King of the Road,True,65,3807,1,1.0,,,,ENTRY IGNITION:karmikkoala,2.5,entry_short=+1.50;ignition=+1.00,4487840
-2026-12-02T13,31376,Terraria,True,49,6026,55,0.9507,,,,ENTRY IGNITION:dunduk,2.494,entry_short=+1.50;ignition=+1.00;steam_growth=-0.01,105600
-2026-12-02T13,1393304883,Mir Tankov,True,64,3829,100,0.2502,0.4967354049175483,,0.0,,2.313,channel_growth_short=+0.00;rank_climb=+1.32;viewer_growth_short=+0.99,
-2026-12-02T13,771448419,AION 2,True,27,11081,95,0.1328,0.06429188308367875,,-0.05129329438755058,"IGNITION:thewhelps,wakayashi",2.237,channel_growth_short=-0.08;ignition=+2.00;rank_climb=+0.20;steam_growth=-0.01;viewer_growth_short=+0.13,3393110
-2026-12-02T13,23020,ROBLOX,True,59,2916,90,0.5857,0.5694375262339225,,-0.0953101798043249,,2.196,channel_growth_short=-0.14;rank_climb=+1.20;viewer_growth_short=+1.14,
-2026-12-02T13,1702520304,Path of Exile 2,True,44,7448,98,0.1825,0.07714902872950077,,-0.020202707317519466,"IGNITION:madarapoe,pathofexilebota",2.124,channel_growth_short=-0.03;ignition=+2.00;viewer_growth_short=+0.15,2694490
-2026-12-02T13,2132205352,Deadlock,True,28,12229,97,0.1803,-0.015658913929878407,,-0.020408871631207123,"IGNITION:zerggyyyy,mikaels1",1.811,channel_growth_short=-0.03;ignition=+2.00;rank_climb=-0.12;steam_growth=-0.01;viewer_growth_short=-0.03,1422450
-2026-12-02T13,55453844,Street Fighter 6,True,31,11211,100,0.1592,0.26072436463294707,,0.010050335853501506,IGNITION:liang_0714,1.802,channel_growth_short=+0.02;ignition=+1.00;rank_climb=+0.24;steam_growth=+0.03;viewer_growth_short=+0.52,1364780
-2026-12-02T13,456845141,Zenless Zone Zero,True,25,14325,97,0.2205,,,,ENTRY,1.529,entry_short=+1.50;steam_growth=+0.03,4162040
-2026-12-02T13,493959,Red Dead Redemption II,True,94,2152,98,0.2165,,,,ENTRY,1.508,entry_short=+1.50;steam_growth=+0.01,1174180
-2026-12-02T13,2067181260,The Legend of Zelda: Ocarina of Time,True,54,4971,98,0.4096,0.09754562767358846,,0.02061928720273561,IGNITION:ponce,1.506,channel_growth_short=+0.03;ignition=+1.00;rank_climb=+0.28;viewer_growth_short=+0.20,
-2026-12-02T13,723826053,Subnautica 2,True,71,3213,100,0.385,,,,ENTRY,1.5,entry_short=+1.50,1962700
-2026-12-02T13,547501449,Frostpunk 2,True,93,2193,3,0.9922,,,,ENTRY,1.5,entry_short=+1.50,1601580
-2026-12-02T13,795788384,Trees Hate You,True,78,2743,13,0.5953,,,,ENTRY,1.5,entry_short=+1.50,4171850
-2026-12-02T13,13332,Pokémon FireRed/LeafGreen,False,91,2278,45,0.3213,,,,ENTRY,1.5,entry_short=+1.50,
-2026-12-02T13,516866,STALZONE,True,96,2144,89,0.5639,,,,ENTRY,1.5,entry_short=+1.50,1818450
-2026-12-02T13,506246,Fallout 76,True,84,2429,73,0.1177,,,,ENTRY,1.5,entry_short=+1.50,1151340
-2026-12-02T13,12924,Warcraft III,False,68,3358,27,0.6307,,,,ENTRY,1.5,entry_short=+1.50,
-2026-12-02T13,2083,RuneScape,True,18,19554,63,0.6488,,,,ENTRY,1.5,entry_short=+1.50,1343400
-2026-12-02T13,1913410799,Total War: WARHAMMER III,True,95,2231,12,0.9072,,,,ENTRY,1.491,entry_short=+1.50;steam_growth=-0.01,1142710
-2026-12-02T13,417752,Talk Shows & Podcasts,False,32,11012,100,0.2279,0.37400023139658384,,0.10536051565782635,,1.226,channel_growth_short=+0.16;rank_climb=+0.32;viewer_growth_short=+0.75,
-2026-12-02T13,743,Chess,False,57,4272,63,0.3904,0.08115521766912494,,-0.4418327522790392,IGNITION:chess,1.14,channel_growth_short=-0.66;ignition=+1.00;rank_climb=+0.64;viewer_growth_short=+0.16,
-2026-12-02T13,19619,Tibia,True,20,17145,100,0.1837,0.37802357257851,,0.010050335853501506,,1.011,channel_growth_short=+0.02;rank_climb=+0.24;viewer_growth_short=+0.76,
-2026-12-02T13,499973,Always On,False,13,21756,100,0.3014,0.3294825643796795,,0.0,,0.979,channel_growth_short=+0.00;rank_climb=+0.32;viewer_growth_short=+0.66,
-2026-12-02T13,29595,Dota 2,True,6,68848,96,0.1847,0.39406306885747433,,-0.040821994520255166,,0.853,channel_growth_short=-0.06;rank_climb=+0.12;steam_growth=+0.01;viewer_growth_short=+0.79,570
-2026-12-02T13,272263131,"Animals, Aquariums, and Zoos",False,53,5014,100,0.345,-0.12154318695360626,,0.0,IGNITION:alveussanctuary,0.797,channel_growth_short=+0.00;ignition=+1.00;rank_climb=+0.04;viewer_growth_short=-0.24,
-2026-12-02T13,30921,Rocket League,True,63,3431,100,0.311,-0.4498366102973805,,0.03045920748470844,"IGNITION:mawkzy_,fuury_off",0.654,channel_growth_short=+0.05;ignition=+2.00;rank_climb=-0.48;steam_growth=-0.01;viewer_growth_short=-0.90,252950
-2026-12-02T13,32982,Grand Theft Auto V,True,8,37527,97,0.0686,0.2002118719072775,,0.020834086902842053,,0.558,channel_growth_short=+0.03;rank_climb=+0.08;steam_growth=+0.05;viewer_growth_short=+0.40,271590
-2026-12-02T13,518203,Sports,False,46,6963,83,0.3434,-0.0532732373577797,,-0.14550758367123828,IGNITION:gerardromero,0.515,channel_growth_short=-0.22;ignition=+1.00;rank_climb=-0.16;viewer_growth_short=-0.11,
-2026-12-02T13,509660,Art,False,36,6902,100,0.1391,0.011072374191296284,,0.07257069283483537,BREADTH,0.511,breadth_bonus=+0.50;channel_growth_short=+0.11;rank_climb=-0.12;viewer_growth_short=+0.02,
-2026-12-02T13,491931,Escape from Tarkov,True,38,8961,100,0.4388,-0.20073156343952703,,0.010050335853501506,IGNITION:glorious_e,0.358,channel_growth_short=+0.02;ignition=+1.00;rank_climb=-0.28;steam_growth=+0.02;viewer_growth_short=-0.40,3932890
-2026-12-02T13,24241,FINAL FANTASY XIV ONLINE,True,73,2254,100,0.0568,-0.14049467027666765,,0.06187540371808745,,0.092,channel_growth_short=+0.09;rank_climb=+0.28;viewer_growth_short=-0.28,262341
-2026-12-02T13,509511,Marbles on Stream,True,83,2549,82,0.1047,-0.036969939916284285,,-0.16799173123912972,,0.074,channel_growth_short=-0.25;rank_climb=+0.40;viewer_growth_short=-0.07,1170970
-2026-12-02T13,2748,Magic: The Gathering,False,77,2842,34,0.2882,-0.22103013030918192,,-0.3856624808119846,IGNITION:naru0419045,0.059,channel_growth_short=-0.58;ignition=+1.00;rank_climb=+0.08;viewer_growth_short=-0.44,
-2026-12-02T13,263490,Rust,True,7,56345,99,0.3249,0.009647953998450958,,0.0,,-0.006,channel_growth_short=+0.00;steam_growth=-0.03;viewer_growth_short=+0.02,252490
-2026-12-02T13,18122,World of Warcraft,True,5,57102,95,0.0701,-0.0367747274250209,,-0.020834086902842025,,-0.065,channel_growth_short=-0.03;rank_climb=+0.04;viewer_growth_short=-0.07,
-2026-12-02T13,1753787976,ROB RUN,True,11,36788,98,0.1823,-0.03965136287656524,,-0.020202707317519466,,-0.098,channel_growth_short=-0.03;steam_growth=+0.01;viewer_growth_short=-0.08,4262460
-2026-12-02T13,494184,Mobile Legends: Bang Bang,True,81,2594,95,0.234,-0.16684648349392256,,-0.010471299867295366,,-0.189,channel_growth_short=-0.02;rank_climb=+0.16;viewer_growth_short=-0.33,
-2026-12-02T13,743893402,WARDOGS,True,79,2584,98,0.2415,-0.4139430008904624,,0.010256500167189061,IGNITION:stodeh,-0.199,channel_growth_short=+0.02;ignition=+1.00;rank_climb=-0.36;steam_growth=-0.03;viewer_growth_short=-0.83,1867240
-2026-12-02T13,511224,Apex Legends,True,17,14150,97,0.1558,-0.18002209526956275,,-0.020408871631207123,,-0.267,channel_growth_short=-0.03;rank_climb=+0.12;steam_growth=+0.00;viewer_growth_short=-0.36,1172470
-2026-12-02T13,386821,Black Desert,True,48,6093,100,0.1443,-0.0750688008837698,,0.0,,-0.27,channel_growth_short=+0.00;rank_climb=-0.12;viewer_growth_short=-0.15,582660
-2026-12-02T13,687129551,Trackmania,True,86,2360,19,0.3814,-0.10489430530375055,,-0.2744368457017603,,-0.301,channel_growth_short=-0.41;rank_climb=+0.32;viewer_growth_short=-0.21,2225070
-2026-12-02T13,401587136,Arena Breakout: Infinite,True,74,2900,100,0.1959,-0.20813493161988303,,0.0,,-0.301,channel_growth_short=+0.00;rank_climb=+0.12;steam_growth=-0.00;viewer_growth_short=-0.42,2073620
-2026-12-02T13,512953,ELDEN RING,True,61,4101,100,0.2109,-0.15132508012404777,,0.010050335853501506,,-0.322,channel_growth_short=+0.02;rank_climb=-0.04;steam_growth=+0.01;viewer_growth_short=-0.30,1245620
-2026-12-02T13,1669431183,DJs,False,56,4430,99,0.0995,-0.22034052945091848,,0.041242958534049,,-0.379,channel_growth_short=+0.06;viewer_growth_short=-0.44,
-2026-12-02T13,512710,Call of Duty: Warzone,True,35,9819,100,0.2221,-0.43671295113822595,,0.0,IGNITION:camy,-0.393,channel_growth_short=+0.00;ignition=+1.00;rank_climb=-0.52;viewer_growth_short=-0.87,
-2026-12-02T13,509658,Just Chatting,False,1,163706,97,0.0832,-0.22100328351418966,,0.020834086902842053,,-0.411,channel_growth_short=+0.03;viewer_growth_short=-0.44,
-2026-12-02T13,21779,League of Legends,True,4,69978,96,0.1663,-0.18180221115776843,,-0.020619287202735703,,-0.435,channel_growth_short=-0.03;rank_climb=-0.04;viewer_growth_short=-0.36,
-2026-12-02T13,464339927,ARC Raiders,True,60,3903,100,0.144,-0.21185797122640634,,0.03045920748470844,,-0.582,channel_growth_short=+0.05;rank_climb=-0.20;steam_growth=-0.00;viewer_growth_short=-0.42,1808500
-2026-12-02T13,66082,Games + Demos,False,89,2035,98,0.2624,-0.2879277425181191,,0.0,,-0.616,channel_growth_short=+0.00;rank_climb=-0.04;viewer_growth_short=-0.58,
-2026-12-02T13,516575,VALORANT,True,10,32678,98,0.1458,-0.254864707784311,,-0.020202707317519466,,-0.62,channel_growth_short=-0.03;rank_climb=-0.08;viewer_growth_short=-0.51,
-2026-12-02T13,1478650472,Call of Duty: Modern Warfare 4,True,67,3060,100,0.1265,-0.27162243143443554,,0.0,,-0.663,channel_growth_short=+0.00;rank_climb=-0.12;viewer_growth_short=-0.54,4435490
-2026-12-02T13,459931,Old School RuneScape,True,45,7225,100,0.2858,-0.5218374349701577,,0.010050335853501506,IGNITION:sick_nerd,-0.709,channel_growth_short=+0.02;ignition=+1.00;rank_climb=-0.68;viewer_growth_short=-1.04,1343370
-2026-12-02T13,500188,Hunt: Showdown 1896,True,100,2053,100,0.1091,-0.23851434066585678,,0.03045920748470844,,-0.752,channel_growth_short=+0.05;rank_climb=-0.36;steam_growth=+0.04;viewer_growth_short=-0.48,594650
-2026-12-02T13,27471,Minecraft,True,16,16269,99,0.1387,-0.3532515482351526,,0.0,,-0.787,channel_growth_short=+0.00;rank_climb=-0.08;viewer_growth_short=-0.71,
-2026-12-02T13,27546,World of Tanks,True,19,19394,100,0.392,-0.37839264208995105,,0.02020270731751947,,-0.806,channel_growth_short=+0.03;rank_climb=-0.08;viewer_growth_short=-0.76,1407200
-2026-12-02T13,29452,Virtual Casino,True,41,7783,32,0.1442,-0.3521161939474284,,0.0,,-0.984,channel_growth_short=+0.00;rank_climb=-0.28;viewer_growth_short=-0.70,
-2026-12-02T13,417528,Albion Online,True,76,2923,73,0.144,-0.2978085258324916,,-0.14035735769492247,,-1.126,channel_growth_short=-0.21;rank_climb=-0.32;viewer_growth_short=-0.60,761890
-2026-12-02T13,71375,Star Citizen,True,88,2328,62,0.1744,-0.47567907415270544,,-0.4679854650894983,IGNITION:arkvenger_tv,-1.133,channel_growth_short=-0.70;ignition=+1.00;rank_climb=-0.48;viewer_growth_short=-0.95,
-2026-12-02T13,26936,Music,False,58,3940,99,0.0845,-0.38512426493381036,,0.041242958534049,,-1.148,channel_growth_short=+0.06;rank_climb=-0.44;viewer_growth_short=-0.77,
-2026-12-02T13,1867279146,Grand Theft Auto VI,True,3,84972,98,0.1951,-0.6272048595112286,,-0.020202707317519466,,-1.325,channel_growth_short=-0.03;rank_climb=-0.04;viewer_growth_short=-1.25,
-2026-12-02T13,27284,Retro,False,62,3914,100,0.1878,-0.43434070840553707,,0.0,,-1.349,channel_growth_short=+0.00;rank_climb=-0.48;viewer_growth_short=-0.87,
-2026-12-02T13,509659,ASMR,False,42,7601,99,0.1454,-0.43497750079904074,,-0.01005033585350145,,-1.365,channel_growth_short=-0.02;rank_climb=-0.48;viewer_growth_short=-0.87,
-2026-12-02T13,33214,Fortnite,True,21,11694,99,0.1447,-0.5718787295102731,,-0.01005033585350145,,-1.399,channel_growth_short=-0.02;rank_climb=-0.24;viewer_growth_short=-1.14,
-2026-12-02T13,29307,Path of Exile,True,69,3348,100,0.2754,-0.7251851888722038,,0.02020270731751947,IGNITION:qwer48621530,-1.512,channel_growth_short=+0.03;ignition=+1.00;rank_climb=-1.04;steam_growth=-0.05;viewer_growth_short=-1.45,238960
-2026-12-02T13,491487,Dead by Daylight,True,23,12154,99,0.1325,-0.6171450344818423,,-0.01005033585350145,,-1.525,channel_growth_short=-0.02;rank_climb=-0.28;steam_growth=+0.00;viewer_growth_short=-1.23,381210
-2026-12-02T13,367978322,"Warhammer 40,000: Dawn of War IV",True,37,9487,100,0.2526,-0.9153838171147032,,0.03045920748470844,IGNITION:c_a_k_e,-1.545,channel_growth_short=+0.05;ignition=+1.00;rank_climb=-0.76;viewer_growth_short=-1.83,2272360
-2026-12-02T13,1264310518,Marvel Rivals,True,43,6727,100,0.153,-0.47950936908586267,,0.010050335853501506,,-1.627,channel_growth_short=+0.02;rank_climb=-0.64;steam_growth=-0.04;viewer_growth_short=-0.96,2767030
-2026-12-02T13,498566,Slots,False,22,17473,97,0.065,-0.6192284935472449,,-0.020408871631207123,,-1.629,channel_growth_short=-0.03;rank_climb=-0.36;viewer_growth_short=-1.24,
-2026-12-02T13,1441208453,Once Human,True,85,2367,96,0.5344,-0.5461878740502935,,-0.040821994520255166,,-1.794,channel_growth_short=-0.06;rank_climb=-0.64;viewer_growth_short=-1.09,2139460
-2026-12-02T13,1282866981,Delta Force,True,55,4464,100,0.1223,-0.6094294936476419,,0.06187540371808745,,-1.807,channel_growth_short=+0.09;rank_climb=-0.68;steam_growth=-0.00;viewer_growth_short=-1.22,2507950
-2026-12-02T13,29056,Knight Online,True,66,3588,56,0.2344,-0.5388571376218769,,-0.13353139262452263,,-1.838,channel_growth_short=-0.20;rank_climb=-0.56;viewer_growth_short=-1.08,389430
-2026-12-02T13,123184772,EA Sports FC 27,True,51,5342,100,0.2645,-0.6423660803445789,,0.06187540371808745,,-1.844,channel_growth_short=+0.09;rank_climb=-0.64;steam_growth=-0.01;viewer_growth_short=-1.28,4080220
-2026-12-02T13,1599346425,Co-working & Studying,False,90,1966,100,0.0524,-0.62282731361364,,0.0,,-2.206,channel_growth_short=+0.00;rank_climb=-0.96;viewer_growth_short=-1.25,
-2026-12-02T13,15062,Vampire: The Masquerade - Bloodlines,True,87,2316,1,1.0,0.009980555834981421,,-1.791759469228055,,-2.228,channel_growth_short=-2.69;rank_climb=+0.44;viewer_growth_short=+0.02,2600
-2026-12-02T13,460630,Rainbow Six Siege,True,34,9681,98,0.3833,-1.307894417270758,,-0.010152371464017962,IGNITION:nickmercs,-2.371,channel_growth_short=-0.02;ignition=+1.00;rank_climb=-0.88;steam_growth=+0.14;viewer_growth_short=-2.62,359550
-2026-12-02T13,12839,Heroes of Might and Magic III: The Restoration of Erathia,True,72,2996,24,0.523,-0.7607371993501472,,-0.37729423114146804,,-3.007,channel_growth_short=-0.57;rank_climb=-0.92;viewer_growth_short=-1.52,
-2026-12-02T13,509672,IRL,False,15,21222,99,0.1467,-1.3642599548977168,,0.030771658666753687,,-3.122,channel_growth_short=+0.05;rank_climb=-0.44;viewer_growth_short=-2.73,
-2026-12-02T13,513181,Genshin Impact,True,98,1818,92,0.0941,-0.8859109106205135,,-0.05292240145434255,,-3.411,channel_growth_short=-0.08;rank_climb=-1.56;viewer_growth_short=-1.77,
-2026-12-02T13,1934479857,Queen's Domain,True,70,3246,42,0.5348,-0.9032672919878684,,-0.579818495252942,,-3.916,channel_growth_short=-0.87;rank_climb=-1.24;viewer_growth_short=-1.81,1799840
-2026-12-02T13,448390627,The Witcher 3: Wild Hunt Remastered,True,92,2278,77,0.1699,-1.0400067713661605,,-0.2613647641344075,,-4.232,channel_growth_short=-0.39;rank_climb=-1.76;viewer_growth_short=-2.08,
-2026-12-02T13,1433665303,Two Point Museum,True,75,2907,27,0.2006,-2.1730459174257506,,-0.7295148247308202,,-7.68,channel_growth_short=-1.09;rank_climb=-2.24;viewer_growth_short=-4.35,2185060
+2026-12-03T16,743,Chess,False,17,29750,99,0.4578,1.940747030333745,,0.4519851237430572,,6.159,channel_growth_short=+0.68;rank_climb=+1.60;viewer_growth_short=+3.88,
+2026-12-03T16,71375,Star Citizen,True,72,4007,89,0.4327,0.5430333017848161,,0.3615019846870483,"IGNITION:knebeltv,arkvenger_tv",4.268,channel_growth_short=+0.54;ignition=+2.00;rank_climb=+0.64;viewer_growth_short=+1.09,
+2026-12-03T16,12839,Heroes of Might and Magic III: The Restoration of Erathia,True,55,5766,50,0.5453,0.6547005335612374,,0.7339691750802005,BREADTH,3.59,breadth_bonus=+0.50;channel_growth_short=+1.10;rank_climb=+0.68;viewer_growth_short=+1.31,
+2026-12-03T16,464339927,ARC Raiders,True,38,9002,99,0.5391,0.835701286672263,,-0.01005033585350145,IGNITION:nickmercs,3.517,channel_growth_short=-0.02;ignition=+1.00;rank_climb=+0.88;steam_growth=-0.02;viewer_growth_short=+1.67,1808500
+2026-12-03T16,2132205352,Deadlock,True,22,20525,100,0.1981,0.5178334751312591,,0.03045920748470844,"IGNITION:recrent,zerggyyyy",3.314,channel_growth_short=+0.05;ignition=+2.00;rank_climb=+0.24;steam_growth=-0.01;viewer_growth_short=+1.04,1422450
+2026-12-03T16,367978322,"Warhammer 40,000: Dawn of War IV",True,23,21340,100,0.4179,0.8106608054628675,,0.0,IGNITION:cohhcarnage,3.181,channel_growth_short=+0.00;ignition=+1.00;rank_climb=+0.56;viewer_growth_short=+1.62,2272360
+2026-12-03T16,123184772,EA Sports FC 27,True,33,10926,98,0.3503,0.7155451552857567,,-0.020202707317519466,IGNITION:auziomf,3.13,channel_growth_short=-0.03;ignition=+1.00;rank_climb=+0.72;steam_growth=+0.01;viewer_growth_short=+1.43,4080220
+2026-12-03T16,24241,FINAL FANTASY XIV ONLINE,True,65,4299,99,0.394,0.6456760218965599,,-0.01005033585350145,IGNITION:asmongold247,2.596,channel_growth_short=-0.02;ignition=+1.00;rank_climb=+0.32;viewer_growth_short=+1.29,262341
+2026-12-03T16,771448419,AION 2,True,30,11432,100,0.1203,0.031184510673377908,,0.05129329438755048,"BREADTH IGNITION:thewhelps,kanonxo",2.566,breadth_bonus=+0.50;channel_growth_short=+0.08;ignition=+2.00;rank_climb=-0.12;steam_growth=+0.05;viewer_growth_short=+0.06,3393110
+2026-12-03T16,459931,Old School RuneScape,True,28,11202,100,0.2394,0.43854509978914474,,0.0,IGNITION:sick_nerd,2.557,channel_growth_short=+0.00;ignition=+1.00;rank_climb=+0.68;viewer_growth_short=+0.88,1343370
+2026-12-03T16,509672,IRL,False,8,66007,97,0.1925,1.1347224175570592,,-0.020408871631207123,,2.519,channel_growth_short=-0.03;rank_climb=+0.28;viewer_growth_short=+2.27,
+2026-12-03T16,245885780,Mamon King,True,97,3141,1,1.0,,,,ENTRY IGNITION:ayutarochan,2.5,entry_short=+1.50;ignition=+1.00,4030290
+2026-12-03T16,1845002061,Edge of Memories,True,93,3114,4,0.9512,,,,ENTRY IGNITION:alexelcapo,2.5,entry_short=+1.50;ignition=+1.00,2738170
+2026-12-03T16,1192783627,Uncanny Valley: Checkpoint,True,83,3713,2,0.9442,,,,ENTRY IGNITION:sleduck,2.5,entry_short=+1.50;ignition=+1.00,3262820
+2026-12-03T16,404069058,ACE COMBAT 8: WINGS OF THEVE,True,91,3381,50,0.16,,,,ENTRY IGNITION:streamdatabase,2.5,entry_short=+1.50;ignition=+1.00,2288340
+2026-12-03T16,972169128,DRAGON QUEST MONSTERS: The Withered World,True,43,7685,94,0.3705,,,,ENTRY IGNITION:phunkroyal,2.5,entry_short=+1.50;ignition=+1.00,3681610
+2026-12-03T16,511391,Hollow Knight: Silksong,True,62,4670,100,0.7655,,,,ENTRY IGNITION:barbarousking,2.5,entry_short=+1.50;ignition=+1.00;steam_growth=+0.00,1030300
+2026-12-03T16,490147,Hollow Knight,True,78,3946,84,0.8452,,,,ENTRY IGNITION:morphe_ya,2.5,entry_short=+1.50;ignition=+1.00,367520
+2026-12-03T16,1941249372,Half Sword,True,48,6743,4,0.9987,,,,ENTRY IGNITION:elajjaz,2.5,entry_short=+1.50;ignition=+1.00,2397300
+2026-12-03T16,21443,Machinarium,True,60,5419,1,1.0,,,,ENTRY IGNITION:dunduk,2.5,entry_short=+1.50;ignition=+1.00,40700
+2026-12-03T16,210274451,Hedon Bloodrite,True,71,4101,2,0.9995,,,,ENTRY IGNITION:melharucos,2.5,entry_short=+1.50;ignition=+1.00,1072150
+2026-12-03T16,57204140,Lycans 2,True,88,3414,1,1.0,,,,ENTRY IGNITION:ponce,2.5,entry_short=+1.50;ignition=+1.00,5312560
+2026-12-03T16,509663,Special Events,False,58,5596,75,0.4469,,,,ENTRY IGNITION:pokealexvgc,2.5,entry_short=+1.50;ignition=+1.00,
+2026-12-03T16,1144717324,Gothic 1 Remake,True,63,4575,13,0.9056,,,,ENTRY IGNITION:karmikkoala,2.5,entry_short=+1.50;ignition=+1.00,1297900
+2026-12-03T16,32502,World of Warships,True,44,7838,61,0.6941,,,,ENTRY IGNITION:worldofwarships,2.5,entry_short=+1.50;ignition=+1.00,552990
+2026-12-03T16,508455,Valheim,True,67,4317,99,0.7714,,,,ENTRY IGNITION:kspksp,2.473,entry_short=+1.50;ignition=+1.00;steam_growth=-0.03,892970
+2026-12-03T16,401587136,Arena Breakout: Infinite,True,50,5939,99,0.1936,0.7168300320412948,,-0.01005033585350145,,2.364,channel_growth_short=-0.02;rank_climb=+0.96;steam_growth=-0.02;viewer_growth_short=+1.43,2073620
+2026-12-03T16,30921,Rocket League,True,52,5165,98,0.3288,0.40905333869528915,,-0.020202707317519466,IGNITION:mawkzy_,2.213,channel_growth_short=-0.03;ignition=+1.00;rank_climb=+0.44;steam_growth=-0.02;viewer_growth_short=+0.82,252950
+2026-12-03T16,1441208453,Once Human,True,64,4510,100,0.2563,0.64467382298274,,0.0408219945202552,,2.191,channel_growth_short=+0.06;rank_climb=+0.84;viewer_growth_short=+1.29,2139460
+2026-12-03T16,512710,Call of Duty: Warzone,True,26,14084,100,0.2305,0.360720117105653,,0.0,IGNITION:camy,2.081,channel_growth_short=+0.00;ignition=+1.00;rank_climb=+0.36;viewer_growth_short=+0.72,
+2026-12-03T16,518203,Sports,False,39,9090,98,0.5017,0.26656449222897777,,0.16612687087397401,IGNITION:controcalcio__,2.062,channel_growth_short=+0.25;ignition=+1.00;rank_climb=+0.28;viewer_growth_short=+0.53,
+2026-12-03T16,19619,Tibia,True,24,18311,99,0.149,0.06579538624469317,,-0.01005033585350145,"IGNITION:miguelnutt,kekedepatinete",1.957,channel_growth_short=-0.02;ignition=+2.00;rank_climb=-0.16;viewer_growth_short=+0.13,
+2026-12-03T16,513181,Genshin Impact,True,85,3253,100,0.3375,0.5818406517359273,,0.083381608939051,,1.809,channel_growth_short=+0.13;rank_climb=+0.52;viewer_growth_short=+1.16,
+2026-12-03T16,27546,World of Tanks,True,12,38962,100,0.5192,0.6976230722766579,,0.0,,1.675,channel_growth_short=+0.00;rank_climb=+0.28;viewer_growth_short=+1.40,1407200
+2026-12-03T16,1478650472,Call of Duty: Modern Warfare 4,True,51,5173,99,0.1419,0.5250378750570887,,-0.01005033585350145,,1.675,channel_growth_short=-0.02;rank_climb=+0.64;viewer_growth_short=+1.05,4435490
+2026-12-03T16,494184,Mobile Legends: Bang Bang,True,68,4258,99,0.3732,0.4955984805770356,,0.041242958534049,,1.573,channel_growth_short=+0.06;rank_climb=+0.52;viewer_growth_short=+0.99,
+2026-12-03T16,1112609075,Cronos: The New Dawn,True,90,3392,53,0.559,,,,ENTRY,1.5,entry_short=+1.50,2101960
+2026-12-03T16,1987896617,Dune: Awakening,True,80,3702,100,0.6078,,,,ENTRY,1.5,entry_short=+1.50,1172710
+2026-12-03T16,1702520304,Path of Exile 2,True,45,7483,100,0.3201,0.0046882411234555384,,0.02020270731751947,BREADTH IGNITION:fubgun,1.5,breadth_bonus=+0.50;channel_growth_short=+0.03;ignition=+1.00;rank_climb=-0.04;viewer_growth_short=+0.01,2694490
+2026-12-03T16,488190,Poker,False,74,4033,92,0.2467,,,,ENTRY,1.5,entry_short=+1.50,
+2026-12-03T16,1092451091,HUNGER,True,13,36827,100,0.2943,,,,ENTRY,1.5,entry_short=+1.50,1752080
+2026-12-03T16,508798,Warhammer,False,79,3727,10,0.3531,,,,ENTRY,1.5,entry_short=+1.50,
+2026-12-03T16,436018782,Rayman Legends Retold,True,42,8212,100,0.1493,,,,ENTRY,1.5,entry_short=+1.50,4084710
+2026-12-03T16,505884,PUBG MOBILE,True,81,3526,100,0.359,,,,ENTRY,1.5,entry_short=+1.50,
+2026-12-03T16,499634,Crypto,True,53,5839,100,0.2086,,,,ENTRY,1.5,entry_short=+1.50,
+2026-12-03T16,2106425216,Gray Zone Warfare,True,41,8551,100,0.3405,,,,ENTRY,1.5,entry_short=+1.50,2479810
+2026-12-03T16,65632,DayZ,True,46,6938,97,0.1231,,,,ENTRY,1.488,entry_short=+1.50;steam_growth=-0.01,221100
+2026-12-03T16,31339,Project Zomboid,True,69,4093,100,0.3423,,,,ENTRY,1.487,entry_short=+1.50;steam_growth=-0.01,108600
+2026-12-03T16,65876,Cyberpunk 2077,True,84,3396,100,0.7026,,,,ENTRY,1.479,entry_short=+1.50;steam_growth=-0.02,1091500
+2026-12-03T16,1000178598,Football Manager 27,True,89,3373,62,0.228,,,,ENTRY,1.468,entry_short=+1.50;steam_growth=-0.03,4530370
+2026-12-03T16,306019403,Phantom Blade Zero,True,70,3950,100,0.4403,,,,ENTRY,1.459,entry_short=+1.50;steam_growth=-0.04,4115450
+2026-12-03T16,1264310518,Marvel Rivals,True,31,10601,100,0.076,0.45481905724749183,,0.0,,1.374,channel_growth_short=+0.00;rank_climb=+0.48;steam_growth=-0.02;viewer_growth_short=+0.91,2767030
+2026-12-03T16,491931,Escape from Tarkov,True,36,10489,100,0.2718,0.15744526107738432,,0.0,IGNITION:bobito217,1.361,channel_growth_short=+0.00;ignition=+1.00;rank_climb=+0.08;steam_growth=-0.03;viewer_growth_short=+0.31,3932890
+2026-12-03T16,509659,ASMR,False,32,11950,100,0.2274,0.45245146079361626,,0.010050335853501506,,1.32,channel_growth_short=+0.02;rank_climb=+0.40;viewer_growth_short=+0.90,
+2026-12-03T16,511224,Apex Legends,True,21,17387,100,0.1764,0.20600817645640618,,0.03045920748470844,IGNITION:iq200yukaf,1.285,channel_growth_short=+0.05;ignition=+1.00;rank_climb=-0.16;steam_growth=-0.01;viewer_growth_short=+0.41,1172470
+2026-12-03T16,33214,Fortnite,True,14,19547,97,0.1306,0.513745932217406,,-0.020408871631207123,,1.277,channel_growth_short=-0.03;rank_climb=+0.28;viewer_growth_short=+1.03,
+2026-12-03T16,2748,Magic: The Gathering,False,100,3099,47,0.2985,0.0865714491307022,,0.3237870770938972,BREADTH IGNITION:naru0419045,1.239,breadth_bonus=+0.50;channel_growth_short=+0.49;ignition=+1.00;rank_climb=-0.92;viewer_growth_short=+0.17,
+2026-12-03T16,1599346425,Co-working & Studying,False,82,3009,100,0.0675,0.42560677592293333,,0.0,,1.171,channel_growth_short=+0.00;rank_climb=+0.32;viewer_growth_short=+0.85,
+2026-12-03T16,138585,Hearthstone,True,29,13590,100,0.2006,0.06907171407775978,,0.02020270731751947,IGNITION:rdulive,1.168,channel_growth_short=+0.03;ignition=+1.00;viewer_growth_short=+0.14,
+2026-12-03T16,460630,Rainbow Six Siege,True,34,10144,100,0.443,0.04671719595693567,,0.02020270731751947,IGNITION:itsspoit,1.162,channel_growth_short=+0.03;ignition=+1.00;steam_growth=+0.04;viewer_growth_short=+0.09,359550
+2026-12-03T16,29595,Dota 2,True,4,113524,100,0.1486,0.500113092216515,,0.0408219945202552,,1.144,channel_growth_short=+0.06;rank_climb=+0.08;steam_growth=+0.00;viewer_growth_short=+1.00,570
+2026-12-03T16,516575,VALORANT,True,7,53450,100,0.1819,0.49204456886242254,,0.02020270731751947,,1.134,channel_growth_short=+0.03;rank_climb=+0.12;viewer_growth_short=+0.98,
+2026-12-03T16,27284,Retro,False,54,5502,100,0.1178,0.3405517935284983,,0.0,,1.001,channel_growth_short=+0.00;rank_climb=+0.32;viewer_growth_short=+0.68,
+2026-12-03T16,491487,Dead by Daylight,True,19,16829,100,0.1287,0.32544525501777277,,0.010050335853501506,,0.819,channel_growth_short=+0.02;rank_climb=+0.16;steam_growth=-0.01;viewer_growth_short=+0.65,381210
+2026-12-03T16,498566,Slots,False,20,23363,100,0.1337,0.2904967420149188,,0.03045920748470844,,0.707,channel_growth_short=+0.05;rank_climb=+0.08;viewer_growth_short=+0.58,
+2026-12-03T16,1867279146,Grand Theft Auto VI,True,3,110165,100,0.1018,0.259657451458515,,0.02020270731751947,,0.55,channel_growth_short=+0.03;viewer_growth_short=+0.52,
+2026-12-03T16,1669431183,DJs,False,56,5611,100,0.1052,0.23632937271179064,,0.010050335853501506,,0.488,channel_growth_short=+0.02;viewer_growth_short=+0.47,
+2026-12-03T16,509658,Just Chatting,False,1,197531,100,0.073,0.18782339793088682,,0.03045920748470844,,0.421,channel_growth_short=+0.05;viewer_growth_short=+0.38,
+2026-12-03T16,26936,Music,False,57,4871,94,0.0669,0.2121185315145632,,-0.05182506786458602,,0.386,channel_growth_short=-0.08;rank_climb=+0.04;viewer_growth_short=+0.42,
+2026-12-03T16,1753787976,ROB RUN,True,10,42601,100,0.2184,0.14670602213776307,,0.02020270731751947,,0.348,channel_growth_short=+0.03;rank_climb=+0.04;steam_growth=-0.02;viewer_growth_short=+0.29,4262460
+2026-12-03T16,513143,Teamfight Tactics,True,16,30145,100,0.1186,0.17178183996046892,,0.0,,0.184,channel_growth_short=+0.00;rank_climb=-0.16;viewer_growth_short=+0.34,
+2026-12-03T16,18122,World of Warcraft,True,6,61295,100,0.0931,0.07085913122869611,,0.05129329438755048,,0.179,channel_growth_short=+0.08;rank_climb=-0.04;viewer_growth_short=+0.14,
+2026-12-03T16,27471,Minecraft,True,18,18202,100,0.0738,0.11227002162813061,,0.010050335853501506,,0.16,channel_growth_short=+0.02;rank_climb=-0.08;viewer_growth_short=+0.22,
+2026-12-03T16,32982,Grand Theft Auto V,True,9,41152,96,0.1589,0.09221185471444028,,-0.010362787035546547,,0.119,channel_growth_short=-0.02;rank_climb=-0.04;steam_growth=-0.01;viewer_growth_short=+0.18,271590
+2026-12-03T16,386821,Black Desert,True,49,6580,100,0.1895,0.07689417407086857,,0.0,,0.114,channel_growth_short=+0.00;rank_climb=-0.04;viewer_growth_short=+0.15,582660
+2026-12-03T16,509660,Art,False,35,7160,100,0.1983,0.03669875629674268,,0.0,,0.113,channel_growth_short=+0.00;rank_climb=+0.04;viewer_growth_short=+0.07,
+2026-12-03T16,29307,Path of Exile,True,76,3884,100,0.2472,0.14850239780184962,,0.0,,-0.036,channel_growth_short=+0.00;rank_climb=-0.28;steam_growth=-0.05;viewer_growth_short=+0.30,238960
+2026-12-03T16,21779,League of Legends,True,5,65862,97,0.1084,-0.06061926300373339,,0.010362787035546658,,-0.146,channel_growth_short=+0.02;rank_climb=-0.04;viewer_growth_short=-0.12,
+2026-12-03T16,511399,Super Mario Maker 2,True,27,15637,8,0.9889,-0.004848494346621521,,-0.7537718023763802,IGNITION:batora324,-0.18,channel_growth_short=-1.13;ignition=+1.00;rank_climb=-0.04;viewer_growth_short=-0.01,
+2026-12-03T16,499973,Always On,False,25,13843,100,0.1927,-0.4521098918551164,,0.0,IGNITION:theburntpeanut_247,-0.384,channel_growth_short=+0.00;ignition=+1.00;rank_climb=-0.48;viewer_growth_short=-0.90,
+2026-12-03T16,1393304883,Mir Tankov,True,75,3860,100,0.137,0.008063510981582108,,0.0,,-0.424,channel_growth_short=+0.00;rank_climb=-0.44;viewer_growth_short=+0.02,
+2026-12-03T16,2067181260,The Legend of Zelda: Ocarina of Time,True,61,4519,100,0.156,-0.09533029668339292,,0.02020270731751947,,-0.44,channel_growth_short=+0.03;rank_climb=-0.28;viewer_growth_short=-0.19,
+2026-12-03T16,493057,PUBG: BATTLEGROUNDS,True,37,9701,100,0.2118,-0.8479308789498966,,0.03045920748470844,"IGNITION:guanweiboy,bbbb87",-0.504,channel_growth_short=+0.05;ignition=+2.00;rank_climb=-0.92;steam_growth=+0.07;viewer_growth_short=-1.70,578080
+2026-12-03T16,743893402,WARDOGS,True,99,3036,98,0.2378,0.1612022736130281,,0.0,,-0.505,channel_growth_short=+0.00;rank_climb=-0.80;steam_growth=-0.03;viewer_growth_short=+0.32,1867240
+2026-12-03T16,515025,Overwatch,True,11,35567,97,0.2657,-0.25135816324701843,,-0.020408871631207123,,-0.607,channel_growth_short=-0.03;rank_climb=-0.08;steam_growth=+0.01;viewer_growth_short=-0.50,2357570
+2026-12-03T16,1282866981,Delta Force,True,66,4039,97,0.2662,-0.10004808849773406,,-0.030459207484708574,,-0.696,channel_growth_short=-0.05;rank_climb=-0.44;steam_growth=-0.01;viewer_growth_short=-0.20,2507950
+2026-12-03T16,29452,Virtual Casino,True,47,6148,32,0.1114,-0.23581504230090167,,0.0,,-0.712,channel_growth_short=+0.00;rank_climb=-0.24;viewer_growth_short=-0.47,
+2026-12-03T16,32399,Counter-Strike,True,2,147817,100,0.2486,-0.3943516276399716,,0.0,,-0.744,channel_growth_short=+0.00;steam_growth=+0.04;viewer_growth_short=-0.79,730
+2026-12-03T16,515024,Diablo IV,True,40,8348,98,0.2478,-0.2338194700795228,,-0.010152371464017962,,-0.763,channel_growth_short=-0.02;rank_climb=-0.28;viewer_growth_short=-0.47,2344520
+2026-12-03T16,29056,Knight Online,True,87,3290,55,0.2453,-0.08670737941926918,,-0.018018505502678365,,-1.04,channel_growth_short=-0.03;rank_climb=-0.84;viewer_growth_short=-0.17,389430
+2026-12-03T16,263490,Rust,True,15,33435,99,0.3902,-0.5218902498983709,,0.0,,-1.416,channel_growth_short=+0.00;rank_climb=-0.32;steam_growth=-0.05;viewer_growth_short=-1.04,252490
+2026-12-03T16,512953,ELDEN RING,True,86,3285,100,0.1665,-0.22186419447334843,,0.0,,-1.456,channel_growth_short=+0.00;rank_climb=-1.00;steam_growth=-0.01;viewer_growth_short=-0.44,1245620
+2026-12-03T16,272263131,"Animals, Aquariums, and Zoos",False,77,3609,99,0.1183,-0.32880327407545007,,-0.01005033585350145,,-1.633,channel_growth_short=-0.02;rank_climb=-0.96;viewer_growth_short=-0.66,
+2026-12-03T16,498592,I'm Only Sleeping,True,73,3926,97,0.2305,-0.4063137884612336,,-0.030459207484708574,,-1.778,channel_growth_short=-0.05;rank_climb=-0.92;viewer_growth_short=-0.81,
+2026-12-03T16,417752,Talk Shows & Podcasts,False,59,5297,100,0.2237,-0.7318449647179712,,0.0,,-2.544,channel_growth_short=+0.00;rank_climb=-1.08;viewer_growth_short=-1.46,
+2026-12-03T16,19976,MapleStory,True,95,3236,91,0.296,-1.3549841806221403,,-0.08426034361773985,IGNITION:krapycoco,-4.436,channel_growth_short=-0.13;ignition=+1.00;rank_climb=-2.60;viewer_growth_short=-2.71,216150
+2026-12-03T16,1931693784,Pokémon Champions,True,96,3172,69,0.2516,-0.9219493448983067,,-0.33024168687057687,,-4.619,channel_growth_short=-0.50;rank_climb=-2.28;viewer_growth_short=-1.84,
+2026-12-03T16,456845141,Zenless Zone Zero,True,94,3075,100,0.2527,-1.538701361342322,,0.03045920748470844,,-5.177,channel_growth_short=+0.05;rank_climb=-2.76;steam_growth=+0.62;viewer_growth_short=-3.08,4162040
+2026-12-03T16,55453844,Street Fighter 6,True,98,3141,99,0.3747,-1.272354218614947,,-0.01005033585350145,,-5.254,channel_growth_short=-0.02;rank_climb=-2.68;steam_growth=-0.01;viewer_growth_short=-2.54,1364780
+2026-12-03T16,2083,RuneScape,True,92,3316,42,0.2865,-1.774420631810431,,-0.40546510810816444,,-7.117,channel_growth_short=-0.61;rank_climb=-2.96;viewer_growth_short=-3.55,1343400
