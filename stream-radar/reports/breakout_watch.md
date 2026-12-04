@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-03T16` (UTC). History: 94 snapshots spanning 778h.
-Reference windows: short = `2026-12-02T13`, day = `None`.
+Generated from snapshot `2026-12-04T09` (UTC). History: 95 snapshots spanning 795h.
+Reference windows: short = `2026-12-03T16`, day = `None`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Star Citizen | +4.27 | 72 | 4,007 | +72% | - | 89 | +44% | 0.4327 | IGNITION:knebeltv,arkvenger_tv |
-| 2 | Heroes of Might and Magic III: The Restoration of Erathia | +3.59 | 55 | 5,766 | +92% | - | 50 | +108% | 0.5453 | BREADTH |
-| 3 | ARC Raiders | +3.52 | 38 | 9,002 | +131% | - | 99 | -1% | 0.5391 | IGNITION:nickmercs |
-| 4 | Deadlock | +3.31 | 22 | 20,525 | +68% | - | 100 | +3% | 0.1981 | IGNITION:recrent,zerggyyyy |
-| 5 | Warhammer 40,000: Dawn of War IV | +3.18 | 23 | 21,340 | +125% | - | 100 | +0% | 0.4179 | IGNITION:cohhcarnage |
-| 6 | EA Sports FC 27 | +3.13 | 33 | 10,926 | +105% | - | 98 | -2% | 0.3503 | IGNITION:auziomf |
-| 7 | FINAL FANTASY XIV ONLINE | +2.60 | 65 | 4,299 | +91% | - | 99 | -1% | 0.394 | IGNITION:asmongold247 |
-| 8 | AION 2 | +2.57 | 30 | 11,432 | +3% | - | 100 | +5% | 0.1203 | BREADTH IGNITION:thewhelps,kanonxo |
-| 9 | Old School RuneScape | +2.56 | 28 | 11,202 | +55% | - | 100 | +0% | 0.2394 | IGNITION:sick_nerd |
-| 10 | Mamon King | +2.50 | 97 | 3,141 | - | - | 1 | - | 1.0 | ENTRY IGNITION:ayutarochan |
-| 11 | Edge of Memories | +2.50 | 93 | 3,114 | - | - | 4 | - | 0.9512 | ENTRY IGNITION:alexelcapo |
-| 12 | Uncanny Valley: Checkpoint | +2.50 | 83 | 3,713 | - | - | 2 | - | 0.9442 | ENTRY IGNITION:sleduck |
-| 13 | ACE COMBAT 8: WINGS OF THEVE | +2.50 | 91 | 3,381 | - | - | 50 | - | 0.16 | ENTRY IGNITION:streamdatabase |
-| 14 | DRAGON QUEST MONSTERS: The Withered World | +2.50 | 43 | 7,685 | - | - | 94 | - | 0.3705 | ENTRY IGNITION:phunkroyal |
-| 15 | Hollow Knight: Silksong | +2.50 | 62 | 4,670 | - | - | 100 | - | 0.7655 | ENTRY IGNITION:barbarousking |
+| 1 | DRAGON QUEST MONSTERS: The Withered World | +6.15 | 5 | 74,153 | +865% | - | 100 | +6% | 0.4078 |  |
+| 2 | Delta Force | +5.75 | 21 | 10,803 | +167% | - | 96 | -1% | 0.2094 | IGNITION:bbbb87,qq7925168 |
+| 3 | I'm Only Sleeping | +5.29 | 26 | 7,787 | +98% | - | 100 | +3% | 0.0814 | IGNITION:leva2k,alois_nl |
+| 4 | Street Fighter 6 | +5.07 | 33 | 6,754 | +115% | - | 95 | -4% | 0.2825 | IGNITION:naru0419045 |
+| 5 | Put Out the Sun | +2.50 | 47 | 3,955 | - | - | 1 | - | 1.0 | ENTRY IGNITION:mynthos |
+| 6 | Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island | +2.50 | 87 | 1,540 | - | - | 7 | - | 0.9084 | ENTRY IGNITION:zerost_s |
+| 7 | Overwatch | +2.18 | 4 | 86,870 | +144% | - | 98 | +1% | 0.3355 |  |
+| 8 | ELDEN RING | +2.01 | 58 | 3,118 | -5% | - | 100 | +0% | 0.1382 | IGNITION:streamdatabase |
+| 9 | FINAL FANTASY XIV ONLINE | +1.87 | 42 | 4,170 | -3% | - | 100 | +1% | 0.4659 | IGNITION:asmongold247 |
+| 10 | Hedon Bloodrite | +1.51 | 39 | 4,692 | +14% | - | 1 | -50% | 1.0 | IGNITION:melharucos |
+| 11 | VRChat | +1.50 | 51 | 3,769 | - | - | 47 | - | 0.455 | ENTRY |
+| 12 | Peripeteia | +1.50 | 71 | 2,008 | - | - | 1 | - | 1.0 | ENTRY |
+| 13 | Star Wars: Republic Commando | +1.50 | 74 | 1,941 | - | - | 1 | - | 1.0 | ENTRY |
+| 14 | Where Winds Meet | +1.50 | 68 | 2,133 | - | - | 29 | - | 0.7745 | ENTRY |
+| 15 | Aliens: Dark Descent | +1.50 | 61 | 2,687 | - | - | 1 | - | 1.0 | ENTRY |
 
 ## Ignition alerts
 
@@ -30,31 +30,26 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Super Mario Maker 2 | batora324 | 15,464 | 15,464 | 99% | 27 |
-| Half Sword | elajjaz | 9,593 | 6,734 | 100% | 48 |
-| World of Warships | worldofwarships | 8,883 | 5,440 | 69% | 44 |
-| Machinarium | dunduk | 5,729 | 5,419 | 100% | 60 |
-| ARC Raiders | nickmercs | 11,717 | 4,853 | 54% | 38 |
-| Gothic 1 Remake | karmikkoala | 4,143 | 4,143 | 91% | 63 |
-| Hedon Bloodrite | melharucos | 4,099 | 4,099 | 100% | 71 |
-| Hollow Knight: Silksong | barbarousking | 4,265 | 3,575 | 77% | 62 |
-| Uncanny Valley: Checkpoint | sleduck | 3,968 | 3,506 | 94% | 83 |
-| Lycans 2 | ponce | 4,315 | 3,414 | 100% | 88 |
+| Hedon Bloodrite | melharucos | 4,692 | 4,692 | 100% | 39 |
+| Put Out the Sun | mynthos | 6,624 | 3,955 | 100% | 47 |
+| Path of Exile 2 | jungroan | 3,695 | 2,310 | 56% | 44 |
+| Rayman Legends Retold | majinphil | 3,468 | 1,648 | 58% | 60 |
+| Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island | zerost_s | 10,457 | 1,399 | 91% | 87 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 0.832 | Overwatch | 35,567 | 42,728 |
-| 0.504 | Grand Theft Auto V | 41,152 | 81,599 |
-| 0.444 | Rust | 33,435 | 75,242 |
-| 0.336 | Escape from Tarkov | 10,489 | 31,242 |
-| 0.326 | Dead by Daylight | 16,829 | 51,609 |
-| 0.06 | Football Manager 27 | 3,373 | 56,598 |
-| 0.045 | Delta Force | 4,039 | 90,140 |
-| 0.045 | Cyberpunk 2077 | 3,396 | 76,200 |
-| 0.038 | Phantom Blade Zero | 3,950 | 104,933 |
-| 0.012 | PUBG: BATTLEGROUNDS | 9,701 | 825,775 |
+| 1.673 | Overwatch | 86,870 | 51,938 |
+| 0.241 | Street Fighter 6 | 6,754 | 27,983 |
+| 0.235 | Counter-Strike | 262,827 | 1,119,032 |
+| 0.161 | Marvel Rivals | 9,325 | 57,970 |
+| 0.143 | Dead by Daylight | 7,217 | 50,398 |
+| 0.029 | Rust | 3,779 | 130,590 |
+| 0.029 | Apex Legends | 6,320 | 214,530 |
+| 0.023 | Dota 2 | 22,683 | 999,917 |
+| 0.016 | Slay the Spire II | 1,819 | 116,432 |
+| 0.004 | PUBG: BATTLEGROUNDS | 3,258 | 828,497 |
 
 ---
 
