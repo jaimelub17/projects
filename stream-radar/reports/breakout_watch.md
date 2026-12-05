@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-05T13` (UTC). History: 98 snapshots spanning 823h.
-Reference windows: short = `2026-12-05T02`, day = `2026-12-04T09`.
+Generated from snapshot `2026-12-05T21` (UTC). History: 99 snapshots spanning 831h.
+Reference windows: short = `2026-12-05T13`, day = `2026-12-04T19`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | PUBG: BATTLEGROUNDS | +8.70 | 17 | 26,339 | +1135% | +708% | 99 | +2% | 0.1674 |  |
-| 2 | DRAGON QUEST MONSTERS: The Withered World | +7.53 | 5 | 82,060 | +4040% | +11% | 99 | -1% | 0.5132 |  |
-| 3 | Counter-Strike | +5.88 | 1 | 336,974 | +1523% | +28% | 100 | +1% | 0.2311 |  |
-| 4 | EA Sports FC 27 | +5.87 | 24 | 17,654 | +31% | +475% | 100 | +6% | 0.2236 | IGNITION:st4r1337,dannyaarons |
-| 5 | Street Fighter 6 | +5.31 | 19 | 24,573 | +437% | +264% | 100 | +3% | 0.3196 |  |
-| 6 | Path of Exile 2 | +5.05 | 29 | 11,357 | +74% | +176% | 98 | -2% | 0.1957 | IGNITION:zizaran,madarapoe |
-| 7 | World of Tanks | +4.44 | 13 | 37,476 | +369% | +214% | 99 | +1% | 0.4676 |  |
-| 8 | Goose Goose Duck | +4.25 | 39 | 6,729 | - | - | 8 | - | 0.3314 | ENTRY IGNITION:iceicell,leva2k |
-| 9 | Where Winds Meet | +3.80 | 69 | 3,865 | - | +81% | 78 | - | 0.8127 | ENTRY IGNITION:kr1stw |
-| 10 | Dota 2 | +3.59 | 7 | 68,422 | +215% | +202% | 99 | +1% | 0.1737 |  |
-| 11 | ELDEN RING | +3.44 | 28 | 12,278 | -9% | +294% | 100 | +1% | 0.5583 | IGNITION:krokoboss |
-| 12 | Terraria | +3.29 | 70 | 3,639 | - | - | 52 | - | 0.9351 | ENTRY IGNITION:karmikkoala |
-| 13 | The Ascent | +3.25 | 61 | 4,387 | - | - | 1 | - | 1.0 | ENTRY IGNITION:dunduk |
-| 14 | Quadrillion Carrots | +3.25 | 38 | 6,773 | - | - | 16 | - | 0.9429 | ENTRY IGNITION:mynthos |
-| 15 | They Are Billions | +3.25 | 77 | 3,059 | - | - | 4 | - | 0.8496 | ENTRY IGNITION:pressea |
+| 1 | Rainbow Six Siege | +6.95 | 28 | 14,680 | +345% | +145% | 100 | +2% | 0.3644 | IGNITION:itsspoit,mingo |
+| 2 | Call of Duty: Modern Warfare 4 | +6.52 | 7 | 65,489 | +1839% | +28% | 100 | +4% | 0.2539 |  |
+| 3 | Fortnite | +6.15 | 2 | 378,217 | +496% | +864% | 100 | +0% | 0.3082 |  |
+| 4 | Call of Duty: Warzone | +5.46 | 17 | 37,955 | +662% | +142% | 99 | +2% | 0.2429 |  |
+| 5 | Quadrillion Carrots | +5.32 | 42 | 9,265 | +37% | - | 42 | +162% | 0.5004 | BREADTH ENTRY IGNITION:locklear,insym |
+| 6 | nanos world | +4.73 | 36 | 10,576 | - | +113% | 99 | - | 0.3093 | ENTRY IGNITION:onlyjson |
+| 7 | Battlefield REDSEC | +4.59 | 55 | 6,995 | +141% | +6% | 100 | +257% | 0.1743 | BREADTH |
+| 8 | ROBLOX | +4.38 | 51 | 3,323 | +196% | +126% | 96 | +1% | 0.1429 |  |
+| 9 | The Legend of Zelda: Ocarina of Time | +4.21 | 47 | 7,617 | +98% | +97% | 100 | +0% | 0.3108 | IGNITION:admiralbahroo |
+| 10 | Pokémon Champions | +3.85 | 66 | 5,406 | +66% | +74% | 67 | +8% | 0.653 | IGNITION:pokemon |
+| 11 | Tibia | +3.66 | 14 | 44,412 | +208% | +155% | 99 | -1% | 0.5764 |  |
+| 12 | Marvel Rivals | +3.37 | 20 | 25,067 | +206% | +84% | 97 | +2% | 0.2376 |  |
+| 13 | Arkheron | +3.37 | 85 | 3,978 | - | +443% | 25 | - | 0.5118 | ENTRY IGNITION:grubby |
+| 14 | Geometry Dash | +3.29 | 82 | 3,887 | - | - | 99 | - | 0.5897 | ENTRY IGNITION:zoinkgd |
+| 15 | Voices of the Void | +3.25 | 73 | 4,672 | - | - | 16 | - | 0.9756 | ENTRY IGNITION:limealicious |
 
 ## Ignition alerts
 
@@ -30,29 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| ELDEN RING | krokoboss | 9,464 | 6,855 | 56% | 28 |
-| Quadrillion Carrots | mynthos | 6,624 | 6,386 | 94% | 38 |
-| The Ascent | dunduk | 5,729 | 4,387 | 100% | 61 |
-| Squirrel with a Gun | melharucos | 4,692 | 3,946 | 100% | 68 |
-| Terraria | karmikkoala | 4,143 | 3,403 | 94% | 70 |
-| Where Winds Meet | kr1stw | 4,781 | 3,141 | 81% | 69 |
-| They Are Billions | pressea | 3,442 | 2,599 | 85% | 77 |
-| Pokémon Champions | pokealexvgc | 3,587 | 2,031 | 62% | 71 |
+| Resident Evil 4 | elajjaz | 9,719 | 9,719 | 90% | 37 |
+| The Elder Scrolls V: Skyrim | dawgonosik | 12,022 | 8,301 | 95% | 44 |
+| Slots | gtasty | 11,948 | 6,835 | 99% | 56 |
+| Sid Meier's Civilization V | yogscast | 8,017 | 6,224 | 96% | 60 |
+| Lost Bitcoin | yuuechka | 7,724 | 4,894 | 84% | 62 |
+| Quadrillion Carrots | locklear | 5,873 | 4,636 | 50% | 42 |
+| Voices of the Void | limealicious | 4,558 | 4,558 | 98% | 73 |
+| Am I Nima | baitybait | 5,591 | 4,455 | 67% | 59 |
+| Valor Mortis | dunduk | 5,729 | 4,306 | 100% | 78 |
+| Portal 2 | karmikkoala | 4,167 | 4,167 | 99% | 81 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 0.859 | Overwatch | 47,130 | 54,876 |
-| 0.853 | Street Fighter 6 | 24,573 | 28,816 |
-| 0.448 | ELDEN RING | 12,278 | 27,428 |
-| 0.439 | Grand Theft Auto V | 38,000 | 86,646 |
-| 0.274 | Counter-Strike | 336,974 | 1,228,342 |
-| 0.043 | Rust | 5,859 | 136,865 |
-| 0.04 | Rainbow Six Siege | 3,296 | 82,939 |
-| 0.032 | PUBG: BATTLEGROUNDS | 26,339 | 827,856 |
-| 0.025 | Phantom Blade Zero | 2,338 | 94,164 |
-| 0.024 | Delta Force | 2,333 | 95,370 |
+| 1.008 | Overwatch | 55,314 | 54,876 |
+| 0.45 | Grand Theft Auto V | 38,968 | 86,646 |
+| 0.371 | Marvel Rivals | 25,067 | 67,630 |
+| 0.329 | ELDEN RING | 9,033 | 27,428 |
+| 0.305 | Arena Breakout: Infinite | 7,290 | 23,913 |
+| 0.038 | Dota 2 | 39,495 | 1,028,561 |
+| 0.037 | Counter-Strike | 45,212 | 1,228,342 |
+| 0.031 | Rust | 4,190 | 136,865 |
+| 0.023 | Apex Legends | 5,257 | 225,595 |
+| 0.011 | PUBG: BATTLEGROUNDS | 9,381 | 827,856 |
 
 ---
 
