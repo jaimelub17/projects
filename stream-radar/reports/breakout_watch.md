@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-04T19` (UTC). History: 96 snapshots spanning 805h.
-Reference windows: short = `2026-12-04T09`, day = `2026-12-03T16`.
+Generated from snapshot `2026-12-05T02` (UTC). History: 97 snapshots spanning 812h.
+Reference windows: short = `2026-12-04T19`, day = `2026-12-04T09`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Call of Duty: Modern Warfare 4 | +9.38 | 13 | 50,976 | +1602% | +885% | 95 | -4% | 0.3473 |  |
-| 2 | EA Sports FC 27 | +8.37 | 11 | 54,591 | +1678% | +400% | 100 | +4% | 0.1217 |  |
-| 3 | Knight Online | +8.03 | 53 | 8,043 | +213% | +144% | 99 | +102% | 0.2235 | IGNITION:domenicowaccoo,yaheljr |
-| 4 | Path of Exile 2 | +7.41 | 28 | 18,983 | +362% | +154% | 100 | +64% | 0.3364 | IGNITION:quin69,fubgun |
-| 5 | Slay the Spire II | +6.63 | 33 | 15,838 | +771% | - | 67 | +46% | 0.6456 | ENTRY IGNITION:northernlion |
-| 6 | Star Citizen | +6.22 | 55 | 7,163 | +225% | +79% | 100 | +41% | 0.3258 | IGNITION:knebeltv,arkvenger_tv |
-| 7 | PUBG: BATTLEGROUNDS | +6.08 | 24 | 20,876 | +541% | +115% | 100 | +5% | 0.7043 | IGNITION:sasavot |
-| 8 | Battlefield REDSEC | +5.87 | 61 | 6,575 | +427% | - | 86 | +231% | 0.2887 | ENTRY |
-| 9 | Virtual Casino | +5.24 | 30 | 18,271 | +278% | +197% | 41 | +52% | 0.1198 |  |
-| 10 | Rocket League | +4.71 | 46 | 7,520 | +381% | +46% | 96 | -3% | 0.2735 | IGNITION:mawkzy_ |
-| 11 | ELDEN RING | +4.41 | 47 | 8,217 | +164% | +150% | 100 | +0% | 0.2853 |  |
-| 12 | MARVEL Contest of Champions | +4.25 | 23 | 22,165 | - | - | 40 | - | 0.5222 | ENTRY IGNITION:pepe,cesgod |
-| 13 | Call of Duty: Warzone | +4.19 | 29 | 15,658 | +200% | +11% | 99 | +1% | 0.1862 | IGNITION:camy,chowh1 |
-| 14 | Warhammer 40,000: Dawn of War IV | +4.11 | 25 | 21,036 | +205% | -1% | 99 | -1% | 0.2224 | IGNITION:knekro,grubby |
-| 15 | HUNGER | +4.08 | 22 | 22,907 | +328% | -38% | 99 | +1% | 0.3607 | IGNITION:handofblood,lvndmark |
+| 1 | Debauchery & Magic | +6.17 | 11 | 40,760 | +1237% | - | 7 | +17% | 0.9575 | ENTRY |
+| 2 | ELDEN RING | +5.75 | 26 | 13,463 | +64% | +332% | 99 | -1% | 0.6057 | IGNITION:krokoboss,lilaggy |
+| 3 | Arkheron | +5.34 | 74 | 3,520 | +380% | - | 21 | +162% | 0.5531 | ENTRY |
+| 4 | Marbles on Stream | +4.17 | 53 | 5,456 | - | +227% | 100 | - | 0.3138 | ENTRY |
+| 5 | Genshin Impact | +3.64 | 61 | 4,310 | - | +197% | 97 | - | 0.4919 | ENTRY |
+| 6 | Yu-Gi-Oh! Master Duel | +3.58 | 58 | 4,885 | - | - | 66 | - | 0.8221 | ENTRY IGNITION:dkayed |
+| 7 | VRChat | +3.43 | 38 | 8,198 | +112% | +118% | 100 | +2% | 0.1849 |  |
+| 8 | Rocket League | +3.42 | 42 | 5,935 | -21% | +280% | 99 | +3% | 0.4433 | IGNITION:kaydop |
+| 9 | Can 'Em All | +3.25 | 75 | 3,395 | - | - | 14 | - | 0.6948 | ENTRY IGNITION:chibidoki |
+| 10 | osu! | +3.25 | 60 | 4,628 | - | - | 99 | - | 0.6456 | ENTRY IGNITION:osulive |
+| 11 | Bonehold | +3.25 | 39 | 8,333 | - | - | 1 | - | 1.0 | ENTRY IGNITION:jerma985 |
+| 12 | Thief: The Dark Project Remastered | +3.25 | 30 | 11,463 | - | - | 13 | - | 0.9866 | ENTRY IGNITION:moonmoon |
+| 13 | PowerWash Simulator 2 | +3.25 | 89 | 2,396 | - | - | 35 | - | 0.7467 | ENTRY IGNITION:quarterjade |
+| 14 | The Elder Scrolls V: Skyrim | +3.25 | 51 | 5,801 | - | - | 80 | - | 0.9598 | ENTRY IGNITION:dawgonosik |
+| 15 | MapleStory | +3.23 | 71 | 3,630 | - | +80% | 100 | - | 0.3515 | ENTRY IGNITION:kaise |
 
 ## Ignition alerts
 
@@ -30,31 +30,29 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| PUBG: BATTLEGROUNDS | sasavot | 23,266 | 14,702 | 70% | 24 |
-| MARVEL Contest of Champions | pepe | 11,575 | 11,575 | 52% | 23 |
-| Slay the Spire II | northernlion | 12,901 | 10,225 | 65% | 33 |
-| Dead Space 2 | elajjaz | 9,593 | 9,265 | 99% | 44 |
-| Slots | gtasty | 11,948 | 6,279 | 92% | 58 |
-| Dead Space | dawgonosik | 12,022 | 6,204 | 99% | 64 |
-| Conan: The Black Pyramid | xop0 | 6,569 | 3,709 | 100% | 85 |
-| Clash Royale | narek_cr | 7,662 | 3,607 | 63% | 67 |
-| Hollow Knight: Silksong | barbarousking | 4,265 | 3,443 | 76% | 75 |
-| RESIDENT EVIL: requiem | akarindao | 3,481 | 3,201 | 92% | 94 |
+| Thief: The Dark Project Remastered | moonmoon | 12,395 | 11,309 | 99% | 30 |
+| Bonehold | jerma985 | 10,602 | 8,333 | 100% | 39 |
+| ELDEN RING | krokoboss | 9,464 | 8,154 | 61% | 26 |
+| The Elder Scrolls V: Skyrim | dawgonosik | 12,022 | 5,568 | 96% | 51 |
+| Yu-Gi-Oh! Master Duel | dkayed | 4,016 | 4,016 | 82% | 58 |
+| osu! | osulive | 5,430 | 2,988 | 65% | 60 |
+| Can 'Em All | chibidoki | 3,536 | 2,359 | 69% | 75 |
+| PowerWash Simulator 2 | quarterjade | 3,780 | 1,789 | 75% | 89 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 1.089 | Overwatch | 56,558 | 51,938 |
-| 0.829 | EA Sports FC 27 | 54,591 | 65,846 |
-| 0.481 | Grand Theft Auto V | 37,844 | 78,604 |
-| 0.38 | Dead by Daylight | 19,127 | 50,398 |
-| 0.323 | ELDEN RING | 8,217 | 25,469 |
-| 0.052 | Counter-Strike | 58,254 | 1,119,032 |
-| 0.047 | Rust | 6,105 | 130,590 |
-| 0.041 | Apex Legends | 8,716 | 214,530 |
-| 0.033 | Red Dead Redemption II | 2,636 | 79,335 |
-| 0.025 | PUBG: BATTLEGROUNDS | 20,876 | 828,497 |
+| 0.776 | Overwatch | 42,572 | 54,876 |
+| 0.491 | ELDEN RING | 13,463 | 27,428 |
+| 0.303 | Grand Theft Auto V | 26,213 | 86,646 |
+| 0.217 | Rocket League | 5,935 | 27,331 |
+| 0.187 | Marvel Rivals | 12,622 | 67,630 |
+| 0.028 | Red Dead Redemption II | 2,344 | 84,184 |
+| 0.026 | Rust | 3,506 | 136,865 |
+| 0.021 | Dota 2 | 21,744 | 1,028,561 |
+| 0.017 | Counter-Strike | 20,768 | 1,228,342 |
+| 0.003 | PUBG: BATTLEGROUNDS | 2,132 | 827,856 |
 
 ---
 
