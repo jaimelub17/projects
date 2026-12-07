@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-06T21` (UTC). History: 102 snapshots spanning 855h.
-Reference windows: short = `2026-12-06T13`, day = `2026-12-05T21`.
+Generated from snapshot `2026-12-07T03` (UTC). History: 103 snapshots spanning 861h.
+Reference windows: short = `2026-12-06T21`, day = `2026-12-06T03`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Pokémon Champions | +4.90 | 50 | 8,087 | +130% | +50% | 64 | +16% | 0.517 | IGNITION:pokemon,pokealexvgc |
-| 2 | Quadrillion Carrots | +4.48 | 17 | 39,315 | +128% | +324% | 39 | +34% | 0.4902 |  |
-| 3 | The Binding of Isaac: Repentance | +4.25 | 23 | 19,117 | - | - | 65 | - | 0.689 | ENTRY IGNITION:emiru,shisheyu |
-| 4 | SHRED A BILLION | +4.25 | 35 | 13,262 | - | - | 19 | - | 0.7118 | ENTRY IGNITION:wankilstudio,laink |
-| 5 | nanos world | +4.19 | 30 | 16,508 | - | +56% | 100 | - | 0.2541 | ENTRY IGNITION:mehditdonc,onlyjson |
-| 6 | Call of Duty: Modern Warfare 4 | +4.16 | 13 | 47,870 | +1000% | -27% | 95 | -3% | 0.2314 |  |
-| 7 | The Sims 4 | +3.33 | 28 | 17,178 | - | - | 93 | - | 0.9034 | ENTRY IGNITION:anyme023 |
-| 8 | Black Desert | +3.29 | 54 | 7,310 | +8% | +56% | 100 | +0% | 0.4499 | IGNITION:yofamsteve,choice |
-| 9 | HUNGER | +3.29 | 37 | 11,738 | +113% | -3% | 100 | +0% | 0.4147 | IGNITION:lvndmark,rachtaz |
-| 10 | NARAKA: BLADEPOINT | +3.25 | 74 | 4,445 | - | - | 23 | - | 0.8682 | ENTRY IGNITION:xop0 |
-| 11 | osu! | +3.25 | 45 | 9,246 | - | - | 100 | - | 0.5838 | ENTRY IGNITION:osulive |
-| 12 | Clash Royale | +3.25 | 65 | 5,742 | - | - | 69 | - | 0.2348 | ENTRY IGNITION:bigspincr |
-| 13 | Street Racing Syndicate | +3.25 | 85 | 3,787 | - | - | 1 | - | 1.0 | ENTRY IGNITION:melharucos |
-| 14 | SCRAPSCRAP | +3.25 | 34 | 13,426 | - | - | 30 | - | 0.8082 | ENTRY IGNITION:sylvainlyve |
-| 15 | Big Ice | +3.25 | 90 | 3,543 | - | - | 1 | - | 1.0 | ENTRY IGNITION:insym |
+| 1 | Subnautica 2 | +4.22 | 25 | 11,928 | - | - | 94 | - | 0.6211 | ENTRY IGNITION:ironmouse,cdawg |
+| 2 | FINAL FANTASY XIV ONLINE | +4.01 | 33 | 6,926 | +143% | +88% | 98 | -2% | 0.4941 | IGNITION:asmongold247 |
+| 3 | Queen's Domain | +3.41 | 22 | 13,945 | +247% | - | 57 | -42% | 0.9156 | ENTRY IGNITION:emiru |
+| 4 | Shroom | +3.25 | 27 | 10,484 | - | - | 1 | - | 1.0 | ENTRY IGNITION:vinesauce |
+| 5 | Deep Dish Dungeon | +3.25 | 91 | 2,043 | - | - | 9 | - | 0.8512 | ENTRY IGNITION:grimmi |
+| 6 | Kingdom Come: Deliverance II | +3.25 | 63 | 3,223 | - | - | 34 | - | 0.8954 | ENTRY IGNITION:penta |
+| 7 | DayZ | +2.39 | 49 | 4,317 | +15% | +113% | 89 | -8% | 0.6254 |  |
+| 8 | Virtual Casino | +2.32 | 26 | 11,147 | -10% | +44% | 37 | -18% | 0.3192 | IGNITION:buxexalives,buckefps |
+| 9 | 7 Days to Die | +2.27 | 90 | 2,071 | - | - | 99 | - | 0.5282 | ENTRY |
+| 10 | SMITE 2 | +2.25 | 78 | 2,332 | - | - | 99 | - | 0.44 | ENTRY |
+| 11 | OxyRail | +2.25 | 74 | 2,475 | - | - | 3 | - | 0.9051 | ENTRY |
+| 12 | Attack on Titan 3 | +2.25 | 83 | 2,194 | - | - | 77 | - | 0.7584 | ENTRY |
+| 13 | Super Smash Bros. Brawl | +2.25 | 97 | 1,692 | - | - | 9 | - | 0.9374 | ENTRY |
+| 14 | FTL: Faster Than Light | +2.25 | 100 | 1,614 | - | - | 6 | - | 0.8941 | ENTRY |
+| 15 | Tokyo Xtreme Racer | +2.25 | 67 | 2,836 | - | - | 1 | - | 1.0 | ENTRY |
 
 ## Ignition alerts
 
@@ -30,31 +30,27 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| The Sims 4 | anyme023 | 43,141 | 15,518 | 90% | 28 |
-| The Binding of Isaac: Repentance | emiru | 14,147 | 13,172 | 69% | 23 |
-| SCRAPSCRAP | sylvainlyve | 10,851 | 10,851 | 81% | 34 |
-| Resident Evil 4 | elajjaz | 10,082 | 10,082 | 89% | 40 |
-| SHRED A BILLION | wankilstudio | 9,825 | 9,440 | 71% | 35 |
-| Rainbow Six Siege | itsspoit | 6,169 | 5,909 | 53% | 33 |
-| osu! | osulive | 5,430 | 5,398 | 58% | 45 |
-| Warhammer 40,000: Dawn of War IV | alphacast | 9,767 | 5,142 | 53% | 42 |
-| DRAGON QUEST MONSTERS: The Withered World | akamikarubi | 8,028 | 4,842 | 86% | 66 |
-| Pokémon Champions | pokemon | 6,320 | 4,181 | 52% | 50 |
+| Queen's Domain | emiru | 14,147 | 12,768 | 92% | 22 |
+| Shroom | vinesauce | 10,484 | 10,484 | 100% | 27 |
+| Subnautica 2 | ironmouse | 9,266 | 7,408 | 62% | 25 |
+| Kingdom Come: Deliverance II | penta | 3,333 | 2,886 | 90% | 63 |
+| World of Tanks | dakillzor | 9,154 | 2,470 | 52% | 47 |
+| Deep Dish Dungeon | grimmi | 3,269 | 1,739 | 85% | 91 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 0.772 | Overwatch | 47,215 | 61,139 |
-| 0.544 | Grand Theft Auto V | 50,852 | 93,427 |
-| 0.522 | The Sims 4 | 17,178 | 32,939 |
-| 0.349 | Rocket League | 9,658 | 27,673 |
-| 0.247 | EA Sports FC 27 | 16,522 | 66,767 |
-| 0.036 | Rust | 5,021 | 138,599 |
-| 0.034 | Dota 2 | 37,862 | 1,097,674 |
-| 0.033 | Delta Force | 3,250 | 97,577 |
-| 0.026 | Apex Legends | 6,105 | 232,016 |
-| 0.006 | PUBG: BATTLEGROUNDS | 5,026 | 833,539 |
+| 0.458 | Path of Exile 2 | 9,411 | 20,539 |
+| 0.456 | Overwatch | 27,912 | 61,266 |
+| 0.439 | Subnautica 2 | 11,928 | 27,193 |
+| 0.221 | Marvel Rivals | 19,039 | 86,044 |
+| 0.186 | Rocket League | 5,247 | 28,168 |
+| 0.025 | WARDOGS | 1,511 | 59,291 |
+| 0.024 | Dota 2 | 27,194 | 1,119,683 |
+| 0.017 | Slay the Spire II | 2,138 | 125,887 |
+| 0.013 | Counter-Strike | 16,806 | 1,271,472 |
+| 0.002 | PUBG: BATTLEGROUNDS | 2,043 | 842,275 |
 
 ---
 
