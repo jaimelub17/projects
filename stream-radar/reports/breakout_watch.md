@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-08T18` (UTC). History: 106 snapshots spanning 900h.
-Reference windows: short = `2026-12-08T05`, day = `2026-12-07T15`.
+Generated from snapshot `2026-12-09T04` (UTC). History: 107 snapshots spanning 910h.
+Reference windows: short = `2026-12-08T18`, day = `2026-12-08T05`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Clash Royale | +13.76 | 18 | 34,566 | +1981% | +3011% | 59 | +34% | 0.2745 |  |
-| 2 | Unharvest | +9.28 | 91 | 4,108 | +3669% | - | 12 | +20% | 0.9859 | ENTRY IGNITION:admiralbahroo |
-| 3 | EA Sports FC 27 | +7.24 | 21 | 27,335 | +698% | +125% | 100 | +3% | 0.2059 | IGNITION:easportsfc,auziomf |
-| 4 | ELDEN RING | +5.93 | 31 | 17,275 | +217% | +333% | 95 | -4% | 0.7204 | IGNITION:krokoboss |
-| 5 | Phasmophobia | +5.83 | 37 | 12,534 | - | +341% | 99 | - | 0.2573 | ENTRY IGNITION:insym |
-| 6 | Super Mario Maker 2 | +5.72 | 39 | 13,989 | +628% | - | 15 | +0% | 0.9775 | ENTRY IGNITION:batora324 |
-| 7 | FINAL FANTASY XIV ONLINE | +5.28 | 67 | 5,217 | +202% | +23% | 100 | +245% | 0.3029 | BREADTH IGNITION:asmongold247 |
-| 8 | Rainbow Six Siege | +4.64 | 38 | 12,498 | +108% | +248% | 97 | -3% | 0.4311 | IGNITION:itsspoit |
-| 9 | World of Tanks | +4.43 | 11 | 46,311 | +597% | +10% | 100 | +35% | 0.2427 |  |
-| 10 | Guns of Eschaton | +4.25 | 34 | 15,374 | - | - | 68 | - | 0.6179 | ENTRY IGNITION:elajjaz,blackufa |
-| 11 | RuneScape: Dragonwilds | +4.25 | 57 | 6,861 | - | - | 89 | - | 0.2419 | ENTRY IGNITION:b0aty,sick_nerd |
-| 12 | SCRAPSCRAP | +4.25 | 30 | 17,814 | - | - | 35 | - | 0.6795 | ENTRY IGNITION:fps_shaka,akarindao |
-| 13 | MapleStory | +4.10 | 73 | 5,420 | +131% | - | 72 | -19% | 0.3432 | ENTRY IGNITION:bbbb87,guanweiboy |
-| 14 | Overwatch | +4.05 | 23 | 21,183 | +135% | +44% | 99 | +6% | 0.1147 | IGNITION:aspen,emongg |
-| 15 | Virtual Casino | +3.78 | 26 | 19,843 | +146% | +59% | 48 | +20% | 0.151 | IGNITION:esjanestv |
+| 1 | MapleStory | +4.62 | 34 | 7,602 | +40% | +223% | 91 | +26% | 0.688 | IGNITION:kaise |
+| 2 | FINAL FANTASY XIV ONLINE | +3.92 | 46 | 3,906 | -25% | +126% | 100 | +0% | 0.2683 | IGNITION:asmongold247 |
+| 3 | HATSUNE MIKU: COLORFUL STAGE! | +3.28 | 33 | 8,562 | - | +20% | 14 | - | 0.3047 | ENTRY IGNITION:michimochievee |
+| 4 | Berry Bury Berry | +3.25 | 96 | 1,709 | - | - | 7 | - | 0.9099 | ENTRY IGNITION:lilaggy |
+| 5 | Rewinding Cadence | +3.25 | 61 | 3,520 | - | - | 3 | - | 0.5241 | ENTRY IGNITION:grimmi |
+| 6 | Command & Conquer: Red Alert 3 | +3.25 | 74 | 2,452 | - | - | 2 | - | 0.998 | ENTRY IGNITION:lasqa |
+| 7 | Thief: The Dark Project Remastered | +3.06 | 26 | 10,418 | - | -3% | 11 | - | 0.9819 | ENTRY IGNITION:moonmoon |
+| 8 | Project Zomboid | +2.91 | 71 | 2,643 | - | +65% | 95 | - | 0.1585 | ENTRY |
+| 9 | Overwatch | +2.74 | 7 | 31,924 | +51% | +254% | 98 | -1% | 0.1563 |  |
+| 10 | Hollow Knight: Silksong | +2.53 | 66 | 2,889 | - | +8% | 95 | - | 0.5888 | ENTRY IGNITION:barbarousking |
+| 11 | VRChat | +2.34 | 36 | 7,692 | - | +51% | 100 | - | 0.192 | ENTRY |
+| 12 | Geometry Dash | +2.26 | 79 | 2,294 | - | - | 88 | - | 0.7554 | ENTRY |
+| 13 | Palia | +2.25 | 45 | 4,790 | - | - | 93 | - | 0.3775 | ENTRY |
+| 14 | The Elder Scrolls V: Skyrim | +2.25 | 82 | 2,095 | - | - | 69 | - | 0.58 | ENTRY |
+| 15 | Terrible Lizards | +2.25 | 98 | 1,643 | - | - | 19 | - | 0.9069 | ENTRY |
 
 ## Ignition alerts
 
@@ -30,31 +30,28 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Among Us | peereira7 | 30,257 | 13,895 | 94% | 36 |
-| Super Mario Maker 2 | batora324 | 15,464 | 13,674 | 98% | 39 |
-| ELDEN RING | krokoboss | 12,445 | 12,445 | 72% | 31 |
-| SCRAPSCRAP | fps_shaka | 35,169 | 12,104 | 68% | 30 |
-| Towers of Babble | northernlion | 12,901 | 11,346 | 100% | 44 |
-| Warhammer 40,000: Space Marine II | firsttourguardsman | 9,532 | 9,532 | 63% | 35 |
-| Guns of Eschaton | elajjaz | 10,082 | 9,500 | 62% | 34 |
-| ORDER 13 | skywhywalker | 10,322 | 8,335 | 100% | 50 |
-| Prince of Persia: Warrior Within | dawgonosik | 12,022 | 6,862 | 100% | 56 |
-| Playrooms | laink | 4,681 | 4,311 | 89% | 81 |
+| Thief: The Dark Project Remastered | moonmoon | 12,395 | 10,229 | 98% | 26 |
+| MapleStory | kaise | 9,996 | 5,230 | 69% | 34 |
+| Command & Conquer: Red Alert 3 | lasqa | 4,027 | 2,447 | 100% | 74 |
+| ELDEN RING | krokoboss | 12,445 | 2,353 | 52% | 47 |
+| Rewinding Cadence | grimmi | 3,269 | 1,845 | 52% | 61 |
+| Hollow Knight: Silksong | barbarousking | 4,265 | 1,701 | 59% | 66 |
+| Berry Bury Berry | lilaggy | 4,408 | 1,555 | 91% | 96 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 2.351 | Path of Exile 2 | 38,414 | 16,339 |
-| 1.001 | Warhammer 40,000: Space Marine II | 15,230 | 15,219 |
-| 0.979 | Phasmophobia | 12,534 | 12,803 |
-| 0.636 | ELDEN RING | 17,275 | 27,181 |
-| 0.453 | EA Sports FC 27 | 27,335 | 60,289 |
-| 0.04 | Red Dead Redemption II | 3,277 | 81,717 |
-| 0.037 | Counter-Strike | 43,010 | 1,155,080 |
-| 0.033 | Slay the Spire II | 3,918 | 119,910 |
-| 0.033 | Rust | 3,784 | 116,048 |
-| 0.007 | PUBG: BATTLEGROUNDS | 5,946 | 833,260 |
+| 0.687 | Path of Exile 2 | 9,855 | 14,337 |
+| 0.472 | Overwatch | 31,924 | 67,707 |
+| 0.31 | Phasmophobia | 6,219 | 20,066 |
+| 0.306 | Warhammer 40,000: Space Marine II | 4,375 | 14,317 |
+| 0.305 | The Outlast Trials | 5,502 | 18,065 |
+| 0.02 | Red Dead Redemption II | 1,606 | 79,785 |
+| 0.018 | Dota 2 | 15,187 | 834,057 |
+| 0.015 | Rust | 1,650 | 107,931 |
+| 0.014 | Counter-Strike | 16,443 | 1,143,592 |
+| 0.005 | PUBG: BATTLEGROUNDS | 4,334 | 826,316 |
 
 ---
 
