@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-09T20` (UTC). History: 108 snapshots spanning 926h.
-Reference windows: short = `2026-12-09T04`, day = `2026-12-08T18`.
+Generated from snapshot `2026-12-10T10` (UTC). History: 109 snapshots spanning 940h.
+Reference windows: short = `2026-12-09T20`, day = `2026-12-09T04`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Rocket League | +13.24 | 3 | 139,703 | +5370% | +2350% | 99 | +1% | 0.2196 |  |
-| 2 | Rust | +12.73 | 10 | 50,586 | +2966% | +1237% | 100 | +2% | 0.3428 |  |
-| 3 | nanos world | +6.48 | 37 | 13,118 | - | +209% | 100 | - | 0.3107 | ENTRY IGNITION:mehditdonc,onlyjson |
-| 4 | Warframe | +6.10 | 21 | 18,752 | +1348% | - | 98 | +2% | 0.0852 | ENTRY |
-| 5 | Red Dead Redemption II | +5.77 | 58 | 5,863 | +265% | +79% | 98 | -1% | 0.3372 | IGNITION:cyr |
-| 6 | Petit Planet | +5.61 | 36 | 12,201 | +410% | +107% | 98 | -2% | 0.5477 | IGNITION:antoinedaniel |
-| 7 | Call of Duty: Warzone | +4.79 | 24 | 21,055 | +210% | +33% | 100 | +4% | 0.2115 | IGNITION:chowh1,callofduty |
-| 8 | HELLDIVERS 2 | +4.75 | 41 | 11,567 | - | - | 97 | - | 0.371 | ENTRY IGNITION:bonjwa,shlorox |
-| 9 | ROBLOX | +4.61 | 49 | 7,716 | +298% | - | 98 | +7% | 0.3751 | ENTRY IGNITION:dantes |
-| 10 | Drunken Goddess Reflux | +4.49 | 23 | 24,853 | +147% | +48% | 99 | +1% | 0.3432 | IGNITION:elajjaz,forsen |
-| 11 | World of Tanks | +4.43 | 16 | 38,759 | +891% | -16% | 100 | +16% | 0.2715 |  |
-| 12 | Old School RuneScape | +4.20 | 53 | 8,451 | +65% | +57% | 99 | -1% | 0.2596 | IGNITION:b0aty,faux |
-| 13 | EA Sports FC 27 | +4.11 | 25 | 19,388 | +565% | -29% | 93 | -6% | 0.6419 | IGNITION:mastu |
-| 14 | Minecraft | +4.02 | 11 | 39,036 | +468% | +42% | 100 | +8% | 0.3215 |  |
-| 15 | AION 2 | +3.98 | 46 | 9,211 | +135% | +17% | 96 | +0% | 0.1006 | IGNITION:stoopzz,wakayashi |
+| 1 | Street Fighter 6 | +5.61 | 21 | 11,098 | +204% | +173% | 96 | +0% | 0.4285 | IGNITION:ikoma_dogura |
+| 2 | Counter-Strike | +5.40 | 1 | 240,998 | +197% | +1366% | 97 | +0% | 0.2563 |  |
+| 3 | Rust | +4.72 | 11 | 25,232 | -50% | +1429% | 98 | -2% | 0.1094 |  |
+| 4 | I'm Only Sleeping | +3.64 | 25 | 9,285 | +54% | +114% | 100 | +1% | 0.268 | IGNITION:oilrats |
+| 5 | Outlast II | +3.25 | 75 | 2,384 | - | - | 4 | - | 0.9954 | ENTRY IGNITION:jltomy |
+| 6 | Silver Service | +3.25 | 51 | 4,071 | - | - | 1 | - | 1.0 | ENTRY IGNITION:mynthos |
+| 7 | Blade of Darkness | +3.25 | 67 | 2,665 | - | - | 1 | - | 1.0 | ENTRY IGNITION:karmikkoala |
+| 8 | Creature Kitchen | +3.25 | 60 | 3,407 | - | - | 1 | - | 1.0 | ENTRY IGNITION:cr_vanilla |
+| 9 | Inazuma Eleven | +3.25 | 65 | 2,978 | - | - | 1 | - | 1.0 | ENTRY IGNITION:vodkavdk |
+| 10 | Enter the Gungeon | +3.25 | 77 | 2,131 | - | - | 2 | - | 0.9991 | ENTRY IGNITION:lasqa |
+| 11 | Night Plane | +3.25 | 31 | 7,004 | - | - | 1 | - | 1.0 | ENTRY IGNITION:ironmouse |
+| 12 | Invincible VS | +3.25 | 48 | 4,811 | - | - | 2 | - | 0.9985 | ENTRY IGNITION:maximilian_dood |
+| 13 | PUBG: BATTLEGROUNDS | +2.76 | 30 | 7,886 | -24% | +82% | 94 | -5% | 0.24 | IGNITION:mellstroy,pubg_battlegrounds |
+| 14 | Total War: WARHAMMER III | +2.25 | 88 | 1,814 | - | - | 8 | - | 0.9901 | ENTRY |
+| 15 | Movie Night | +2.25 | 10 | 25,954 | - | - | 11 | - | 0.9985 | ENTRY |
 
 ## Ignition alerts
 
@@ -30,31 +30,30 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Split Fiction | illojuan | 268,511 | 25,823 | 97% | 22 |
-| Fleshbound | joe_bartolozzi | 33,820 | 18,213 | 100% | 30 |
-| EA Sports FC 27 | mastu | 40,182 | 12,445 | 64% | 25 |
-| Petit Planet | antoinedaniel | 11,874 | 6,682 | 55% | 36 |
-| The Isle | hutchmf | 19,352 | 6,529 | 80% | 35 |
-| Prince of Persia: Warrior Within | dawgonosik | 12,022 | 6,407 | 100% | 61 |
-| Divinity II: Ego Draconis | dunduk | 5,729 | 5,027 | 100% | 76 |
-| Elevator | locklear | 5,873 | 4,968 | 100% | 80 |
-| Diablo II: Resurrected | karmikkoala | 4,506 | 4,506 | 79% | 68 |
-| Bellwright | xop0 | 6,569 | 4,043 | 82% | 77 |
+| Night Plane | ironmouse | 9,266 | 7,004 | 100% | 31 |
+| Marathon | k4sen | 67,435 | 6,173 | 69% | 27 |
+| Invincible VS | maximilian_dood | 7,434 | 4,804 | 100% | 48 |
+| Silver Service | mynthos | 6,624 | 4,071 | 100% | 51 |
+| Creature Kitchen | cr_vanilla | 4,206 | 3,407 | 100% | 60 |
+| Inazuma Eleven | vodkavdk | 9,174 | 2,978 | 100% | 65 |
+| Blade of Darkness | karmikkoala | 4,506 | 2,665 | 100% | 67 |
+| Outlast II | jltomy | 17,463 | 2,373 | 100% | 75 |
+| Enter the Gungeon | lasqa | 4,027 | 2,129 | 100% | 77 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 5.482 | Rocket League | 139,703 | 25,484 |
-| 2.717 | Path of Exile 2 | 38,955 | 14,337 |
-| 0.61 | Grand Theft Auto V | 46,216 | 75,737 |
-| 0.527 | Overwatch | 35,689 | 67,707 |
-| 0.469 | Rust | 50,586 | 107,931 |
-| 0.071 | Counter-Strike | 81,146 | 1,143,592 |
-| 0.049 | Dota 2 | 40,742 | 834,057 |
-| 0.047 | Apex Legends | 10,421 | 219,446 |
-| 0.032 | Slay the Spire II | 3,861 | 119,588 |
-| 0.013 | PUBG: BATTLEGROUNDS | 10,387 | 826,316 |
+| 0.489 | Path of Exile 2 | 6,974 | 14,259 |
+| 0.384 | Street Fighter 6 | 11,098 | 28,914 |
+| 0.36 | Rocket League | 9,278 | 25,784 |
+| 0.358 | Grand Theft Auto V | 26,869 | 74,966 |
+| 0.311 | Overwatch | 20,307 | 65,193 |
+| 0.033 | Rainbow Six Siege | 2,549 | 76,398 |
+| 0.033 | Drunken Goddess Reflux | 4,201 | 128,399 |
+| 0.03 | Warframe | 4,889 | 163,823 |
+| 0.017 | Slay the Spire II | 2,054 | 117,619 |
+| 0.009 | PUBG: BATTLEGROUNDS | 7,886 | 913,604 |
 
 ---
 
