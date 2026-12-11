@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-11T05` (UTC). History: 110 snapshots spanning 959h.
-Reference windows: short = `2026-12-10T10`, day = `None`.
+Generated from snapshot `2026-12-11T23` (UTC). History: 111 snapshots spanning 977h.
+Reference windows: short = `2026-12-11T05`, day = `None`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | VRChat | +6.14 | 43 | 5,650 | +135% | - | 100 | +122% | 0.2335 | IGNITION:fanfan,blau |
-| 2 | Petit Planet | +4.12 | 33 | 7,353 | +167% | - | 94 | +0% | 0.4682 | IGNITION:nihmune |
-| 3 | Movie Night | +3.88 | 2 | 101,956 | +293% | - | 19 | +73% | 0.9992 |  |
-| 4 | SCRAPSCRAP | +3.50 | 27 | 11,613 | - | - | 9 | - | 0.5861 | ENTRY IGNITION:jerma985,vinesauce |
-| 5 | FINAL FANTASY XIV ONLINE | +2.97 | 31 | 8,602 | +91% | - | 94 | -6% | 0.7684 | IGNITION:asmongold247 |
-| 6 | Path of Exile 2 | +2.80 | 22 | 14,434 | +107% | - | 96 | -5% | 0.1459 | IGNITION:spicysushi_poe |
-| 7 | Monster Hunter Wilds | +2.50 | 30 | 7,773 | - | - | 97 | - | 0.2847 | ENTRY IGNITION:yoshinama222 |
-| 8 | Divinity II: Ego Draconis | +2.50 | 54 | 4,459 | - | - | 1 | - | 1.0 | ENTRY IGNITION:dunduk |
-| 9 | Nekome: Nazi Hunter | +2.50 | 38 | 6,473 | - | - | 5 | - | 0.3977 | ENTRY IGNITION:barbarousking |
-| 10 | Mirror's Edge | +2.50 | 57 | 4,284 | - | - | 1 | - | 1.0 | ENTRY IGNITION:dawgonosik |
-| 11 | VALORANT | +2.41 | 3 | 78,174 | +214% | - | 95 | -5% | 0.5191 |  |
-| 12 | The Legend of Zelda: Ocarina of Time | +2.35 | 44 | 5,150 | +103% | - | 92 | -4% | 0.1068 |  |
-| 13 | Phasmophobia | +2.32 | 62 | 2,921 | +78% | - | 100 | +1% | 0.2455 |  |
-| 14 | DayZ | +2.15 | 63 | 3,206 | +83% | - | 100 | +2% | 0.7757 |  |
-| 15 | I'm Only Sleeping | +2.00 | 12 | 19,429 | +109% | - | 100 | +0% | 0.2081 |  |
+| 1 | ELDEN RING | +9.95 | 23 | 26,280 | +1361% | - | 99 | +2% | 0.7675 | IGNITION:eliasn97,mahluna |
+| 2 | Path of Exile 2 | +7.35 | 1 | 365,142 | +2430% | - | 99 | +3% | 0.0957 |  |
+| 3 | World of Tanks | +6.88 | 26 | 22,698 | +406% | - | 97 | +45% | 0.587 | IGNITION:skill4ltu,dakillzor |
+| 4 | EA Sports FC 27 | +5.90 | 28 | 18,828 | +510% | - | 100 | +3% | 0.1202 | IGNITION:rocky_ |
+| 5 | Escape from Tarkov | +5.51 | 15 | 34,786 | +697% | - | 96 | -3% | 0.1441 |  |
+| 6 | Marvel Rivals | +5.49 | 3 | 135,454 | +1036% | - | 96 | -3% | 0.1773 |  |
+| 7 | Call of Duty: Modern Warfare 4 | +5.07 | 17 | 33,757 | +760% | - | 93 | -7% | 0.4329 |  |
+| 8 | Teamfight Tactics | +4.47 | 19 | 33,957 | +482% | - | 100 | +8% | 0.2928 |  |
+| 9 | ROBLOX | +4.15 | 42 | 5,556 | +219% | - | 97 | +8% | 0.5014 | IGNITION:kingwoolz |
+| 10 | Black Desert | +3.56 | 60 | 5,630 | +137% | - | 95 | +8% | 0.2151 | IGNITION:choice |
+| 11 | nanos world | +3.50 | 36 | 12,982 | - | - | 98 | - | 0.2708 | ENTRY IGNITION:mehditdonc,onlyjson |
+| 12 | MARVEL Contest of Champions | +3.50 | 30 | 18,257 | - | - | 36 | - | 0.4399 | ENTRY IGNITION:pepe,cesgod |
+| 13 | Rust | +3.21 | 11 | 38,521 | +244% | - | 100 | +4% | 0.0854 |  |
+| 14 | Minecraft | +3.09 | 12 | 28,854 | +259% | - | 97 | +1% | 0.0972 |  |
+| 15 | Drunken Goddess Reflux | +2.94 | 40 | 9,952 | +130% | - | 96 | -3% | 0.3652 | IGNITION:chibidoki |
 
 ## Ignition alerts
 
@@ -30,25 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| SCRAPSCRAP | jerma985 | 10,602 | 6,806 | 59% | 27 |
-| FINAL FANTASY XIV ONLINE | asmongold247 | 6,867 | 6,610 | 77% | 31 |
-| Divinity II: Ego Draconis | dunduk | 5,729 | 4,459 | 100% | 54 |
-| Mirror's Edge | dawgonosik | 12,022 | 4,284 | 100% | 57 |
+| Left 4 Dead 2 | illojuan | 268,511 | 23,424 | 97% | 25 |
+| ELDEN RING | eliasn97 | 54,802 | 20,171 | 77% | 23 |
+| World of Tanks | skill4ltu | 13,324 | 13,324 | 59% | 26 |
+| Camp Whittlewood | alanzoka | 197,538 | 7,807 | 100% | 46 |
+| Star Wars: Republic Commando | dawgonosik | 12,022 | 4,318 | 100% | 74 |
+| Gambonanza | bastighg | 9,418 | 3,428 | 100% | 84 |
+| Max Payne | arrowwoods | 3,488 | 3,342 | 100% | 86 |
+| Quadrillion Carrots | agraelus | 4,650 | 3,160 | 72% | 73 |
+| The Last Stand: Aftermath | karmikkoala | 4,506 | 2,873 | 100% | 96 |
+| ROBLOX | kingwoolz | 3,614 | 2,786 | 50% | 42 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 0.969 | Path of Exile 2 | 14,434 | 14,892 |
-| 0.258 | Monster Hunter Wilds | 7,773 | 30,101 |
-| 0.245 | Overwatch | 14,517 | 59,297 |
-| 0.234 | Rocket League | 6,302 | 26,960 |
-| 0.188 | Grand Theft Auto V | 13,518 | 71,878 |
-| 0.021 | Phantom Blade Zero | 1,412 | 67,374 |
-| 0.015 | Slay the Spire II | 1,758 | 115,668 |
-| 0.015 | Dota 2 | 13,181 | 882,344 |
-| 0.014 | Counter-Strike | 15,705 | 1,140,053 |
-| 0.006 | PUBG: BATTLEGROUNDS | 5,535 | 872,265 |
+| 24.519 | Path of Exile 2 | 365,142 | 14,892 |
+| 2.049 | Marvel Rivals | 135,454 | 66,093 |
+| 1.022 | ELDEN RING | 26,280 | 25,717 |
+| 0.869 | Left 4 Dead 2 | 24,039 | 27,657 |
+| 0.59 | Grand Theft Auto V | 42,385 | 71,878 |
+| 0.04 | Dota 2 | 34,919 | 882,344 |
+| 0.034 | Delta Force | 2,868 | 83,899 |
+| 0.03 | Warframe | 3,723 | 125,283 |
+| 0.023 | Counter-Strike | 25,656 | 1,140,053 |
+| 0.007 | PUBG: BATTLEGROUNDS | 6,253 | 872,265 |
 
 ---
 
