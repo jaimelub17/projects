@@ -1,0 +1,607 @@
+{
+ "response": {
+  "rollup_date": 1796947200,
+  "ranks": [
+   {
+    "rank": 1,
+    "appid": 730,
+    "last_week_rank": 1,
+    "peak_in_game": 1107559
+   },
+   {
+    "rank": 2,
+    "appid": 570,
+    "last_week_rank": 2,
+    "peak_in_game": 881822
+   },
+   {
+    "rank": 3,
+    "appid": 578080,
+    "last_week_rank": 3,
+    "peak_in_game": 860812
+   },
+   {
+    "rank": 4,
+    "appid": 431960,
+    "last_week_rank": 4,
+    "peak_in_game": 110718
+   },
+   {
+    "rank": 5,
+    "appid": 4262460,
+    "last_week_rank": 5,
+    "peak_in_game": 411581
+   },
+   {
+    "rank": 6,
+    "appid": 1422450,
+    "last_week_rank": 6,
+    "peak_in_game": 194846
+   },
+   {
+    "rank": 7,
+    "appid": 2694490,
+    "last_week_rank": 106,
+    "peak_in_game": 573331
+   },
+   {
+    "rank": 8,
+    "appid": 1172470,
+    "last_week_rank": 7,
+    "peak_in_game": 212896
+   },
+   {
+    "rank": 9,
+    "appid": 2868840,
+    "last_week_rank": 8,
+    "peak_in_game": 121592
+   },
+   {
+    "rank": 10,
+    "appid": 4150720,
+    "last_week_rank": -1,
+    "peak_in_game": 100232
+   },
+   {
+    "rank": 11,
+    "appid": 1030300,
+    "last_week_rank": 76,
+    "peak_in_game": 253276
+   },
+   {
+    "rank": 12,
+    "appid": 230410,
+    "last_week_rank": 21,
+    "peak_in_game": 110580
+   },
+   {
+    "rank": 13,
+    "appid": 236390,
+    "last_week_rank": 11,
+    "peak_in_game": 79527
+   },
+   {
+    "rank": 14,
+    "appid": 359550,
+    "last_week_rank": 9,
+    "peak_in_game": 78344
+   },
+   {
+    "rank": 15,
+    "appid": 1938090,
+    "last_week_rank": 10,
+    "peak_in_game": 79092
+   },
+   {
+    "rank": 16,
+    "appid": 3240220,
+    "last_week_rank": 12,
+    "peak_in_game": 102652
+   },
+   {
+    "rank": 17,
+    "appid": 381210,
+    "last_week_rank": 16,
+    "peak_in_game": 56897
+   },
+   {
+    "rank": 18,
+    "appid": 1973530,
+    "last_week_rank": 18,
+    "peak_in_game": 83408
+   },
+   {
+    "rank": 19,
+    "appid": 2767030,
+    "last_week_rank": 17,
+    "peak_in_game": 78179
+   },
+   {
+    "rank": 20,
+    "appid": 322170,
+    "last_week_rank": 15,
+    "peak_in_game": 52659
+   },
+   {
+    "rank": 21,
+    "appid": 2357570,
+    "last_week_rank": 19,
+    "peak_in_game": 56621
+   },
+   {
+    "rank": 22,
+    "appid": 1091500,
+    "last_week_rank": 13,
+    "peak_in_game": 68163
+   },
+   {
+    "rank": 23,
+    "appid": 1174180,
+    "last_week_rank": 14,
+    "peak_in_game": 69550
+   },
+   {
+    "rank": 24,
+    "appid": 553850,
+    "last_week_rank": 37,
+    "peak_in_game": 45305
+   },
+   {
+    "rank": 25,
+    "appid": 252490,
+    "last_week_rank": 20,
+    "peak_in_game": 124762
+   },
+   {
+    "rank": 26,
+    "appid": 440,
+    "last_week_rank": 30,
+    "peak_in_game": 114203
+   },
+   {
+    "rank": 27,
+    "appid": 250900,
+    "last_week_rank": 23,
+    "peak_in_game": 36517
+   },
+   {
+    "rank": 28,
+    "appid": 3065170,
+    "last_week_rank": -1,
+    "peak_in_game": 60686
+   },
+   {
+    "rank": 29,
+    "appid": 413150,
+    "last_week_rank": 25,
+    "peak_in_game": 63701
+   },
+   {
+    "rank": 30,
+    "appid": 271590,
+    "last_week_rank": 24,
+    "peak_in_game": 75463
+   },
+   {
+    "rank": 31,
+    "appid": 105600,
+    "last_week_rank": 28,
+    "peak_in_game": 33315
+   },
+   {
+    "rank": 32,
+    "appid": 227300,
+    "last_week_rank": 27,
+    "peak_in_game": 41918
+   },
+   {
+    "rank": 33,
+    "appid": 438100,
+    "last_week_rank": 31,
+    "peak_in_game": 57236
+   },
+   {
+    "rank": 34,
+    "appid": 4080220,
+    "last_week_rank": 29,
+    "peak_in_game": 58868
+   },
+   {
+    "rank": 35,
+    "appid": 2507950,
+    "last_week_rank": 32,
+    "peak_in_game": 97605
+   },
+   {
+    "rank": 36,
+    "appid": 4115450,
+    "last_week_rank": 22,
+    "peak_in_game": 67982
+   },
+   {
+    "rank": 37,
+    "appid": 550,
+    "last_week_rank": 34,
+    "peak_in_game": 28190
+   },
+   {
+    "rank": 38,
+    "appid": 2807960,
+    "last_week_rank": 35,
+    "peak_in_game": 30941
+   },
+   {
+    "rank": 39,
+    "appid": 108600,
+    "last_week_rank": 50,
+    "peak_in_game": 43620
+   },
+   {
+    "rank": 40,
+    "appid": 3241660,
+    "last_week_rank": 38,
+    "peak_in_game": 27507
+   },
+   {
+    "rank": 41,
+    "appid": 3393110,
+    "last_week_rank": 33,
+    "peak_in_game": 85661
+   },
+   {
+    "rank": 42,
+    "appid": 322330,
+    "last_week_rank": 36,
+    "peak_in_game": 48275
+   },
+   {
+    "rank": 43,
+    "appid": 1808500,
+    "last_week_rank": 46,
+    "peak_in_game": 46407
+   },
+   {
+    "rank": 44,
+    "appid": 394360,
+    "last_week_rank": 40,
+    "peak_in_game": 43183
+   },
+   {
+    "rank": 45,
+    "appid": 284160,
+    "last_week_rank": 41,
+    "peak_in_game": 25174
+   },
+   {
+    "rank": 46,
+    "appid": 1203220,
+    "last_week_rank": 44,
+    "peak_in_game": 56521
+   },
+   {
+    "rank": 47,
+    "appid": 3419430,
+    "last_week_rank": 39,
+    "peak_in_game": 219024
+   },
+   {
+    "rank": 48,
+    "appid": 2272360,
+    "last_week_rank": 26,
+    "peak_in_game": 33663
+   },
+   {
+    "rank": 49,
+    "appid": 252950,
+    "last_week_rank": 47,
+    "peak_in_game": 28406
+   },
+   {
+    "rank": 50,
+    "appid": 1086940,
+    "last_week_rank": 45,
+    "peak_in_game": 38407
+   },
+   {
+    "rank": 51,
+    "appid": 1867240,
+    "last_week_rank": 42,
+    "peak_in_game": 45906
+   },
+   {
+    "rank": 52,
+    "appid": 1665460,
+    "last_week_rank": 52,
+    "peak_in_game": 22095
+   },
+   {
+    "rank": 53,
+    "appid": 2246340,
+    "last_week_rank": 84,
+    "peak_in_game": 27901
+   },
+   {
+    "rank": 54,
+    "appid": 1449850,
+    "last_week_rank": 43,
+    "peak_in_game": 21922
+   },
+   {
+    "rank": 55,
+    "appid": 4348910,
+    "last_week_rank": 54,
+    "peak_in_game": 50838
+   },
+   {
+    "rank": 56,
+    "appid": 4000,
+    "last_week_rank": 49,
+    "peak_in_game": 30444
+   },
+   {
+    "rank": 57,
+    "appid": 1905180,
+    "last_week_rank": 56,
+    "peak_in_game": 31582
+   },
+   {
+    "rank": 58,
+    "appid": 1623730,
+    "last_week_rank": 77,
+    "peak_in_game": 41979
+   },
+   {
+    "rank": 59,
+    "appid": 3065800,
+    "last_week_rank": -1,
+    "peak_in_game": 29632
+   },
+   {
+    "rank": 60,
+    "appid": 3405690,
+    "last_week_rank": 58,
+    "peak_in_game": 22118
+   },
+   {
+    "rank": 61,
+    "appid": 2483190,
+    "last_week_rank": 55,
+    "peak_in_game": 19183
+   },
+   {
+    "rank": 62,
+    "appid": 489830,
+    "last_week_rank": 57,
+    "peak_in_game": 28625
+   },
+   {
+    "rank": 63,
+    "appid": 292030,
+    "last_week_rank": 70,
+    "peak_in_game": 25673
+   },
+   {
+    "rank": 64,
+    "appid": 204450,
+    "last_week_rank": -1,
+    "peak_in_game": 10281
+   },
+   {
+    "rank": 65,
+    "appid": 1364780,
+    "last_week_rank": 69,
+    "peak_in_game": 30148
+   },
+   {
+    "rank": 66,
+    "appid": 1222670,
+    "last_week_rank": 59,
+    "peak_in_game": 27021
+   },
+   {
+    "rank": 67,
+    "appid": 4530370,
+    "last_week_rank": 63,
+    "peak_in_game": 55396
+   },
+   {
+    "rank": 68,
+    "appid": 1245620,
+    "last_week_rank": 65,
+    "peak_in_game": 26248
+   },
+   {
+    "rank": 69,
+    "appid": 291550,
+    "last_week_rank": 74,
+    "peak_in_game": 14126
+   },
+   {
+    "rank": 70,
+    "appid": 1366800,
+    "last_week_rank": 62,
+    "peak_in_game": 42209
+   },
+   {
+    "rank": 71,
+    "appid": 4126040,
+    "last_week_rank": 73,
+    "peak_in_game": 29145
+   },
+   {
+    "rank": 72,
+    "appid": 892970,
+    "last_week_rank": 61,
+    "peak_in_game": 34500
+   },
+   {
+    "rank": 73,
+    "appid": 289070,
+    "last_week_rank": 68,
+    "peak_in_game": 34110
+   },
+   {
+    "rank": 74,
+    "appid": 552990,
+    "last_week_rank": 51,
+    "peak_in_game": 31621
+   },
+   {
+    "rank": 75,
+    "appid": 960090,
+    "last_week_rank": 48,
+    "peak_in_game": 12730
+   },
+   {
+    "rank": 76,
+    "appid": 739630,
+    "last_week_rank": 95,
+    "peak_in_game": 18405
+   },
+   {
+    "rank": 77,
+    "appid": 1281930,
+    "last_week_rank": 72,
+    "peak_in_game": 23596
+   },
+   {
+    "rank": 78,
+    "appid": 261550,
+    "last_week_rank": 91,
+    "peak_in_game": 34594
+   },
+   {
+    "rank": 79,
+    "appid": 3513350,
+    "last_week_rank": 85,
+    "peak_in_game": 10386
+   },
+   {
+    "rank": 80,
+    "appid": 221100,
+    "last_week_rank": 80,
+    "peak_in_game": 43718
+   },
+   {
+    "rank": 81,
+    "appid": 1361210,
+    "last_week_rank": 164,
+    "peak_in_game": 20073
+   },
+   {
+    "rank": 82,
+    "appid": 294100,
+    "last_week_rank": 71,
+    "peak_in_game": 30991
+   },
+   {
+    "rank": 83,
+    "appid": 3678970,
+    "last_week_rank": 64,
+    "peak_in_game": 64784
+   },
+   {
+    "rank": 84,
+    "appid": 4162040,
+    "last_week_rank": 67,
+    "peak_in_game": 11459
+   },
+   {
+    "rank": 85,
+    "appid": 244210,
+    "last_week_rank": 78,
+    "peak_in_game": 13942
+   },
+   {
+    "rank": 86,
+    "appid": 1144200,
+    "last_week_rank": 66,
+    "peak_in_game": 14459
+   },
+   {
+    "rank": 87,
+    "appid": 2300320,
+    "last_week_rank": 83,
+    "peak_in_game": 34504
+   },
+   {
+    "rank": 88,
+    "appid": 594650,
+    "last_week_rank": 93,
+    "peak_in_game": 28911
+   },
+   {
+    "rank": 89,
+    "appid": 367520,
+    "last_week_rank": 129,
+    "peak_in_game": 16303
+   },
+   {
+    "rank": 90,
+    "appid": 1304930,
+    "last_week_rank": 125,
+    "peak_in_game": 16948
+   },
+   {
+    "rank": 91,
+    "appid": 1426210,
+    "last_week_rank": 53,
+    "peak_in_game": 34128
+   },
+   {
+    "rank": 92,
+    "appid": 1818450,
+    "last_week_rank": 116,
+    "peak_in_game": 39858
+   },
+   {
+    "rank": 93,
+    "appid": 813780,
+    "last_week_rank": 86,
+    "peak_in_game": 21664
+   },
+   {
+    "rank": 94,
+    "appid": 1142710,
+    "last_week_rank": 79,
+    "peak_in_game": 24206
+   },
+   {
+    "rank": 95,
+    "appid": 3527290,
+    "last_week_rank": 81,
+    "peak_in_game": 12384
+   },
+   {
+    "rank": 96,
+    "appid": 4019220,
+    "last_week_rank": 105,
+    "peak_in_game": 16456
+   },
+   {
+    "rank": 97,
+    "appid": 714010,
+    "last_week_rank": 87,
+    "peak_in_game": 5681
+   },
+   {
+    "rank": 98,
+    "appid": 251570,
+    "last_week_rank": 98,
+    "peak_in_game": 24531
+   },
+   {
+    "rank": 99,
+    "appid": 2073620,
+    "last_week_rank": 94,
+    "peak_in_game": 23404
+   },
+   {
+    "rank": 100,
+    "appid": 3224770,
+    "last_week_rank": 90,
+    "peak_in_game": 10625
+   }
+  ]
+ }
+}
