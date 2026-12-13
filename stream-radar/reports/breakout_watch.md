@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-12T14` (UTC). History: 112 snapshots spanning 992h.
-Reference windows: short = `2026-12-11T23`, day = `2026-12-11T05`.
+Generated from snapshot `2026-12-13T06` (UTC). History: 113 snapshots spanning 1008h.
+Reference windows: short = `2026-12-12T14`, day = `2026-12-11T23`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Black Desert | +8.31 | 17 | 28,203 | +401% | +1086% | 100 | +5% | 0.2932 |  |
-| 2 | PUBG: BATTLEGROUNDS | +6.93 | 10 | 39,126 | +526% | +607% | 100 | +1% | 0.1625 |  |
-| 3 | Street Fighter 6 | +6.18 | 29 | 13,886 | - | +287% | 96 | - | 0.224 | ENTRY IGNITION:guanweiboy,liang_0714 |
-| 4 | Rocket League | +5.97 | 8 | 53,336 | +282% | +746% | 100 | +2% | 0.218 |  |
-| 5 | Dota 2 | +5.45 | 3 | 120,163 | +244% | +812% | 96 | +0% | 0.307 |  |
-| 6 | ELDEN RING | +5.38 | 28 | 14,882 | -43% | +727% | 100 | +1% | 0.232 | IGNITION:lilaggy,bonjwa |
-| 7 | World of Tanks | +4.50 | 15 | 31,840 | +40% | +609% | 100 | +3% | 0.2236 |  |
-| 8 | Apex Legends | +3.77 | 24 | 15,912 | +75% | +86% | 98 | -1% | 0.3397 | IGNITION:entych,ramuneshiranami |
-| 9 | Path of Exile 2 | +3.69 | 2 | 174,411 | -52% | +1108% | 100 | +1% | 0.0765 |  |
-| 10 | Warframe | +3.64 | 31 | 10,807 | +190% | +52% | 100 | +6% | 0.7906 | IGNITION:cohhcarnage |
-| 11 | Counter-Strike | +3.42 | 4 | 55,877 | +118% | +256% | 100 | +3% | 0.152 |  |
-| 12 | Phantom Blade Zero | +3.36 | 73 | 4,070 | - | +188% | 100 | - | 0.5432 | ENTRY |
-| 13 | Where Winds Meet | +3.25 | 59 | 4,887 | - | - | 79 | - | 0.4588 | ENTRY IGNITION:failverde |
-| 14 | STAR WARS: Galactic Racer | +3.25 | 70 | 4,260 | - | - | 10 | - | 0.9969 | ENTRY IGNITION:mynthos |
-| 15 | Others | +3.25 | 23 | 23,334 | - | - | 8 | - | 0.9989 | ENTRY IGNITION:indegnasen0706 |
+| 1 | I'm Only Sleeping | +8.20 | 23 | 12,776 | +140% | +360% | 98 | -2% | 0.1744 | IGNITION:handofblood,oilrats |
+| 2 | Deadlock | +4.32 | 9 | 22,052 | +198% | +148% | 98 | +0% | 0.3549 |  |
+| 3 | Dawson Oaks Trailer Park | +4.25 | 47 | 52,589 | - | - | 8 | - | 0.9099 | ENTRY IGNITION:theburntpeanut,gingy |
+| 4 | osu! | +4.04 | 10 | 24,206 | +411% | - | 100 | +2% | 0.6167 | ENTRY |
+| 5 | Genshin Impact | +3.86 | 55 | 3,964 | +83% | +32% | 100 | +3% | 0.6852 | IGNITION:zy0xxx |
+| 6 | Meltdown Crew | +3.63 | 30 | 8,450 | +140% | - | 12 | +9% | 0.8349 | ENTRY IGNITION:ironmouse |
+| 7 | MapleStory | +3.25 | 34 | 7,379 | - | - | 99 | - | 0.709 | ENTRY IGNITION:kaise |
+| 8 | The Elder Scrolls III: Morrowind | +3.25 | 76 | 2,688 | - | - | 9 | - | 0.9851 | ENTRY IGNITION:melharucos |
+| 9 | Need for Speed: Undercover | +3.25 | 66 | 3,421 | - | - | 1 | - | 1.0 | ENTRY IGNITION:dunduk |
+| 10 | Dreamcore | +3.25 | 78 | 2,260 | - | - | 1 | - | 1.0 | ENTRY IGNITION:grimmi |
+| 11 | WarCraft II: Tides of Darkness | +3.25 | 92 | 1,918 | - | - | 4 | - | 0.9969 | ENTRY IGNITION:karmikkoala |
+| 12 | OUTLiER | +3.25 | 50 | 4,426 | - | - | 6 | - | 0.9941 | ENTRY IGNITION:sumomo_x |
+| 13 | StarCraft: Remastered | +3.25 | 97 | 1,742 | - | - | 1 | - | 1.0 | ENTRY IGNITION:arrowwoods |
+| 14 | TEMPPAL: OVERGEARED | +3.25 | 72 | 3,146 | - | - | 3 | - | 0.8411 | ENTRY IGNITION:never_loses |
+| 15 | Scary Baboon | +3.25 | 60 | 3,952 | - | - | 3 | - | 0.9995 | ENTRY IGNITION:vargskelethor |
 
 ## Ignition alerts
 
@@ -30,31 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Others | indegnasen0706 | 23,309 | 23,309 | 100% | 23 |
-| Attack on Titan 3 | yaritaiji | 23,136 | 23,136 | 96% | 22 |
-| Warframe | cohhcarnage | 10,248 | 8,544 | 79% | 31 |
-| Mobile Legends: Bang Bang | tpabomah | 5,836 | 5,088 | 53% | 34 |
-| Cloverpit | dunduk | 5,729 | 4,466 | 100% | 65 |
-| STAR WARS: Galactic Racer | mynthos | 6,624 | 4,247 | 100% | 70 |
-| Crysis 3 | melharucos | 6,065 | 3,865 | 100% | 77 |
-| The Last Stand: Aftermath | karmikkoala | 4,506 | 3,525 | 100% | 84 |
-| Mafia II: Definitive Edition | whylollycry | 4,361 | 3,525 | 100% | 82 |
-| osu! | osulive | 5,430 | 3,128 | 66% | 61 |
+| Dawson Oaks Trailer Park | theburntpeanut | 64,330 | 47,850 | 91% | 47 |
+| Meltdown Crew | ironmouse | 9,266 | 7,055 | 83% | 30 |
+| MapleStory | kaise | 9,996 | 5,232 | 71% | 34 |
+| OUTLiER | sumomo_x | 12,674 | 4,400 | 99% | 50 |
+| Scary Baboon | vargskelethor | 4,312 | 3,950 | 100% | 60 |
+| World of Tanks | dakillzor | 9,154 | 3,555 | 65% | 42 |
+| Need for Speed: Undercover | dunduk | 5,729 | 3,421 | 100% | 66 |
+| Genshin Impact | zy0xxx | 4,886 | 2,716 | 69% | 55 |
+| The Elder Scrolls III: Morrowind | melharucos | 6,065 | 2,648 | 99% | 76 |
+| TEMPPAL: OVERGEARED | never_loses | 7,630 | 2,646 | 84% | 72 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 1.878 | Rocket League | 53,336 | 28,406 |
-| 0.63 | Grand Theft Auto V | 47,506 | 75,463 |
-| 0.567 | ELDEN RING | 14,882 | 26,248 |
-| 0.461 | Street Fighter 6 | 13,886 | 30,148 |
-| 0.355 | Overwatch | 20,092 | 56,621 |
-| 0.054 | AION 2 | 4,647 | 85,661 |
-| 0.05 | Counter-Strike | 55,877 | 1,107,559 |
-| 0.045 | PUBG: BATTLEGROUNDS | 39,126 | 860,812 |
-| 0.038 | Deadlock | 7,407 | 194,846 |
-| 0.026 | Hollow Knight: Silksong | 6,662 | 253,276 |
+| 0.267 | Overwatch | 16,217 | 60,682 |
+| 0.185 | Grand Theft Auto V | 15,315 | 82,699 |
+| 0.179 | Rocket League | 5,106 | 28,536 |
+| 0.173 | Marvel Rivals | 15,311 | 88,532 |
+| 0.171 | Path of Exile 2 | 107,823 | 629,372 |
+| 0.03 | Counter-Strike | 40,400 | 1,357,366 |
+| 0.024 | Warframe | 2,675 | 112,258 |
+| 0.018 | Hollow Knight: Silksong | 3,113 | 174,989 |
+| 0.013 | Dota 2 | 12,085 | 942,089 |
+| 0.01 | PUBG: BATTLEGROUNDS | 8,465 | 882,967 |
 
 ---
 
