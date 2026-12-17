@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-17T12` (UTC). History: 121 snapshots spanning 1110h.
-Reference windows: short = `2026-12-17T05`, day = `2026-12-16T17`.
+Generated from snapshot `2026-12-17T18` (UTC). History: 122 snapshots spanning 1116h.
+Reference windows: short = `2026-12-17T12`, day = `2026-12-16T17`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Warframe | +7.10 | 37 | 7,215 | +323% | +198% | 97 | -3% | 0.8337 | IGNITION:ironmouse |
-| 2 | Black Desert | +6.33 | 28 | 10,737 | +166% | +110% | 100 | +1% | 0.114 | IGNITION:quendya_,blackdesertgame |
-| 3 | Street Fighter 6 | +5.12 | 21 | 17,778 | +17% | +199% | 100 | +10% | 0.0897 | IGNITION:mago2dgod,liang_0714 |
-| 4 | I'm Only Sleeping | +4.88 | 32 | 8,428 | +112% | +95% | 100 | +1% | 0.3336 | IGNITION:kanonxo |
-| 5 | Grand Theft Auto V | +4.77 | 2 | 149,285 | +936% | +3% | 100 | +3% | 0.1981 |  |
-| 6 | Hearthstone | +4.29 | 36 | 8,169 | +121% | -13% | 72 | +60% | 0.2689 | IGNITION:jeefhs,rdulive |
-| 7 | Eternal Return | +4.25 | 76 | 2,663 | - | - | 27 | - | 0.4288 | ENTRY IGNITION:yutapongo,zerost_s |
-| 8 | Azur Promilia | +3.81 | 40 | 6,681 | +164% | - | 53 | +8% | 0.3823 | ENTRY IGNITION:failverde |
-| 9 | Attack on Titan 3 | +3.64 | 9 | 39,513 | - | +226% | 67 | - | 0.9446 | ENTRY |
-| 10 | Nioh 3 | +3.52 | 38 | 7,259 | +83% | - | 94 | +45% | 0.3832 | ENTRY IGNITION:blusewilly_retry |
-| 11 | Fire Up the Stadium | +3.25 | 49 | 5,231 | - | - | 6 | - | 0.9952 | ENTRY IGNITION:dmitry_lixxx |
-| 12 | Bear's Restaurant | +3.25 | 26 | 11,997 | - | - | 1 | - | 1.0 | ENTRY IGNITION:indegnasen0706 |
-| 13 | Fear & Hunger 2: Termina | +3.25 | 75 | 2,682 | - | - | 1 | - | 1.0 | ENTRY IGNITION:dunduk |
-| 14 | Dirt Town | +3.25 | 43 | 6,175 | - | - | 33 | - | 0.7474 | ENTRY IGNITION:kr1stw |
-| 15 | just volleyball | +3.25 | 50 | 4,921 | - | - | 12 | - | 0.7773 | ENTRY IGNITION:gutitubo |
+| 1 | Delta Force | +6.43 | 31 | 15,636 | +125% | +287% | 97 | -2% | 0.1731 | IGNITION:cloakzy,summit1g |
+| 2 | nanos world | +6.35 | 49 | 9,223 | - | +198% | 99 | - | 0.2193 | ENTRY IGNITION:onlyjson,xrick75 |
+| 3 | Rocket League | +5.96 | 21 | 22,836 | +326% | +94% | 100 | +0% | 0.321 | IGNITION:peereira7,paache_ |
+| 4 | EA Sports FC 27 | +5.69 | 23 | 22,457 | +492% | +90% | 100 | +5% | 0.1743 | IGNITION:auziomf |
+| 5 | Rainbow Six Siege | +5.54 | 20 | 23,825 | +457% | +217% | 97 | -3% | 0.7856 |  |
+| 6 | Warframe | +5.45 | 48 | 8,812 | +22% | +264% | 98 | +1% | 0.4336 | IGNITION:silvervale,laynalazar |
+| 7 | Street Fighter 6 | +5.27 | 24 | 22,602 | +27% | +280% | 100 | +0% | 0.6258 | IGNITION:fps_shaka,ren_kisaragi__ |
+| 8 | World of Warships | +5.07 | 34 | 13,793 | - | +181% | 58 | - | 0.7942 | ENTRY IGNITION:worldofwarships |
+| 9 | Minecraft | +4.47 | 10 | 59,176 | +410% | +172% | 91 | -5% | 0.355 |  |
+| 10 | Queen's Domain | +4.25 | 69 | 5,556 | - | - | 74 | - | 0.4559 | ENTRY IGNITION:phunkroyal,distortion2 |
+| 11 | Fortnite | +3.93 | 4 | 83,604 | +480% | +34% | 99 | +3% | 0.0794 |  |
+| 12 | Star Citizen | +3.89 | 65 | 6,177 | +129% | -12% | 98 | +66% | 0.4083 | IGNITION:knebeltv,arkvenger_tv |
+| 13 | Knight Online | +3.71 | 64 | 6,207 | +190% | +18% | 99 | +115% | 0.1203 |  |
+| 14 | Marvel Rivals | +3.70 | 29 | 13,625 | +75% | +40% | 99 | -1% | 0.1861 | IGNITION:symfuhny,toniki |
+| 15 | Deadlock | +3.57 | 30 | 13,803 | +67% | +34% | 98 | +0% | 0.1613 | IGNITION:mikaels1,jamside |
 
 ## Ignition alerts
 
@@ -30,29 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Bear's Restaurant | indegnasen0706 | 23,309 | 11,997 | 100% | 26 |
-| Warframe | ironmouse | 9,266 | 6,015 | 83% | 37 |
-| Fire Up the Stadium | dmitry_lixxx | 8,290 | 5,206 | 100% | 49 |
-| Dirt Town | kr1stw | 4,967 | 4,615 | 75% | 43 |
-| just volleyball | gutitubo | 5,333 | 3,825 | 78% | 50 |
-| Fear Not: Christmas Night | sterzik | 4,518 | 2,937 | 100% | 72 |
-| Fear & Hunger 2: Termina | dunduk | 5,729 | 2,682 | 100% | 75 |
-| Codenames | ponce | 4,315 | 2,669 | 85% | 68 |
+| Street Fighter 6 | fps_shaka | 39,463 | 14,145 | 63% | 24 |
+| World of Warships | worldofwarships | 10,955 | 10,955 | 79% | 34 |
+| Slay the Spire II | northernlion | 12,901 | 9,567 | 70% | 35 |
+| Resident Evil 4 | elajjaz | 10,082 | 8,614 | 89% | 47 |
+| 10 Million Pixels | knekro | 8,919 | 6,185 | 96% | 60 |
+| Kingdom Come: Deliverance II | cohhcarnage | 10,248 | 5,811 | 74% | 52 |
+| MAR: Millions Are Rising | admiralbahroo | 4,913 | 4,263 | 100% | 84 |
+| the cabin game | insym | 4,922 | 4,111 | 91% | 83 |
+| GeoGuessr | bonjwa | 10,237 | 3,834 | 78% | 75 |
+| Gilla | leha_paws | 5,942 | 3,328 | 98% | 97 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 2.239 | Grand Theft Auto V | 149,285 | 66,664 |
-| 1.063 | ARK: Survival Ascended | 31,157 | 29,321 |
-| 0.715 | Escape from Tarkov | 20,526 | 28,716 |
-| 0.622 | Street Fighter 6 | 17,778 | 28,581 |
-| 0.276 | AION 2 | 27,992 | 101,271 |
-| 0.045 | Drunken Goddess Reflux | 2,075 | 45,694 |
-| 0.045 | Deadlock | 8,269 | 185,816 |
-| 0.036 | Hollow Knight: Silksong | 2,159 | 59,614 |
-| 0.029 | Counter-Strike | 34,993 | 1,216,964 |
-| 0.01 | PUBG: BATTLEGROUNDS | 7,921 | 828,370 |
+| 2.915 | ARK: Survival Ascended | 85,482 | 29,321 |
+| 1.126 | Escape from Tarkov | 32,330 | 28,716 |
+| 0.807 | Grand Theft Auto V | 53,808 | 66,664 |
+| 0.791 | Street Fighter 6 | 22,602 | 28,581 |
+| 0.771 | Rocket League | 22,836 | 29,605 |
+| 0.074 | Deadlock | 13,803 | 185,816 |
+| 0.073 | Apex Legends | 13,851 | 190,507 |
+| 0.063 | Red Dead Redemption II | 3,535 | 56,168 |
+| 0.061 | Counter-Strike | 74,317 | 1,216,964 |
+| 0.009 | PUBG: BATTLEGROUNDS | 7,735 | 828,370 |
 
 ---
 
