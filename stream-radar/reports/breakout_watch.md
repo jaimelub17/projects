@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-16T17` (UTC). History: 118 snapshots spanning 1091h.
-Reference windows: short = `2026-12-16T05`, day = `2026-12-15T11`.
+Generated from snapshot `2026-12-17T00` (UTC). History: 119 snapshots spanning 1098h.
+Reference windows: short = `2026-12-16T17`, day = `2026-12-16T05`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | ARK: Survival Ascended | +10.21 | 4 | 83,750 | +1320% | +1995% | 99 | +0% | 0.3897 |  |
-| 2 | AION 2 | +8.83 | 15 | 30,610 | +836% | +939% | 99 | +4% | 0.1093 |  |
-| 3 | Star Citizen | +8.10 | 55 | 7,035 | +278% | +300% | 98 | +36% | 0.2682 | IGNITION:knebeltv,arkvenger_tv |
-| 4 | Call of Duty: Warzone | +7.01 | 27 | 16,258 | +215% | +418% | 97 | -2% | 0.2107 | IGNITION:camy,chowh1 |
-| 5 | World of Tanks | +6.17 | 12 | 43,881 | +927% | +206% | 97 | +11% | 0.1817 |  |
-| 6 | DayZ | +5.91 | 42 | 9,514 | +177% | +373% | 100 | +1% | 0.5589 | IGNITION:zzord2001 |
-| 7 | Virtual Casino | +5.84 | 28 | 15,001 | +251% | +231% | 21 | +17% | 0.5562 | IGNITION:yuuri22 |
-| 8 | EA Sports FC 27 | +4.93 | 33 | 11,825 | +321% | +140% | 97 | -1% | 0.3736 | IGNITION:auziomf |
-| 9 | Heroes of Might and Magic III: The Restoration of Erathia | +4.84 | 65 | 5,323 | - | +196% | 49 | - | 0.535 | ENTRY IGNITION:heroes_hub |
-| 10 | Knight Online | +4.49 | 66 | 5,260 | - | +226% | 77 | - | 0.1129 | ENTRY |
-| 11 | Fortnite | +4.49 | 6 | 62,440 | +170% | +528% | 100 | +6% | 0.1534 |  |
-| 12 | Grand Theft Auto V | +4.35 | 2 | 144,832 | +814% | +0% | 97 | +0% | 0.1709 |  |
-| 13 | The Binding of Isaac: Repentance | +4.25 | 87 | 3,591 | - | - | 61 | - | 0.582 | ENTRY IGNITION:mynthos,shisheyu |
-| 14 | STAR WARS: Galactic Racer | +4.25 | 46 | 8,354 | - | - | 13 | - | 0.5559 | ENTRY IGNITION:knekro,revenant |
-| 15 | Minecraft | +3.98 | 18 | 21,769 | +293% | +182% | 95 | -4% | 0.0729 |  |
+| 1 | Queen's Domain | +6.30 | 59 | 5,653 | - | +237% | 80 | - | 0.4941 | ENTRY IGNITION:bonjwachill,distortion2 |
+| 2 | Madden NFL 27 | +6.29 | 23 | 19,908 | - | +793% | 99 | - | 0.883 | ENTRY IGNITION:eamaddennfl |
+| 3 | Rainbow Six Siege | +5.48 | 13 | 35,634 | +374% | +456% | 98 | -2% | 0.7654 |  |
+| 4 | HELLDIVERS 2 | +5.47 | 39 | 9,577 | - | +224% | 100 | - | 0.4635 | ENTRY IGNITION:gingy,willerz |
+| 5 | nanos world | +5.33 | 36 | 11,703 | +278% | - | 100 | -5% | 0.1738 | ENTRY IGNITION:onlyjson,mehditdonc |
+| 6 | Call of Duty: Modern Warfare 4 | +5.26 | 28 | 12,288 | +179% | +191% | 94 | -6% | 0.2419 | IGNITION:scump,zoomaa |
+| 7 | AION 2 | +4.58 | 11 | 38,075 | +24% | +1064% | 98 | -1% | 0.1814 |  |
+| 8 | Warframe | +4.47 | 54 | 5,566 | +130% | +197% | 100 | +0% | 0.4759 | IGNITION:limealicious |
+| 9 | SHRED A BILLION | +4.25 | 46 | 8,102 | - | - | 8 | - | 0.424 | ENTRY IGNITION:ray,chibidoki |
+| 10 | Rocket League | +4.20 | 25 | 16,508 | +40% | +255% | 90 | -8% | 0.3723 | IGNITION:itachi,kaydop |
+| 11 | Virtual Casino | +4.15 | 26 | 15,948 | +6% | +273% | 38 | +81% | 0.1267 | BREADTH |
+| 12 | MapleStory | +3.41 | 67 | 4,381 | - | +95% | 90 | - | 0.4876 | ENTRY IGNITION:ereklo_game |
+| 13 | The Legend of Zelda: Ocarina of Time | +3.38 | 45 | 8,033 | +83% | +134% | 100 | +5% | 0.2942 | IGNITION:zfg1 |
+| 14 | Mafia | +3.25 | 89 | 2,745 | - | - | 1 | - | 1.0 | ENTRY IGNITION:agraelus |
+| 15 | Garry's Mod | +3.25 | 91 | 2,693 | - | - | 72 | - | 0.4267 | ENTRY IGNITION:pietsmiettv |
 
 ## Ignition alerts
 
@@ -30,31 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Attack on Titan 3 | yaritaiji | 23,136 | 11,806 | 98% | 34 |
-| Fart Together | peereira7 | 30,257 | 10,093 | 84% | 35 |
-| Towers of Babble | northernlion | 12,901 | 9,945 | 100% | 49 |
-| Resident Evil 4 | elajjaz | 10,082 | 8,545 | 87% | 44 |
-| Virtual Casino | yuuri22 | 30,009 | 8,344 | 56% | 28 |
-| The Isle | hutchmf | 19,352 | 6,945 | 86% | 48 |
-| Standard Procedures | forsen | 6,690 | 5,505 | 100% | 63 |
-| DayZ | zzord2001 | 5,317 | 5,317 | 56% | 42 |
-| STAR WARS: Galactic Racer | knekro | 8,919 | 4,644 | 56% | 46 |
-| Rainbow Six Siege | itsspoit | 6,169 | 4,213 | 56% | 45 |
+| Madden NFL 27 | eamaddennfl | 26,120 | 17,578 | 88% | 23 |
+| Krillion | joe_bartolozzi | 33,820 | 12,322 | 100% | 31 |
+| Super Metroid | alanzoka | 197,538 | 7,181 | 93% | 47 |
+| Drunken Goddess Reflux | cellbit | 25,000 | 6,364 | 74% | 43 |
+| How They Built the Pyramids | locklear | 5,873 | 4,612 | 100% | 66 |
+| Nintendo Switch Sports Resort | erobb221 | 3,885 | 3,551 | 90% | 71 |
+| Playrooms | kingwoolz | 3,614 | 2,957 | 80% | 75 |
+| Crimson Snow | tminnzy | 3,086 | 2,756 | 100% | 90 |
+| Mafia | agraelus | 4,650 | 2,745 | 100% | 89 |
+| World of Warships | worldofwarships | 8,883 | 2,317 | 72% | 79 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 2.602 | ARK: Survival Ascended | 83,750 | 32,187 |
-| 2.141 | Grand Theft Auto V | 144,832 | 67,646 |
-| 0.867 | Escape from Tarkov | 27,170 | 31,336 |
-| 0.444 | AION 2 | 30,610 | 68,882 |
-| 0.382 | Rocket League | 11,752 | 30,800 |
-| 0.044 | Dota 2 | 35,881 | 815,837 |
-| 0.043 | Counter-Strike | 49,280 | 1,150,279 |
-| 0.041 | War Thunder | 2,799 | 67,646 |
-| 0.027 | Warframe | 2,420 | 88,530 |
-| 0.015 | PUBG: BATTLEGROUNDS | 12,749 | 838,100 |
+| 1.968 | ARK: Survival Ascended | 63,336 | 32,187 |
+| 0.917 | Escape from Tarkov | 28,726 | 31,336 |
+| 0.553 | AION 2 | 38,075 | 68,882 |
+| 0.536 | Rocket League | 16,508 | 30,800 |
+| 0.533 | Grand Theft Auto V | 36,056 | 67,646 |
+| 0.049 | Apex Legends | 9,269 | 190,236 |
+| 0.039 | Red Dead Redemption II | 2,306 | 59,118 |
+| 0.038 | Dota 2 | 31,328 | 815,837 |
+| 0.029 | Counter-Strike | 33,927 | 1,150,279 |
+| 0.006 | PUBG: BATTLEGROUNDS | 4,652 | 838,100 |
 
 ---
 
