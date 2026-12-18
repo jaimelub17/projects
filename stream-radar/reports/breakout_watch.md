@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-18T12` (UTC). History: 125 snapshots spanning 1134h.
-Reference windows: short = `2026-12-18T05`, day = `2026-12-17T12`.
+Generated from snapshot `2026-12-18T18` (UTC). History: 126 snapshots spanning 1140h.
+Reference windows: short = `2026-12-18T12`, day = `2026-12-17T18`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | MapleStory | +6.60 | 39 | 7,232 | +253% | +140% | 76 | +1% | 0.2963 | IGNITION:bbbb87,guanweiboy |
-| 2 | World of Tanks | +4.71 | 25 | 11,854 | +197% | +4% | 100 | +28% | 0.2673 | IGNITION:dakillzor,dezgamez |
-| 3 | Dota 2 | +4.48 | 3 | 94,654 | +535% | +110% | 97 | -3% | 0.5767 |  |
-| 4 | Hearthstone | +4.48 | 27 | 10,750 | +142% | +32% | 96 | +78% | 0.2069 | IGNITION:jeefhs |
-| 5 | Zenless Zone Zero | +4.23 | 54 | 5,213 | - | - | 67 | - | 0.5998 | ENTRY IGNITION:k4sen,tororo_vtuber |
-| 6 | Grand Theft Auto V | +4.11 | 2 | 123,899 | +729% | -17% | 99 | +5% | 0.2353 |  |
-| 7 | Counter-Strike | +3.97 | 4 | 67,646 | +388% | +93% | 99 | +0% | 0.1847 |  |
-| 8 | Crypto | +3.38 | 62 | 3,779 | +83% | +98% | 100 | +0% | 0.294 |  |
-| 9 | The Binding of Isaac: Repentance | +3.25 | 57 | 4,730 | - | - | 28 | - | 0.8463 | ENTRY IGNITION:mynthos |
-| 10 | 10 Million Pixels | +3.25 | 22 | 15,732 | - | - | 4 | - | 0.9995 | ENTRY IGNITION:indegnasen0706 |
-| 11 | Abyssal Lapidary | +3.25 | 45 | 6,247 | - | - | 26 | - | 0.6818 | ENTRY IGNITION:kr1stw |
-| 12 | Animal Crossing: New Horizons | +3.25 | 30 | 9,930 | - | - | 25 | - | 0.9706 | ENTRY IGNITION:yuyuta0702 |
-| 13 | Splatoon 3 | +3.25 | 32 | 9,421 | - | - | 80 | - | 0.9602 | ENTRY IGNITION:yaritaiji |
-| 14 | White Knuckle | +3.25 | 78 | 2,928 | - | - | 11 | - | 0.9826 | ENTRY IGNITION:dunduk |
-| 15 | Queen's Domain | +3.25 | 72 | 3,344 | - | - | 24 | - | 0.8056 | ENTRY IGNITION:mobilmobil |
+| 1 | Call of Duty: Modern Warfare 4 | +8.14 | 32 | 15,588 | +448% | +255% | 100 | +1% | 0.4602 | IGNITION:kamet0,zoomaa |
+| 2 | EA Sports FC 27 | +6.41 | 10 | 60,938 | +1018% | +171% | 99 | +3% | 0.1396 |  |
+| 3 | Marvel Rivals | +5.12 | 9 | 60,489 | +295% | +344% | 100 | +5% | 0.3862 |  |
+| 4 | VRChat | +4.86 | 60 | 6,262 | +211% | - | 93 | +75% | 0.3314 | ENTRY IGNITION:xhalli4x |
+| 5 | Deadlock | +4.85 | 24 | 19,359 | +196% | +40% | 100 | +6% | 0.2135 | IGNITION:recrent,mikaels1 |
+| 6 | Star Citizen | +4.53 | 57 | 6,522 | +118% | +6% | 95 | +51% | 0.3852 | IGNITION:knebeltv,arkvenger_tv |
+| 7 | Gray Zone Warfare | +4.51 | 48 | 8,348 | +260% | - | 100 | +122% | 0.2306 | ENTRY |
+| 8 | HUNGER | +4.33 | 68 | 5,575 | +67% | - | 100 | +45% | 0.4413 | ENTRY IGNITION:lvndmark,rachtaz |
+| 9 | Playrooms | +4.25 | 71 | 5,235 | - | - | 68 | - | 0.7033 | ENTRY IGNITION:insym,bonsaibroz |
+| 10 | Shakes and Fidget | +4.25 | 64 | 6,015 | - | - | 15 | - | 0.5062 | ENTRY IGNITION:sfgameofficial,n3utr4lsf |
+| 11 | MARVEL Contest of Champions | +4.25 | 29 | 17,819 | - | - | 32 | - | 0.5457 | ENTRY IGNITION:pepe,mc0cnoob |
+| 12 | The Serena Villa Files | +4.25 | 51 | 7,863 | - | - | 3 | - | 0.5765 | ENTRY IGNITION:sam1268,bonjwa |
+| 13 | Drink the Ocean | +4.11 | 75 | 4,908 | +11% | - | 6 | +200% | 0.9851 | BREADTH ENTRY IGNITION:admiralbahroo |
+| 14 | Call of Duty: Warzone | +4.01 | 30 | 14,422 | +151% | +15% | 98 | -2% | 0.2041 | IGNITION:camy,deusamir |
+| 15 | Fortnite | +3.93 | 3 | 88,496 | +553% | +6% | 100 | +5% | 0.1259 |  |
 
 ## Ignition alerts
 
@@ -30,31 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| 10 Million Pixels | indegnasen0706 | 23,309 | 15,724 | 100% | 22 |
-| Animal Crossing: New Horizons | yuyuta0702 | 15,307 | 9,638 | 97% | 30 |
-| Splatoon 3 | yaritaiji | 23,136 | 9,046 | 96% | 32 |
-| ARK: Survival Ascended | gtimetv | 4,771 | 4,657 | 83% | 50 |
-| Drink the Ocean | sterzik | 4,518 | 4,402 | 100% | 58 |
-| Abyssal Lapidary | kr1stw | 4,967 | 4,259 | 68% | 45 |
-| The Binding of Isaac: Repentance | mynthos | 6,624 | 4,003 | 85% | 57 |
-| Zenless Zone Zero | k4sen | 67,435 | 3,127 | 60% | 54 |
-| White Knuckle | dunduk | 5,729 | 2,877 | 98% | 78 |
-| Queen's Domain | mobilmobil | 6,308 | 2,694 | 81% | 72 |
+| Split Fiction | illojuan | 268,511 | 19,257 | 97% | 26 |
+| Quadrillion Carrots | gronkh | 25,472 | 19,095 | 99% | 28 |
+| STAR WARS: Galactic Racer | auronplay | 154,399 | 12,463 | 94% | 39 |
+| MARVEL Contest of Champions | pepe | 11,575 | 9,724 | 55% | 29 |
+| Resident Evil 4 | elajjaz | 10,082 | 8,505 | 85% | 43 |
+| World of Warships | worldofwarships | 10,955 | 6,522 | 83% | 50 |
+| Dolls: The Hunt | forsen | 6,690 | 6,122 | 100% | 63 |
+| Drink the Ocean | admiralbahroo | 4,913 | 4,835 | 99% | 75 |
+| The Serena Villa Files | sam1268 | 9,665 | 4,533 | 58% | 51 |
+| GeoGuessr | joueur_du_grenier | 7,974 | 4,511 | 69% | 58 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 1.867 | Grand Theft Auto V | 123,899 | 66,372 |
-| 0.693 | Zenless Zone Zero | 5,213 | 7,524 |
-| 0.638 | Escape from Tarkov | 19,641 | 30,780 |
-| 0.22 | Marvel Rivals | 15,318 | 69,753 |
-| 0.2 | Street Fighter 6 | 7,892 | 39,551 |
-| 0.038 | VRChat | 2,016 | 52,966 |
-| 0.038 | Rainbow Six Siege | 2,945 | 78,314 |
-| 0.036 | Deadlock | 6,545 | 182,991 |
-| 0.017 | Slay the Spire II | 1,845 | 108,059 |
-| 0.008 | PUBG: BATTLEGROUNDS | 6,218 | 824,845 |
+| 1.137 | EA Sports FC 27 | 60,938 | 53,603 |
+| 0.867 | Marvel Rivals | 60,489 | 69,753 |
+| 0.595 | Grand Theft Auto V | 39,465 | 66,372 |
+| 0.454 | Escape from Tarkov | 13,978 | 30,780 |
+| 0.389 | Rocket League | 11,439 | 29,420 |
+| 0.053 | Rainbow Six Siege | 4,117 | 78,314 |
+| 0.044 | Warframe | 3,760 | 85,094 |
+| 0.037 | Counter-Strike | 43,460 | 1,178,163 |
+| 0.032 | Slay the Spire II | 3,440 | 108,059 |
+| 0.016 | PUBG: BATTLEGROUNDS | 12,797 | 824,845 |
 
 ---
 
