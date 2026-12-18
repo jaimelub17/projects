@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-18T05` (UTC). History: 124 snapshots spanning 1127h.
-Reference windows: short = `2026-12-17T23`, day = `2026-12-17T05`.
+Generated from snapshot `2026-12-18T12` (UTC). History: 125 snapshots spanning 1134h.
+Reference windows: short = `2026-12-18T05`, day = `2026-12-17T12`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Stranger Than Heaven | +3.25 | 61 | 3,069 | - | - | 52 | - | 0.5357 | ENTRY IGNITION:lilaggy |
-| 2 | Garfield Kart 2: All You Can Drift | +3.25 | 84 | 1,995 | - | - | 1 | - | 1.0 | ENTRY IGNITION:tinakitten |
-| 3 | Hillthorn | +3.25 | 55 | 3,575 | - | - | 1 | - | 1.0 | ENTRY IGNITION:cellbit |
-| 4 | DayZ | +2.84 | 51 | 4,111 | +7% | +175% | 100 | +2% | 0.6249 |  |
-| 5 | I'm Only Sleeping | +2.35 | 40 | 5,458 | - | +37% | 100 | - | 0.1543 | ENTRY |
-| 6 | Fatal Fury: City of the Wolves | +2.25 | 70 | 2,370 | - | - | 40 | - | 0.416 | ENTRY |
-| 7 | Goose Goose Duck | +2.25 | 6 | 44,753 | - | - | 16 | - | 0.9237 | ENTRY |
-| 8 | Halo Infinite | +2.25 | 78 | 2,089 | - | - | 97 | - | 0.7171 | ENTRY |
-| 9 | Danganronpa 2: Goodbye Despair | +2.25 | 94 | 1,708 | - | - | 8 | - | 0.7348 | ENTRY |
-| 10 | Aniimo | +2.24 | 71 | 2,290 | - | - | 82 | - | 0.3096 | ENTRY |
-| 11 | HELLDIVERS 2 | +2.19 | 92 | 1,615 | - | - | 99 | - | 0.3604 | ENTRY |
-| 12 | ROBLOX | +2.11 | 37 | 3,786 | +23% | +121% | 100 | +5% | 0.3827 |  |
-| 13 | WARDOGS | +1.99 | 74 | 2,233 | - | +21% | 98 | - | 0.1088 | ENTRY |
-| 14 | Monster Hunter Wilds | +1.56 | 73 | 2,251 | - | -3% | 100 | - | 0.554 | ENTRY |
-| 15 | Tibia | +1.54 | 23 | 14,775 | -28% | +13% | 99 | +2% | 0.3484 | IGNITION:hardparadox,paulynhatv |
+| 1 | MapleStory | +6.60 | 39 | 7,232 | +253% | +140% | 76 | +1% | 0.2963 | IGNITION:bbbb87,guanweiboy |
+| 2 | World of Tanks | +4.71 | 25 | 11,854 | +197% | +4% | 100 | +28% | 0.2673 | IGNITION:dakillzor,dezgamez |
+| 3 | Dota 2 | +4.48 | 3 | 94,654 | +535% | +110% | 97 | -3% | 0.5767 |  |
+| 4 | Hearthstone | +4.48 | 27 | 10,750 | +142% | +32% | 96 | +78% | 0.2069 | IGNITION:jeefhs |
+| 5 | Zenless Zone Zero | +4.23 | 54 | 5,213 | - | - | 67 | - | 0.5998 | ENTRY IGNITION:k4sen,tororo_vtuber |
+| 6 | Grand Theft Auto V | +4.11 | 2 | 123,899 | +729% | -17% | 99 | +5% | 0.2353 |  |
+| 7 | Counter-Strike | +3.97 | 4 | 67,646 | +388% | +93% | 99 | +0% | 0.1847 |  |
+| 8 | Crypto | +3.38 | 62 | 3,779 | +83% | +98% | 100 | +0% | 0.294 |  |
+| 9 | The Binding of Isaac: Repentance | +3.25 | 57 | 4,730 | - | - | 28 | - | 0.8463 | ENTRY IGNITION:mynthos |
+| 10 | 10 Million Pixels | +3.25 | 22 | 15,732 | - | - | 4 | - | 0.9995 | ENTRY IGNITION:indegnasen0706 |
+| 11 | Abyssal Lapidary | +3.25 | 45 | 6,247 | - | - | 26 | - | 0.6818 | ENTRY IGNITION:kr1stw |
+| 12 | Animal Crossing: New Horizons | +3.25 | 30 | 9,930 | - | - | 25 | - | 0.9706 | ENTRY IGNITION:yuyuta0702 |
+| 13 | Splatoon 3 | +3.25 | 32 | 9,421 | - | - | 80 | - | 0.9602 | ENTRY IGNITION:yaritaiji |
+| 14 | White Knuckle | +3.25 | 78 | 2,928 | - | - | 11 | - | 0.9826 | ENTRY IGNITION:dunduk |
+| 15 | Queen's Domain | +3.25 | 72 | 3,344 | - | - | 24 | - | 0.8056 | ENTRY IGNITION:mobilmobil |
 
 ## Ignition alerts
 
@@ -30,24 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Hillthorn | cellbit | 25,000 | 3,575 | 100% | 55 |
-| Garfield Kart 2: All You Can Drift | tinakitten | 3,921 | 1,995 | 100% | 84 |
-| Stranger Than Heaven | lilaggy | 4,408 | 1,644 | 54% | 61 |
+| 10 Million Pixels | indegnasen0706 | 23,309 | 15,724 | 100% | 22 |
+| Animal Crossing: New Horizons | yuyuta0702 | 15,307 | 9,638 | 97% | 30 |
+| Splatoon 3 | yaritaiji | 23,136 | 9,046 | 96% | 32 |
+| ARK: Survival Ascended | gtimetv | 4,771 | 4,657 | 83% | 50 |
+| Drink the Ocean | sterzik | 4,518 | 4,402 | 100% | 58 |
+| Abyssal Lapidary | kr1stw | 4,967 | 4,259 | 68% | 45 |
+| The Binding of Isaac: Repentance | mynthos | 6,624 | 4,003 | 85% | 57 |
+| Zenless Zone Zero | k4sen | 67,435 | 3,127 | 60% | 54 |
+| White Knuckle | dunduk | 5,729 | 2,877 | 98% | 78 |
+| Queen's Domain | mobilmobil | 6,308 | 2,694 | 81% | 72 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 0.564 | Escape from Tarkov | 17,352 | 30,780 |
-| 0.225 | Grand Theft Auto V | 14,951 | 66,372 |
-| 0.222 | Overwatch | 11,169 | 50,341 |
-| 0.197 | Dead by Daylight | 9,621 | 48,845 |
-| 0.188 | Marvel Rivals | 13,097 | 69,753 |
-| 0.027 | Red Dead Redemption II | 1,458 | 54,277 |
-| 0.023 | Delta Force | 1,891 | 80,504 |
-| 0.019 | Dota 2 | 14,902 | 769,697 |
-| 0.012 | Counter-Strike | 13,854 | 1,178,163 |
-| 0.003 | PUBG: BATTLEGROUNDS | 2,163 | 824,845 |
+| 1.867 | Grand Theft Auto V | 123,899 | 66,372 |
+| 0.693 | Zenless Zone Zero | 5,213 | 7,524 |
+| 0.638 | Escape from Tarkov | 19,641 | 30,780 |
+| 0.22 | Marvel Rivals | 15,318 | 69,753 |
+| 0.2 | Street Fighter 6 | 7,892 | 39,551 |
+| 0.038 | VRChat | 2,016 | 52,966 |
+| 0.038 | Rainbow Six Siege | 2,945 | 78,314 |
+| 0.036 | Deadlock | 6,545 | 182,991 |
+| 0.017 | Slay the Spire II | 1,845 | 108,059 |
+| 0.008 | PUBG: BATTLEGROUNDS | 6,218 | 824,845 |
 
 ---
 
