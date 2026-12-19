@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-19T17` (UTC). History: 130 snapshots spanning 1163h.
-Reference windows: short = `2026-12-19T12`, day = `2026-12-18T18`.
+Generated from snapshot `2026-12-19T21` (UTC). History: 131 snapshots spanning 1167h.
+Reference windows: short = `2026-12-19T17`, day = `2026-12-18T23`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Petit Planet | +4.95 | 42 | 8,200 | +164% | +91% | 98 | +1% | 0.3824 | IGNITION:shxtou |
-| 2 | VRChat | +4.43 | 54 | 6,881 | +214% | +10% | 96 | +66% | 0.2664 | IGNITION:xhalli4x |
-| 3 | Clash Royale | +4.30 | 71 | 4,857 | - | +14% | 44 | - | 0.6741 | ENTRY IGNITION:narek_cr,bigspincr |
-| 4 | Heroes of Might and Magic III: The Restoration of Erathia | +4.30 | 73 | 4,835 | +160% | - | 52 | +53% | 0.7913 | ENTRY IGNITION:heroes_hub |
-| 5 | Potato Please | +4.25 | 43 | 8,771 | - | - | 20 | - | 0.5344 | ENTRY IGNITION:laink,saruei |
-| 6 | Delta Force | +4.25 | 39 | 9,857 | +221% | +43% | 97 | -3% | 0.3755 | IGNITION:recrent |
-| 7 | Star Citizen | +3.70 | 45 | 8,058 | +59% | +24% | 100 | +3% | 0.2434 | IGNITION:knebeltv,arkvenger_tv |
-| 8 | STALZONE | +3.55 | 76 | 4,672 | +144% | - | 99 | +1% | 0.512 | ENTRY IGNITION:dunduk |
-| 9 | PEAK | +3.41 | 68 | 5,102 | - | - | 92 | - | 0.7989 | ENTRY IGNITION:l3tcraft |
-| 10 | Rainbow Six Siege | +3.40 | 50 | 5,851 | +96% | +42% | 100 | +0% | 0.1706 | IGNITION:razah |
-| 11 | R.E.P.O. | +3.33 | 58 | 6,327 | - | - | 100 | - | 0.5646 | ENTRY IGNITION:sleduck |
-| 12 | Act Normal | +3.25 | 86 | 3,975 | - | - | 10 | - | 0.6415 | ENTRY IGNITION:dhalucard |
-| 13 | Lost Bitcoin | +3.25 | 93 | 3,498 | - | - | 30 | - | 0.9445 | ENTRY IGNITION:shlorox |
-| 14 | Not Sunk Yet! | +3.25 | 48 | 7,393 | - | - | 1 | - | 1.0 | ENTRY IGNITION:forsen |
-| 15 | DARK SOULS III | +3.25 | 56 | 6,687 | - | - | 72 | - | 0.926 | ENTRY IGNITION:missmikkaa |
+| 1 | Delta Force | +6.42 | 19 | 30,032 | +205% | +556% | 100 | +3% | 0.2557 |  |
+| 2 | Rainbow Six Siege | +6.21 | 17 | 31,646 | +441% | +410% | 100 | +0% | 0.6916 |  |
+| 3 | Knight Online | +4.33 | 61 | 6,812 | +66% | - | 96 | +45% | 0.2174 | ENTRY IGNITION:domenicowaccoo,yaheljr |
+| 4 | Project Zomboid | +4.30 | 58 | 6,834 | - | - | 99 | - | 0.3664 | ENTRY IGNITION:frametamer666,luality |
+| 5 | nanos world | +4.29 | 43 | 9,550 | +212% | +51% | 100 | +1% | 0.2905 | IGNITION:mehditdonc |
+| 6 | PUBG: BATTLEGROUNDS | +3.50 | 36 | 10,548 | +16% | +150% | 97 | -3% | 0.1749 | IGNITION:mellstroy |
+| 7 | Arena Breakout: Infinite | +3.38 | 54 | 7,492 | +8% | +129% | 97 | -1% | 0.3258 | IGNITION:lvndmark |
+| 8 | Garry's Mod | +3.32 | 97 | 3,029 | - | - | 94 | - | 0.4252 | ENTRY IGNITION:zongoled0z0 |
+| 9 | Call of Duty: Modern Warfare 4 | +3.31 | 44 | 7,699 | +111% | -8% | 100 | +4% | 0.1183 | IGNITION:formal,methodz |
+| 10 | FINAL FANTASY XIV ONLINE | +3.29 | 67 | 4,896 | +78% | +61% | 94 | -4% | 0.1599 | IGNITION:tororo_vtuber |
+| 11 | Drunken Goddess Reflux | +3.27 | 68 | 5,633 | - | - | 92 | - | 0.4614 | ENTRY IGNITION:sleduck |
+| 12 | Streamer Life Simulator 2 | +3.25 | 91 | 3,584 | - | - | 1 | - | 1.0 | ENTRY IGNITION:bonjwa |
+| 13 | Conker's Bad Fur Day | +3.25 | 94 | 3,474 | - | - | 5 | - | 0.9839 | ENTRY IGNITION:erobb221 |
+| 14 | 10 Million Pixels | +3.25 | 77 | 4,707 | - | - | 7 | - | 0.9896 | ENTRY IGNITION:phunkroyal |
+| 15 | STAR WARS: Galactic Racer | +3.25 | 70 | 5,787 | - | - | 27 | - | 0.6155 | ENTRY IGNITION:zentreya |
 
 ## Ignition alerts
 
@@ -30,31 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Romance Club: Stories I Play | bratishkinoff | 12,556 | 11,743 | 100% | 33 |
-| Not Sunk Yet! | forsen | 7,393 | 7,393 | 100% | 48 |
-| DARK SOULS III | missmikkaa | 6,192 | 6,192 | 93% | 56 |
-| Uncharted 4: A Thief's End | nix | 55,329 | 4,942 | 99% | 70 |
-| Potato Please | laink | 4,687 | 4,687 | 53% | 43 |
-| PEAK | l3tcraft | 4,076 | 4,076 | 80% | 68 |
-| Heroes of Might and Magic III: The Restoration of Erathia | heroes_hub | 3,826 | 3,826 | 79% | 73 |
-| Moon Sweepers | admiralbahroo | 4,913 | 3,659 | 81% | 78 |
-| R.E.P.O. | sleduck | 3,968 | 3,572 | 56% | 58 |
-| MARVEL Contest of Champions | pepe | 11,575 | 3,449 | 64% | 64 |
+| The Serena Villa Files | dangerlyoha | 44,261 | 22,331 | 100% | 23 |
+| Carrot Planet | trymacs | 43,231 | 15,816 | 100% | 31 |
+| PUBG MOBILE | sasavot | 23,266 | 11,841 | 91% | 37 |
+| Romance Club | bratishkinoff | 12,556 | 11,641 | 98% | 39 |
+| That Rhyme Game | kamet0 | 112,274 | 9,447 | 100% | 46 |
+| SCRAPSCRAP | knekro | 8,919 | 6,424 | 92% | 59 |
+| DARK SOULS III | missmikkaa | 6,192 | 5,569 | 89% | 65 |
+| 10 Million Pixels | phunkroyal | 4,706 | 4,658 | 99% | 77 |
+| PAPERWORKS | locklear | 5,873 | 4,324 | 100% | 81 |
+| Sandcastle | shisheyu | 4,019 | 3,618 | 99% | 90 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 2.022 | Grand Theft Auto V | 142,555 | 70,504 |
-| 0.519 | Marvel Rivals | 36,791 | 70,868 |
-| 0.385 | Rocket League | 11,718 | 30,453 |
-| 0.361 | Escape from Tarkov | 11,872 | 32,913 |
-| 0.33 | PEAK | 5,102 | 15,450 |
-| 0.06 | Deadlock | 11,454 | 191,572 |
-| 0.059 | Hollow Knight: Silksong | 3,242 | 54,990 |
-| 0.054 | Counter-Strike | 67,692 | 1,263,672 |
-| 0.051 | Apex Legends | 10,220 | 199,777 |
-| 0.011 | PUBG: BATTLEGROUNDS | 9,121 | 831,914 |
+| 0.815 | Grand Theft Auto V | 57,496 | 70,504 |
+| 0.539 | Marvel Rivals | 38,225 | 70,868 |
+| 0.386 | Rainbow Six Siege | 31,646 | 81,946 |
+| 0.384 | Dead by Daylight | 19,735 | 51,453 |
+| 0.332 | Delta Force | 30,032 | 90,487 |
+| 0.064 | Deadlock | 12,222 | 191,572 |
+| 0.044 | Dota 2 | 35,479 | 808,060 |
+| 0.041 | Counter-Strike | 51,365 | 1,263,672 |
+| 0.026 | Apex Legends | 5,200 | 199,777 |
+| 0.013 | PUBG: BATTLEGROUNDS | 10,548 | 831,914 |
 
 ---
 
