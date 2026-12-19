@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-19T05` (UTC). History: 128 snapshots spanning 1151h.
-Reference windows: short = `2026-12-18T23`, day = `2026-12-18T05`.
+Generated from snapshot `2026-12-19T12` (UTC). History: 129 snapshots spanning 1158h.
+Reference windows: short = `2026-12-19T05`, day = `2026-12-18T12`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Call of Duty | +4.97 | 57 | 2,926 | - | +512% | 100 | - | 0.7221 | ENTRY |
-| 2 | Lost Ark | +4.25 | 89 | 2,224 | - | - | 28 | - | 0.5117 | ENTRY IGNITION:stoopzz,mattshew |
-| 3 | Trees Hate You | +3.25 | 83 | 2,444 | - | - | 11 | - | 0.9501 | ENTRY IGNITION:zy0xxx |
-| 4 | Attack on Titan 3 | +3.25 | 87 | 2,344 | - | - | 65 | - | 0.7679 | ENTRY IGNITION:ayutarochan |
-| 5 | West Hunt | +3.25 | 29 | 10,436 | - | - | 6 | - | 0.9289 | ENTRY IGNITION:rdcgaming |
-| 6 | Thimbleweed Park | +3.25 | 65 | 3,576 | - | - | 1 | - | 1.0 | ENTRY IGNITION:gronkhtv |
-| 7 | Silver Pines | +3.25 | 53 | 4,593 | - | - | 22 | - | 0.9543 | ENTRY IGNITION:zrush |
-| 8 | Old School RuneScape | +2.41 | 49 | 4,843 | -20% | +57% | 100 | +1% | 0.1476 | IGNITION:mr_mammal,gnomonkey |
-| 9 | Star Citizen | +2.38 | 56 | 4,334 | +4% | +149% | 99 | +0% | 0.1617 |  |
-| 10 | R.E.P.O. | +2.33 | 78 | 2,189 | - | - | 99 | - | 0.3737 | ENTRY |
-| 11 | Valheim | +2.29 | 99 | 1,843 | - | - | 100 | - | 0.5779 | ENTRY |
-| 12 | Battlefield REDSEC | +2.25 | 93 | 2,097 | - | - | 40 | - | 0.619 | ENTRY |
-| 13 |  SEKIRO: SHADOWS DIE TWICE | +2.25 | 77 | 2,789 | - | - | 34 | - | 0.9122 | ENTRY |
-| 14 | Sea of Thieves | +2.25 | 96 | 1,862 | - | - | 97 | - | 0.1117 | ENTRY |
-| 15 | Super Battle Golf | +2.25 | 71 | 2,438 | - | - | 36 | - | 0.3798 | ENTRY |
+| 1 | Eternal Return | +6.19 | 53 | 4,915 | +299% | - | 36 | +57% | 0.2315 | ENTRY IGNITION:yutapongo,zerost_s |
+| 2 | EA Sports FC 27 | +6.12 | 23 | 14,923 | +162% | +174% | 99 | +1% | 0.1908 | IGNITION:lestwins,anthonydaytv |
+| 3 | Attack on Titan 3 | +5.54 | 12 | 30,771 | +1213% | - | 51 | -22% | 0.9919 | ENTRY |
+| 4 | ELDEN RING | +5.32 | 33 | 8,075 | +126% | +157% | 97 | -3% | 0.4012 | IGNITION:bonjwa |
+| 5 | World of Tanks | +4.88 | 21 | 17,386 | +174% | +47% | 100 | +23% | 0.274 | IGNITION:dakillzor,skill4ltu |
+| 6 | Grand Theft Auto V | +4.69 | 2 | 144,645 | +861% | +17% | 98 | -1% | 0.1816 |  |
+| 7 | Street Fighter 6 | +4.41 | 15 | 22,564 | +288% | +186% | 97 | -3% | 0.2544 |  |
+| 8 | Shakes and Fidget | +4.25 | 90 | 2,189 | - | - | 11 | - | 0.5226 | ENTRY IGNITION:n3utr4lsf,dorzer |
+| 9 | Lost Ark | +4.03 | 36 | 7,096 | +219% | - | 53 | +89% | 0.3065 | ENTRY |
+| 10 | Big Walk | +3.25 | 66 | 3,431 | - | - | 19 | - | 0.2029 | ENTRY IGNITION:miri_aetris |
+| 11 | Mir Tankov | +3.15 | 55 | 4,076 | - | +16% | 95 | - | 0.4828 | ENTRY IGNITION:c1ymba_mt |
+| 12 | Hearthstone | +2.80 | 28 | 9,481 | +106% | -12% | 77 | +57% | 0.2607 | IGNITION:jeefhs |
+| 13 | PUBG MOBILE | +2.79 | 78 | 2,639 | - | +41% | 98 | - | 0.6908 | ENTRY |
+| 14 | Rocket League | +2.69 | 40 | 5,442 | -10% | +24% | 98 | +2% | 0.1986 | IGNITION:mawkzy_,fuury_off |
+| 15 | Nioh 3 | +2.65 | 58 | 3,759 | - | +7% | 51 | - | 0.6829 | ENTRY IGNITION:blusewilly_retry |
 
 ## Ignition alerts
 
@@ -30,27 +30,27 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| West Hunt | rdcgaming | 11,133 | 9,694 | 93% | 29 |
-| Silver Pines | zrush | 5,892 | 4,383 | 95% | 53 |
-| Thimbleweed Park | gronkhtv | 3,576 | 3,576 | 100% | 65 |
-| Trees Hate You | zy0xxx | 5,609 | 2,322 | 95% | 83 |
-| Attack on Titan 3 | ayutarochan | 5,277 | 1,800 | 77% | 87 |
-| Lost Ark | stoopzz | 9,955 | 1,138 | 51% | 89 |
+| Splatoon 3 | yaritaiji | 23,136 | 7,953 | 94% | 30 |
+| Stranger Than Heaven | mynthos | 6,624 | 5,804 | 98% | 44 |
+| ARK: Survival Ascended | gtimetv | 4,771 | 3,991 | 78% | 49 |
+| MARVEL Contest of Champions | cesgod | 3,808 | 2,846 | 51% | 45 |
+| Nioh 3 | blusewilly_retry | 3,379 | 2,567 | 68% | 58 |
+| Shakes and Fidget | n3utr4lsf | 3,224 | 1,144 | 52% | 90 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 0.587 | Marvel Rivals | 41,621 | 70,868 |
-| 0.247 | Dead by Daylight | 12,721 | 51,453 |
-| 0.233 | Overwatch | 11,455 | 49,166 |
-| 0.214 | Grand Theft Auto V | 15,053 | 70,504 |
-| 0.198 | Rocket League | 6,042 | 30,453 |
-| 0.032 | Hollow Knight: Silksong | 1,779 | 54,990 |
-| 0.032 | Counter-Strike | 39,950 | 1,263,672 |
-| 0.023 | Warframe | 1,949 | 85,207 |
-| 0.013 | Dota 2 | 10,478 | 808,060 |
-| 0.003 | PUBG: BATTLEGROUNDS | 2,266 | 831,914 |
+| 2.052 | Grand Theft Auto V | 144,645 | 70,504 |
+| 0.617 | Street Fighter 6 | 22,564 | 36,595 |
+| 0.413 | Marvel Rivals | 29,285 | 70,868 |
+| 0.25 | Overwatch | 12,310 | 49,166 |
+| 0.243 | ELDEN RING | 8,075 | 33,235 |
+| 0.036 | Rainbow Six Siege | 2,990 | 81,946 |
+| 0.034 | Delta Force | 3,072 | 90,487 |
+| 0.032 | Deadlock | 6,051 | 191,572 |
+| 0.025 | Counter-Strike | 31,348 | 1,263,672 |
+| 0.007 | PUBG: BATTLEGROUNDS | 5,903 | 831,914 |
 
 ---
 
