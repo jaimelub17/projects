@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-19T12` (UTC). History: 129 snapshots spanning 1158h.
-Reference windows: short = `2026-12-19T05`, day = `2026-12-18T12`.
+Generated from snapshot `2026-12-19T17` (UTC). History: 130 snapshots spanning 1163h.
+Reference windows: short = `2026-12-19T12`, day = `2026-12-18T18`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Eternal Return | +6.19 | 53 | 4,915 | +299% | - | 36 | +57% | 0.2315 | ENTRY IGNITION:yutapongo,zerost_s |
-| 2 | EA Sports FC 27 | +6.12 | 23 | 14,923 | +162% | +174% | 99 | +1% | 0.1908 | IGNITION:lestwins,anthonydaytv |
-| 3 | Attack on Titan 3 | +5.54 | 12 | 30,771 | +1213% | - | 51 | -22% | 0.9919 | ENTRY |
-| 4 | ELDEN RING | +5.32 | 33 | 8,075 | +126% | +157% | 97 | -3% | 0.4012 | IGNITION:bonjwa |
-| 5 | World of Tanks | +4.88 | 21 | 17,386 | +174% | +47% | 100 | +23% | 0.274 | IGNITION:dakillzor,skill4ltu |
-| 6 | Grand Theft Auto V | +4.69 | 2 | 144,645 | +861% | +17% | 98 | -1% | 0.1816 |  |
-| 7 | Street Fighter 6 | +4.41 | 15 | 22,564 | +288% | +186% | 97 | -3% | 0.2544 |  |
-| 8 | Shakes and Fidget | +4.25 | 90 | 2,189 | - | - | 11 | - | 0.5226 | ENTRY IGNITION:n3utr4lsf,dorzer |
-| 9 | Lost Ark | +4.03 | 36 | 7,096 | +219% | - | 53 | +89% | 0.3065 | ENTRY |
-| 10 | Big Walk | +3.25 | 66 | 3,431 | - | - | 19 | - | 0.2029 | ENTRY IGNITION:miri_aetris |
-| 11 | Mir Tankov | +3.15 | 55 | 4,076 | - | +16% | 95 | - | 0.4828 | ENTRY IGNITION:c1ymba_mt |
-| 12 | Hearthstone | +2.80 | 28 | 9,481 | +106% | -12% | 77 | +57% | 0.2607 | IGNITION:jeefhs |
-| 13 | PUBG MOBILE | +2.79 | 78 | 2,639 | - | +41% | 98 | - | 0.6908 | ENTRY |
-| 14 | Rocket League | +2.69 | 40 | 5,442 | -10% | +24% | 98 | +2% | 0.1986 | IGNITION:mawkzy_,fuury_off |
-| 15 | Nioh 3 | +2.65 | 58 | 3,759 | - | +7% | 51 | - | 0.6829 | ENTRY IGNITION:blusewilly_retry |
+| 1 | Petit Planet | +4.95 | 42 | 8,200 | +164% | +91% | 98 | +1% | 0.3824 | IGNITION:shxtou |
+| 2 | VRChat | +4.43 | 54 | 6,881 | +214% | +10% | 96 | +66% | 0.2664 | IGNITION:xhalli4x |
+| 3 | Clash Royale | +4.30 | 71 | 4,857 | - | +14% | 44 | - | 0.6741 | ENTRY IGNITION:narek_cr,bigspincr |
+| 4 | Heroes of Might and Magic III: The Restoration of Erathia | +4.30 | 73 | 4,835 | +160% | - | 52 | +53% | 0.7913 | ENTRY IGNITION:heroes_hub |
+| 5 | Potato Please | +4.25 | 43 | 8,771 | - | - | 20 | - | 0.5344 | ENTRY IGNITION:laink,saruei |
+| 6 | Delta Force | +4.25 | 39 | 9,857 | +221% | +43% | 97 | -3% | 0.3755 | IGNITION:recrent |
+| 7 | Star Citizen | +3.70 | 45 | 8,058 | +59% | +24% | 100 | +3% | 0.2434 | IGNITION:knebeltv,arkvenger_tv |
+| 8 | STALZONE | +3.55 | 76 | 4,672 | +144% | - | 99 | +1% | 0.512 | ENTRY IGNITION:dunduk |
+| 9 | PEAK | +3.41 | 68 | 5,102 | - | - | 92 | - | 0.7989 | ENTRY IGNITION:l3tcraft |
+| 10 | Rainbow Six Siege | +3.40 | 50 | 5,851 | +96% | +42% | 100 | +0% | 0.1706 | IGNITION:razah |
+| 11 | R.E.P.O. | +3.33 | 58 | 6,327 | - | - | 100 | - | 0.5646 | ENTRY IGNITION:sleduck |
+| 12 | Act Normal | +3.25 | 86 | 3,975 | - | - | 10 | - | 0.6415 | ENTRY IGNITION:dhalucard |
+| 13 | Lost Bitcoin | +3.25 | 93 | 3,498 | - | - | 30 | - | 0.9445 | ENTRY IGNITION:shlorox |
+| 14 | Not Sunk Yet! | +3.25 | 48 | 7,393 | - | - | 1 | - | 1.0 | ENTRY IGNITION:forsen |
+| 15 | DARK SOULS III | +3.25 | 56 | 6,687 | - | - | 72 | - | 0.926 | ENTRY IGNITION:missmikkaa |
 
 ## Ignition alerts
 
@@ -30,27 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Splatoon 3 | yaritaiji | 23,136 | 7,953 | 94% | 30 |
-| Stranger Than Heaven | mynthos | 6,624 | 5,804 | 98% | 44 |
-| ARK: Survival Ascended | gtimetv | 4,771 | 3,991 | 78% | 49 |
-| MARVEL Contest of Champions | cesgod | 3,808 | 2,846 | 51% | 45 |
-| Nioh 3 | blusewilly_retry | 3,379 | 2,567 | 68% | 58 |
-| Shakes and Fidget | n3utr4lsf | 3,224 | 1,144 | 52% | 90 |
+| Romance Club: Stories I Play | bratishkinoff | 12,556 | 11,743 | 100% | 33 |
+| Not Sunk Yet! | forsen | 7,393 | 7,393 | 100% | 48 |
+| DARK SOULS III | missmikkaa | 6,192 | 6,192 | 93% | 56 |
+| Uncharted 4: A Thief's End | nix | 55,329 | 4,942 | 99% | 70 |
+| Potato Please | laink | 4,687 | 4,687 | 53% | 43 |
+| PEAK | l3tcraft | 4,076 | 4,076 | 80% | 68 |
+| Heroes of Might and Magic III: The Restoration of Erathia | heroes_hub | 3,826 | 3,826 | 79% | 73 |
+| Moon Sweepers | admiralbahroo | 4,913 | 3,659 | 81% | 78 |
+| R.E.P.O. | sleduck | 3,968 | 3,572 | 56% | 58 |
+| MARVEL Contest of Champions | pepe | 11,575 | 3,449 | 64% | 64 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 2.052 | Grand Theft Auto V | 144,645 | 70,504 |
-| 0.617 | Street Fighter 6 | 22,564 | 36,595 |
-| 0.413 | Marvel Rivals | 29,285 | 70,868 |
-| 0.25 | Overwatch | 12,310 | 49,166 |
-| 0.243 | ELDEN RING | 8,075 | 33,235 |
-| 0.036 | Rainbow Six Siege | 2,990 | 81,946 |
-| 0.034 | Delta Force | 3,072 | 90,487 |
-| 0.032 | Deadlock | 6,051 | 191,572 |
-| 0.025 | Counter-Strike | 31,348 | 1,263,672 |
-| 0.007 | PUBG: BATTLEGROUNDS | 5,903 | 831,914 |
+| 2.022 | Grand Theft Auto V | 142,555 | 70,504 |
+| 0.519 | Marvel Rivals | 36,791 | 70,868 |
+| 0.385 | Rocket League | 11,718 | 30,453 |
+| 0.361 | Escape from Tarkov | 11,872 | 32,913 |
+| 0.33 | PEAK | 5,102 | 15,450 |
+| 0.06 | Deadlock | 11,454 | 191,572 |
+| 0.059 | Hollow Knight: Silksong | 3,242 | 54,990 |
+| 0.054 | Counter-Strike | 67,692 | 1,263,672 |
+| 0.051 | Apex Legends | 10,220 | 199,777 |
+| 0.011 | PUBG: BATTLEGROUNDS | 9,121 | 831,914 |
 
 ---
 
