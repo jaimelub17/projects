@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-19T21` (UTC). History: 131 snapshots spanning 1167h.
+Generated from snapshot `2026-12-20T00` (UTC). History: 132 snapshots spanning 1170h.
 Reference windows: short = `2026-12-19T17`, day = `2026-12-18T23`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Delta Force | +6.42 | 19 | 30,032 | +205% | +556% | 100 | +3% | 0.2557 |  |
-| 2 | Rainbow Six Siege | +6.21 | 17 | 31,646 | +441% | +410% | 100 | +0% | 0.6916 |  |
-| 3 | Knight Online | +4.33 | 61 | 6,812 | +66% | - | 96 | +45% | 0.2174 | ENTRY IGNITION:domenicowaccoo,yaheljr |
-| 4 | Project Zomboid | +4.30 | 58 | 6,834 | - | - | 99 | - | 0.3664 | ENTRY IGNITION:frametamer666,luality |
-| 5 | nanos world | +4.29 | 43 | 9,550 | +212% | +51% | 100 | +1% | 0.2905 | IGNITION:mehditdonc |
-| 6 | PUBG: BATTLEGROUNDS | +3.50 | 36 | 10,548 | +16% | +150% | 97 | -3% | 0.1749 | IGNITION:mellstroy |
-| 7 | Arena Breakout: Infinite | +3.38 | 54 | 7,492 | +8% | +129% | 97 | -1% | 0.3258 | IGNITION:lvndmark |
-| 8 | Garry's Mod | +3.32 | 97 | 3,029 | - | - | 94 | - | 0.4252 | ENTRY IGNITION:zongoled0z0 |
-| 9 | Call of Duty: Modern Warfare 4 | +3.31 | 44 | 7,699 | +111% | -8% | 100 | +4% | 0.1183 | IGNITION:formal,methodz |
-| 10 | FINAL FANTASY XIV ONLINE | +3.29 | 67 | 4,896 | +78% | +61% | 94 | -4% | 0.1599 | IGNITION:tororo_vtuber |
-| 11 | Drunken Goddess Reflux | +3.27 | 68 | 5,633 | - | - | 92 | - | 0.4614 | ENTRY IGNITION:sleduck |
-| 12 | Streamer Life Simulator 2 | +3.25 | 91 | 3,584 | - | - | 1 | - | 1.0 | ENTRY IGNITION:bonjwa |
-| 13 | Conker's Bad Fur Day | +3.25 | 94 | 3,474 | - | - | 5 | - | 0.9839 | ENTRY IGNITION:erobb221 |
-| 14 | 10 Million Pixels | +3.25 | 77 | 4,707 | - | - | 7 | - | 0.9896 | ENTRY IGNITION:phunkroyal |
-| 15 | STAR WARS: Galactic Racer | +3.25 | 70 | 5,787 | - | - | 27 | - | 0.6155 | ENTRY IGNITION:zentreya |
+| 1 | NBA 2K27 | +6.33 | 34 | 8,633 | - | +312% | 96 | - | 0.7877 | ENTRY IGNITION:kamet0 |
+| 2 | Dark Souls: Remastered | +4.40 | 57 | 4,887 | - | +51% | 67 | - | 0.6622 | ENTRY IGNITION:lilaggy |
+| 3 | Rainbow Six Siege | +4.39 | 28 | 10,403 | +78% | +68% | 98 | -2% | 0.4001 | IGNITION:itsspoit,mingo |
+| 4 | FINAL FANTASY XIV ONLINE | +4.36 | 47 | 5,116 | +86% | +68% | 100 | +2% | 0.3614 | IGNITION:tororo_vtuber |
+| 5 | HELLDIVERS 2 | +4.25 | 24 | 13,168 | - | - | 98 | - | 0.3856 | ENTRY IGNITION:ironmouse,cdawg |
+| 6 | Hogwarts Legacy | +4.04 | 45 | 6,620 | - | +53% | 100 | - | 0.5767 | ENTRY IGNITION:realzbluewater2 |
+| 7 | Mafia: Definitive Edition | +3.25 | 78 | 3,236 | - | - | 10 | - | 0.9904 | ENTRY IGNITION:agraelus |
+| 8 | skate. | +3.25 | 55 | 5,074 | - | - | 14 | - | 0.9951 | ENTRY IGNITION:theokshow |
+| 9 | KORRIDOR | +3.25 | 84 | 2,994 | - | - | 5 | - | 0.9773 | ENTRY IGNITION:barbarousking |
+| 10 | Garry's Mod | +2.32 | 82 | 2,936 | - | - | 52 | - | 0.4969 | ENTRY |
+| 11 | Project Zomboid | +2.30 | 66 | 3,774 | - | - | 100 | - | 0.3635 | ENTRY |
+| 12 | Zenless Zone Zero | +2.29 | 99 | 2,405 | - | - | 75 | - | 0.5854 | ENTRY |
+| 13 | RimWorld | +2.27 | 98 | 2,380 | - | - | 46 | - | 0.4828 | ENTRY |
+| 14 | Drunken Goddess Reflux | +2.27 | 83 | 2,773 | - | - | 99 | - | 0.1461 | ENTRY |
+| 15 | nanos world | +2.25 | 44 | 6,836 | +124% | +8% | 100 | +1% | 0.2147 |  |
 
 ## Ignition alerts
 
@@ -30,31 +30,29 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| The Serena Villa Files | dangerlyoha | 44,261 | 22,331 | 100% | 23 |
-| Carrot Planet | trymacs | 43,231 | 15,816 | 100% | 31 |
-| PUBG MOBILE | sasavot | 23,266 | 11,841 | 91% | 37 |
-| Romance Club | bratishkinoff | 12,556 | 11,641 | 98% | 39 |
-| That Rhyme Game | kamet0 | 112,274 | 9,447 | 100% | 46 |
-| SCRAPSCRAP | knekro | 8,919 | 6,424 | 92% | 59 |
-| DARK SOULS III | missmikkaa | 6,192 | 5,569 | 89% | 65 |
-| 10 Million Pixels | phunkroyal | 4,706 | 4,658 | 99% | 77 |
-| PAPERWORKS | locklear | 5,873 | 4,324 | 100% | 81 |
-| Sandcastle | shisheyu | 4,019 | 3,618 | 99% | 90 |
+| NBA 2K27 | kamet0 | 112,274 | 6,800 | 79% | 34 |
+| skate. | theokshow | 5,049 | 5,049 | 100% | 55 |
+| Hogwarts Legacy | realzbluewater2 | 5,269 | 3,818 | 58% | 45 |
+| Dark Souls: Remastered | lilaggy | 4,408 | 3,236 | 66% | 57 |
+| Mafia: Definitive Edition | agraelus | 4,650 | 3,205 | 99% | 78 |
+| KORRIDOR | barbarousking | 4,917 | 2,926 | 98% | 84 |
+| Kingdom Come: Deliverance II | penta | 3,333 | 2,240 | 75% | 85 |
+| MARVEL Contest of Champions | anabanana | 3,691 | 2,164 | 68% | 79 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 0.815 | Grand Theft Auto V | 57,496 | 70,504 |
-| 0.539 | Marvel Rivals | 38,225 | 70,868 |
-| 0.386 | Rainbow Six Siege | 31,646 | 81,946 |
-| 0.384 | Dead by Daylight | 19,735 | 51,453 |
-| 0.332 | Delta Force | 30,032 | 90,487 |
-| 0.064 | Deadlock | 12,222 | 191,572 |
-| 0.044 | Dota 2 | 35,479 | 808,060 |
-| 0.041 | Counter-Strike | 51,365 | 1,263,672 |
-| 0.026 | Apex Legends | 5,200 | 199,777 |
-| 0.013 | PUBG: BATTLEGROUNDS | 10,548 | 831,914 |
+| 0.597 | Marvel Rivals | 42,283 | 70,868 |
+| 0.354 | Grand Theft Auto V | 24,934 | 70,504 |
+| 0.293 | Zenless Zone Zero | 2,405 | 8,200 |
+| 0.283 | HELLDIVERS 2 | 13,168 | 46,526 |
+| 0.22 | Rocket League | 6,698 | 30,453 |
+| 0.03 | Dota 2 | 24,377 | 808,060 |
+| 0.03 | Apex Legends | 5,977 | 199,777 |
+| 0.026 | Delta Force | 2,393 | 90,487 |
+| 0.023 | Counter-Strike | 28,786 | 1,263,672 |
+| 0.004 | PUBG: BATTLEGROUNDS | 3,356 | 831,914 |
 
 ---
 
