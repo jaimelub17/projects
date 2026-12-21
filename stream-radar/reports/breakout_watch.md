@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-21T05` (UTC). History: 137 snapshots spanning 1199h.
-Reference windows: short = `2026-12-20T23`, day = `2026-12-20T08`.
+Generated from snapshot `2026-12-21T15` (UTC). History: 138 snapshots spanning 1209h.
+Reference windows: short = `2026-12-21T05`, day = `2026-12-20T14`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Sort in Silence | +4.25 | 24 | 10,087 | - | - | 4 | - | 0.6223 | ENTRY IGNITION:ironmouse,michimochievee |
-| 2 | Super Mario Party Jamboree | +4.25 | 49 | 4,241 | - | - | 4 | - | 0.5008 | ENTRY IGNITION:aldo_geo,crystalmolly |
-| 3 | Aniimo | +4.02 | 58 | 3,340 | - | +122% | 90 | - | 0.306 | ENTRY |
-| 4 | Marbles on Stream | +3.58 | 65 | 2,772 | - | +84% | 85 | - | 0.0985 | ENTRY |
-| 5 | Drunken Goddess Reflux | +3.48 | 39 | 5,602 | +59% | +95% | 94 | -1% | 0.6508 | IGNITION:shinjifromjapanxd |
-| 6 | Balatro | +3.25 | 56 | 3,695 | - | - | 15 | - | 0.9873 | ENTRY IGNITION:mcconnellret |
-| 7 | EXODUS | +3.25 | 75 | 2,082 | - | - | 5 | - | 0.9962 | ENTRY IGNITION:grimmi |
-| 8 | The Vanishing of Ethan Carter | +3.25 | 91 | 1,650 | - | - | 1 | - | 1.0 | ENTRY IGNITION:kingwoolz |
-| 9 | Anno 1800 | +3.25 | 57 | 3,595 | - | - | 1 | - | 1.0 | ENTRY IGNITION:gronkhtv |
-| 10 | Azur Promilia | +3.13 | 71 | 2,201 | - | +37% | 14 | - | 0.9441 | ENTRY IGNITION:zrush |
-| 11 | Street Fighter 6 | +2.92 | 33 | 6,397 | - | +18% | 97 | - | 0.4887 | ENTRY IGNITION:mago2dgod |
-| 12 | Rainbow Six Siege | +2.78 | 32 | 4,672 | -33% | +83% | 99 | +2% | 0.4403 | IGNITION:ricci,razah |
-| 13 | NBA 2K27 | +2.73 | 53 | 2,920 | - | +70% | 96 | - | 0.2928 | ENTRY |
-| 14 | ROBLOX | +2.50 | 27 | 4,272 | -6% | +236% | 100 | +10% | 0.5112 |  |
-| 15 | Destiny 2 | +2.25 | 83 | 1,694 | - | - | 100 | - | 0.2102 | ENTRY |
+| 1 | Virtual Casino | +6.19 | 30 | 12,420 | +233% | +97% | 33 | +106% | 0.2662 | IGNITION:esjanestv |
+| 2 | Hearthstone | +5.59 | 28 | 12,600 | +183% | +6% | 100 | +144% | 0.2456 | IGNITION:silvername,rdulive |
+| 3 | Pokémon Champions | +5.11 | 58 | 5,219 | +225% | +55% | 55 | +31% | 0.626 | IGNITION:gutitubo |
+| 4 | Street Fighter 6 | +4.89 | 21 | 16,239 | +154% | +186% | 93 | -4% | 0.1254 | IGNITION:naru0419045 |
+| 5 | Genshin Impact | +4.84 | 45 | 6,031 | +210% | +71% | 100 | +0% | 0.5092 | IGNITION:zy0xxx |
+| 6 | Call of Duty: Warzone | +3.97 | 34 | 10,005 | +100% | +46% | 98 | +4% | 0.3211 | IGNITION:camy,fifakillvizualz |
+| 7 | World of Tanks | +3.81 | 17 | 20,522 | +573% | -20% | 95 | +27% | 0.2165 |  |
+| 8 | DARK SOULS III | +3.66 | 75 | 3,839 | +112% | - | 59 | +31% | 0.8869 | ENTRY IGNITION:missmikkaa |
+| 9 | Mir Tankov | +3.50 | 65 | 4,792 | +153% | -16% | 93 | +151% | 0.3187 | IGNITION:c1ymba_mt |
+| 10 | Counter-Strike | +3.31 | 4 | 57,813 | +332% | +26% | 96 | -1% | 0.2885 |  |
+| 11 | PUBG: BATTLEGROUNDS | +3.29 | 27 | 12,005 | +222% | +0% | 94 | -4% | 0.1748 | IGNITION:guanweiboy |
+| 12 | Heroines Through My Lens | +3.25 | 46 | 6,542 | - | - | 1 | - | 1.0 | ENTRY IGNITION:morphe_ya |
+| 13 | TEKKEN 8 | +3.25 | 71 | 4,206 | - | - | 59 | - | 0.6367 | ENTRY IGNITION:ren_kisaragi__ |
+| 14 | Nobunaga Arena | +3.25 | 64 | 4,894 | - | - | 4 | - | 0.9144 | ENTRY IGNITION:kr1stw |
+| 15 | Dub Night Live | +3.25 | 48 | 5,998 | - | - | 22 | - | 0.9245 | ENTRY IGNITION:mobilmobil |
 
 ## Ignition alerts
 
@@ -30,29 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Sort in Silence | ironmouse | 9,266 | 6,277 | 62% | 24 |
-| Balatro | mcconnellret | 5,720 | 3,648 | 99% | 56 |
-| Drunken Goddess Reflux | shinjifromjapanxd | 6,983 | 3,646 | 65% | 39 |
-| Anno 1800 | gronkhtv | 3,595 | 3,595 | 100% | 57 |
-| Super Mario Party Jamboree | aldo_geo | 7,133 | 2,124 | 50% | 49 |
-| Azur Promilia | zrush | 5,892 | 2,078 | 94% | 71 |
-| EXODUS | grimmi | 3,269 | 2,074 | 100% | 75 |
-| The Vanishing of Ethan Carter | kingwoolz | 3,614 | 1,650 | 100% | 91 |
+| Attack on Titan 3 | indegnasen0706 | 23,309 | 13,700 | 96% | 24 |
+| Karaoke@DAM | akarindao | 7,410 | 7,410 | 100% | 42 |
+| Heroines Through My Lens | morphe_ya | 19,195 | 6,542 | 100% | 46 |
+| Dub Night Live | mobilmobil | 6,308 | 5,545 | 92% | 48 |
+| Harry Potter and the Sorcerer's Stone | elajjaz | 10,082 | 5,479 | 99% | 57 |
+| NowLoading Forever | crazyraccoonyy | 5,153 | 5,153 | 100% | 60 |
+| Nobunaga Arena | kr1stw | 4,967 | 4,475 | 91% | 64 |
+| DARK SOULS III | missmikkaa | 6,192 | 3,405 | 89% | 75 |
+| Pokémon Champions | gutitubo | 5,333 | 3,267 | 63% | 58 |
+| DOOM | barbarousking | 4,917 | 3,123 | 100% | 83 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 0.311 | Marvel Rivals | 23,394 | 75,122 |
-| 0.239 | Dead by Daylight | 13,440 | 56,208 |
-| 0.201 | Overwatch | 10,674 | 52,996 |
-| 0.2 | Street Fighter 6 | 6,397 | 32,064 |
-| 0.166 | Aniimo | 3,340 | 20,079 |
-| 0.029 | Warframe | 2,661 | 91,456 |
-| 0.027 | Hollow Knight: Silksong | 1,427 | 53,404 |
-| 0.015 | Dota 2 | 13,492 | 880,269 |
-| 0.01 | Counter-Strike | 13,371 | 1,329,991 |
-| 0.004 | PUBG: BATTLEGROUNDS | 3,727 | 835,362 |
+| 0.506 | Street Fighter 6 | 16,239 | 32,064 |
+| 0.344 | Grand Theft Auto V | 25,682 | 74,724 |
+| 0.31 | Dead by Daylight | 17,445 | 56,208 |
+| 0.23 | Rocket League | 7,049 | 30,660 |
+| 0.215 | Marvel Rivals | 16,117 | 75,122 |
+| 0.043 | Counter-Strike | 57,813 | 1,329,991 |
+| 0.042 | Delta Force | 3,703 | 88,614 |
+| 0.03 | Warframe | 2,785 | 91,456 |
+| 0.025 | Slay the Spire II | 3,080 | 120,832 |
+| 0.014 | PUBG: BATTLEGROUNDS | 12,005 | 835,362 |
 
 ---
 
