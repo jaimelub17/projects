@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-21T15` (UTC). History: 138 snapshots spanning 1209h.
-Reference windows: short = `2026-12-21T05`, day = `2026-12-20T14`.
+Generated from snapshot `2026-12-21T23` (UTC). History: 139 snapshots spanning 1217h.
+Reference windows: short = `2026-12-21T15`, day = `2026-12-20T23`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Virtual Casino | +6.19 | 30 | 12,420 | +233% | +97% | 33 | +106% | 0.2662 | IGNITION:esjanestv |
-| 2 | Hearthstone | +5.59 | 28 | 12,600 | +183% | +6% | 100 | +144% | 0.2456 | IGNITION:silvername,rdulive |
-| 3 | Pokémon Champions | +5.11 | 58 | 5,219 | +225% | +55% | 55 | +31% | 0.626 | IGNITION:gutitubo |
-| 4 | Street Fighter 6 | +4.89 | 21 | 16,239 | +154% | +186% | 93 | -4% | 0.1254 | IGNITION:naru0419045 |
-| 5 | Genshin Impact | +4.84 | 45 | 6,031 | +210% | +71% | 100 | +0% | 0.5092 | IGNITION:zy0xxx |
-| 6 | Call of Duty: Warzone | +3.97 | 34 | 10,005 | +100% | +46% | 98 | +4% | 0.3211 | IGNITION:camy,fifakillvizualz |
-| 7 | World of Tanks | +3.81 | 17 | 20,522 | +573% | -20% | 95 | +27% | 0.2165 |  |
-| 8 | DARK SOULS III | +3.66 | 75 | 3,839 | +112% | - | 59 | +31% | 0.8869 | ENTRY IGNITION:missmikkaa |
-| 9 | Mir Tankov | +3.50 | 65 | 4,792 | +153% | -16% | 93 | +151% | 0.3187 | IGNITION:c1ymba_mt |
-| 10 | Counter-Strike | +3.31 | 4 | 57,813 | +332% | +26% | 96 | -1% | 0.2885 |  |
-| 11 | PUBG: BATTLEGROUNDS | +3.29 | 27 | 12,005 | +222% | +0% | 94 | -4% | 0.1748 | IGNITION:guanweiboy |
-| 12 | Heroines Through My Lens | +3.25 | 46 | 6,542 | - | - | 1 | - | 1.0 | ENTRY IGNITION:morphe_ya |
-| 13 | TEKKEN 8 | +3.25 | 71 | 4,206 | - | - | 59 | - | 0.6367 | ENTRY IGNITION:ren_kisaragi__ |
-| 14 | Nobunaga Arena | +3.25 | 64 | 4,894 | - | - | 4 | - | 0.9144 | ENTRY IGNITION:kr1stw |
-| 15 | Dub Night Live | +3.25 | 48 | 5,998 | - | - | 22 | - | 0.9245 | ENTRY IGNITION:mobilmobil |
+| 1 | Rainbow Six Siege | +6.70 | 11 | 38,842 | +635% | +461% | 94 | -2% | 0.7863 |  |
+| 2 | Call of Duty: Modern Warfare 4 | +5.05 | 34 | 10,204 | +176% | +97% | 100 | +0% | 0.3368 | IGNITION:zoomaa,methodz |
+| 3 | ROBLOX | +4.35 | 41 | 6,254 | +367% | +38% | 97 | +1% | 0.6207 | IGNITION:kingwoolz |
+| 4 | Dumpster Gang | +4.25 | 45 | 8,547 | - | - | 37 | - | 0.7246 | ENTRY IGNITION:elajjaz,distortion2 |
+| 5 | Airport Security Sucks! | +4.25 | 30 | 14,434 | - | - | 4 | - | 0.4512 | ENTRY IGNITION:antoinedaniel,zerator |
+| 6 | RimWorld | +4.22 | 66 | 5,339 | - | +91% | 54 | - | 0.7515 | ENTRY IGNITION:lurkqueen |
+| 7 | nanos world | +3.81 | 25 | 16,442 | - | +16% | 100 | - | 0.1707 | ENTRY IGNITION:mehditdonc,onlyjson |
+| 8 | Silver Palace | +3.45 | 44 | 7,657 | +86% | +70% | 98 | +1% | 0.4988 | IGNITION:xop0 |
+| 9 | Dark Souls: Remastered | +3.44 | 79 | 3,996 | - | +49% | 64 | - | 0.5485 | ENTRY IGNITION:graf |
+| 10 | Rocket League | +3.33 | 26 | 13,942 | +98% | -3% | 100 | +0% | 0.3446 | IGNITION:paache_,kaydop |
+| 11 | Tiny Fortress | +3.25 | 64 | 5,652 | - | - | 2 | - | 0.9993 | ENTRY IGNITION:knekro |
+| 12 | Cochonnet | +3.25 | 53 | 6,504 | - | - | 1 | - | 1.0 | ENTRY IGNITION:domingo |
+| 13 | Detroit: Become Human | +3.25 | 62 | 5,979 | - | - | 36 | - | 0.9455 | ENTRY IGNITION:squeex |
+| 14 | Quickdrive | +3.25 | 31 | 13,540 | - | - | 4 | - | 0.9989 | ENTRY IGNITION:joe_bartolozzi |
+| 15 | The Thing | +3.25 | 68 | 5,047 | - | - | 1 | - | 1.0 | ENTRY IGNITION:baitybait |
 
 ## Ignition alerts
 
@@ -30,31 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Attack on Titan 3 | indegnasen0706 | 23,309 | 13,700 | 96% | 24 |
-| Karaoke@DAM | akarindao | 7,410 | 7,410 | 100% | 42 |
-| Heroines Through My Lens | morphe_ya | 19,195 | 6,542 | 100% | 46 |
-| Dub Night Live | mobilmobil | 6,308 | 5,545 | 92% | 48 |
-| Harry Potter and the Sorcerer's Stone | elajjaz | 10,082 | 5,479 | 99% | 57 |
-| NowLoading Forever | crazyraccoonyy | 5,153 | 5,153 | 100% | 60 |
-| Nobunaga Arena | kr1stw | 4,967 | 4,475 | 91% | 64 |
-| DARK SOULS III | missmikkaa | 6,192 | 3,405 | 89% | 75 |
-| Pokémon Champions | gutitubo | 5,333 | 3,267 | 63% | 58 |
-| DOOM | barbarousking | 4,917 | 3,123 | 100% | 83 |
+| Quickdrive | joe_bartolozzi | 33,820 | 13,525 | 100% | 31 |
+| Quadrillion Carrots | papaplatte | 31,450 | 12,370 | 97% | 33 |
+| The Isle | hutchmf | 19,352 | 11,982 | 83% | 29 |
+| Cochonnet | domingo | 25,718 | 6,504 | 100% | 53 |
+| Dumpster Gang | elajjaz | 10,082 | 6,193 | 72% | 45 |
+| Escape from Tarkov | lvndmark | 9,170 | 6,182 | 56% | 35 |
+| Detroit: Become Human | squeex | 6,301 | 5,653 | 95% | 62 |
+| Tiny Fortress | knekro | 8,919 | 5,648 | 100% | 64 |
+| The Thing | baitybait | 5,591 | 5,047 | 100% | 68 |
+| Codenames | bastighg | 11,950 | 4,615 | 77% | 59 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 0.506 | Street Fighter 6 | 16,239 | 32,064 |
-| 0.344 | Grand Theft Auto V | 25,682 | 74,724 |
-| 0.31 | Dead by Daylight | 17,445 | 56,208 |
-| 0.23 | Rocket League | 7,049 | 30,660 |
-| 0.215 | Marvel Rivals | 16,117 | 75,122 |
-| 0.043 | Counter-Strike | 57,813 | 1,329,991 |
-| 0.042 | Delta Force | 3,703 | 88,614 |
-| 0.03 | Warframe | 2,785 | 91,456 |
-| 0.025 | Slay the Spire II | 3,080 | 120,832 |
-| 0.014 | PUBG: BATTLEGROUNDS | 12,005 | 835,362 |
+| 0.659 | Grand Theft Auto V | 49,209 | 74,724 |
+| 0.455 | Rocket League | 13,942 | 30,660 |
+| 0.419 | Rainbow Six Siege | 38,842 | 92,626 |
+| 0.355 | Marvel Rivals | 26,700 | 75,122 |
+| 0.295 | Aniimo | 5,916 | 20,079 |
+| 0.042 | Dota 2 | 37,360 | 880,269 |
+| 0.041 | Warframe | 3,734 | 91,456 |
+| 0.041 | Delta Force | 3,608 | 88,614 |
+| 0.03 | Counter-Strike | 39,275 | 1,329,991 |
+| 0.01 | PUBG: BATTLEGROUNDS | 8,432 | 835,362 |
 
 ---
 
