@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-22T06` (UTC). History: 140 snapshots spanning 1224h.
-Reference windows: short = `2026-12-21T23`, day = `2026-12-21T05`.
+Generated from snapshot `2026-12-22T15` (UTC). History: 141 snapshots spanning 1233h.
+Reference windows: short = `2026-12-22T06`, day = `2026-12-21T15`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | DayZ | +7.26 | 23 | 12,348 | +210% | +536% | 98 | +2% | 0.7205 | IGNITION:summit1g |
-| 2 | Wuthering Waves | +4.13 | 22 | 12,444 | - | - | 100 | - | 0.2226 | ENTRY IGNITION:zrush,zy0xxx |
-| 3 | NowLoading Forever | +3.41 | 50 | 4,434 | +32% | - | 3 | +50% | 0.977 | BREADTH ENTRY IGNITION:crazyraccoonyy |
-| 4 | Mir Tankov | +3.25 | 67 | 2,495 | - | +32% | 37 | - | 0.3331 | ENTRY IGNITION:c1ymba_mt |
-| 5 | Night Portable | +3.25 | 64 | 2,547 | - | - | 1 | - | 1.0 | ENTRY IGNITION:sumomo_x |
-| 6 | Dragon's Lair | +3.25 | 52 | 4,341 | - | - | 1 | - | 1.0 | ENTRY IGNITION:cdawg |
-| 7 | Fear Not: Christmas Night | +3.25 | 55 | 3,959 | - | - | 5 | - | 0.735 | ENTRY IGNITION:skermz |
-| 8 | Street Fighter 6 | +2.97 | 28 | 8,040 | - | +26% | 100 | - | 0.3892 | ENTRY IGNITION:mago2dgod |
-| 9 | Call of Duty: Modern Warfare 4 | +2.71 | 26 | 8,185 | -20% | +128% | 94 | -6% | 0.3233 | IGNITION:zoomaa,methodz |
-| 10 | Super Mario Maker 2 | +2.37 | 80 | 1,771 | - | +10% | 12 | - | 0.777 | ENTRY |
-| 11 | FINAL FANTASY X | +2.25 | 84 | 1,681 | - | - | 13 | - | 0.743 | ENTRY |
-| 12 | Sea of Thieves | +2.25 | 66 | 2,538 | - | - | 98 | - | 0.2494 | ENTRY |
-| 13 | WE'RE ALL IN! | +2.25 | 5 | 41,788 | - | - | 8 | - | 0.9669 | ENTRY |
-| 14 | Ratchet & Clank: Going Commando | +2.25 | 63 | 2,570 | - | - | 1 | - | 1.0 | ENTRY |
-| 15 | The Backrooms: Threshold | +2.25 | 2 | 59,659 | - | - | 4 | - | 0.9997 | ENTRY |
+| 1 | ARK: Survival Ascended | +6.31 | 28 | 13,607 | +862% | - | 99 | +9% | 0.8675 | ENTRY IGNITION:handofblood |
+| 2 | Hearthstone | +5.98 | 27 | 13,597 | +234% | +8% | 100 | +163% | 0.2762 | IGNITION:silvername,jeefhs |
+| 3 | The Isle | +5.45 | 43 | 7,957 | +422% | - | 99 | +30% | 0.7071 | ENTRY IGNITION:hutchmf |
+| 4 | Star Citizen | +5.13 | 52 | 6,624 | +200% | +36% | 98 | +17% | 0.2227 | IGNITION:knebeltv,arkvenger_tv |
+| 5 | Pokémon Champions | +4.86 | 38 | 9,094 | - | +74% | 55 | - | 0.366 | ENTRY IGNITION:gutitubo,akamikarubi |
+| 6 | Mobile Legends: Bang Bang | +4.25 | 47 | 7,210 | - | - | 97 | - | 0.3524 | ENTRY IGNITION:ramzes,tpabomah |
+| 7 | Left 4 Dead 2 | +4.23 | 62 | 5,269 | - | - | 17 | - | 0.7607 | ENTRY IGNITION:japanesekoreanug,mago2dgod |
+| 8 | Escape from Tarkov | +3.76 | 20 | 18,542 | +202% | +127% | 99 | -1% | 0.3257 |  |
+| 9 | Dota 2 | +3.62 | 2 | 88,200 | +426% | +33% | 98 | -2% | 0.1719 |  |
+| 10 | Overwatch | +3.59 | 23 | 13,990 | +80% | +40% | 100 | +3% | 0.1998 | IGNITION:emongg,ml7support |
+| 11 | World of Tanks | +3.49 | 15 | 29,141 | +311% | +42% | 100 | +14% | 0.2546 |  |
+| 12 | Albion Online | +3.46 | 72 | 4,182 | +195% | +5% | 91 | +98% | 0.2355 |  |
+| 13 | Heroes of Might and Magic III: The Restoration of Erathia | +3.40 | 60 | 5,417 | - | +40% | 31 | - | 0.6605 | ENTRY IGNITION:msstudio |
+| 14 | WARDOGS | +3.36 | 70 | 3,771 | +147% | +19% | 99 | +1% | 0.1716 | IGNITION:stodeh |
+| 15 | DARK SOULS III | +3.34 | 64 | 5,079 | - | +32% | 69 | - | 0.9161 | ENTRY IGNITION:missmikkaa |
 
 ## Ignition alerts
 
@@ -30,29 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| DayZ | summit1g | 14,444 | 8,897 | 72% | 23 |
-| Dragon's Lair | cdawg | 4,989 | 4,341 | 100% | 52 |
-| NowLoading Forever | crazyraccoonyy | 5,153 | 4,332 | 98% | 50 |
-| Dark Souls: Remastered | lilaggy | 4,408 | 3,210 | 95% | 59 |
-| Escape from Tarkov | bobito217 | 4,266 | 3,159 | 51% | 32 |
-| Fear Not: Christmas Night | skermz | 5,123 | 2,910 | 74% | 55 |
-| Night Portable | sumomo_x | 12,674 | 2,547 | 100% | 64 |
-| ARK: Survival Ascended | gtimetv | 4,771 | 757 | 54% | 98 |
+| Danganronpa: Trigger Happy Havoc | yaritaiji | 23,136 | 12,543 | 100% | 30 |
+| ARK: Survival Ascended | handofblood | 16,814 | 11,804 | 87% | 28 |
+| Schoolboy Runaway | morphe_ya | 19,195 | 7,353 | 100% | 48 |
+| Ski-E-O! Ski Resort Tycoon | domingo | 25,718 | 7,270 | 100% | 49 |
+| Harry Potter and the Chamber of Secrets | elajjaz | 10,082 | 6,749 | 100% | 50 |
+| The Isle | hutchmf | 19,352 | 5,626 | 71% | 43 |
+| DARK SOULS III | missmikkaa | 6,192 | 4,653 | 92% | 64 |
+| Left 4 Dead 2 | japanesekoreanug | 4,008 | 4,008 | 76% | 62 |
+| Abyssal Lapidary | michimochievee | 3,787 | 3,787 | 74% | 63 |
+| Heroes of Might and Magic III: The Restoration of Erathia | msstudio | 3,578 | 3,578 | 66% | 60 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 1.436 | Wuthering Waves | 12,444 | 8,667 |
-| 0.261 | Marvel Rivals | 19,982 | 76,471 |
-| 0.253 | DayZ | 12,348 | 48,752 |
-| 0.242 | Street Fighter 6 | 8,040 | 33,184 |
-| 0.192 | Grand Theft Auto V | 12,748 | 66,364 |
-| 0.022 | Dota 2 | 16,758 | 774,961 |
-| 0.02 | Warframe | 1,747 | 87,386 |
-| 0.02 | Counter-Strike | 23,964 | 1,182,415 |
-| 0.012 | Slay the Spire II | 1,363 | 116,212 |
-| 0.005 | PUBG: BATTLEGROUNDS | 3,957 | 810,945 |
+| 1.524 | Wuthering Waves | 13,205 | 8,667 |
+| 0.462 | Grand Theft Auto V | 30,687 | 66,364 |
+| 0.409 | Dead by Daylight | 19,822 | 48,410 |
+| 0.364 | ARK: Survival Ascended | 13,607 | 37,367 |
+| 0.312 | Street Fighter 6 | 10,368 | 33,184 |
+| 0.06 | Rust | 7,237 | 121,058 |
+| 0.048 | Football Manager 27 | 2,974 | 62,006 |
+| 0.041 | Counter-Strike | 48,966 | 1,182,415 |
+| 0.038 | Rainbow Six Siege | 3,316 | 87,120 |
+| 0.009 | PUBG: BATTLEGROUNDS | 7,269 | 810,945 |
 
 ---
 
