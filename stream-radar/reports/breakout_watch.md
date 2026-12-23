@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-23T17` (UTC). History: 145 snapshots spanning 1259h.
-Reference windows: short = `2026-12-23T08`, day = `2026-12-22T15`.
+Generated from snapshot `2026-12-23T22` (UTC). History: 146 snapshots spanning 1264h.
+Reference windows: short = `2026-12-23T17`, day = `2026-12-22T21`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Dub Night Live | +10.54 | 23 | 18,055 | +1288% | +149% | 57 | +111% | 0.2319 | IGNITION:kspksp,guanweiboy |
-| 2 | Mobile Legends: Bang Bang | +7.62 | 19 | 21,827 | +1124% | +203% | 97 | +29% | 0.575 |  |
-| 3 | Mir Tankov | +7.00 | 40 | 9,360 | +262% | +181% | 97 | +23% | 0.4247 | IGNITION:sleduck,c1ymba_mt |
-| 4 | Grand Theft Auto V | +6.49 | 2 | 127,595 | +932% | +316% | 100 | +5% | 0.1676 |  |
-| 5 | Old School RuneScape | +5.85 | 43 | 8,981 | +275% | +44% | 96 | +23% | 0.1437 | IGNITION:sick_nerd,b0aty |
-| 6 | AION 2 | +5.22 | 26 | 13,747 | +142% | +52% | 99 | +55% | 0.1213 | IGNITION:kanonxo,thewhelps |
-| 7 | ELDEN RING | +4.51 | 59 | 6,057 | +198% | +77% | 99 | -1% | 0.2234 | IGNITION:anaaja |
-| 8 | Shakes and Fidget | +4.25 | 97 | 3,388 | - | - | 9 | - | 0.6446 | ENTRY IGNITION:sfgameofficial,n3utr4lsf |
-| 9 | ARC Raiders | +4.21 | 27 | 14,271 | +137% | +116% | 99 | -1% | 0.4841 | IGNITION:nickmercs |
-| 10 | Genshin Impact | +4.20 | 49 | 7,133 | +186% | +122% | 98 | -2% | 0.2444 |  |
-| 11 | Knight Online | +3.97 | 73 | 5,027 | +64% | +54% | 70 | +119% | 0.1247 | BREADTH |
-| 12 | World of Tanks | +3.88 | 13 | 40,849 | +476% | +40% | 98 | -2% | 0.218 |  |
-| 13 | Rocket League | +3.82 | 50 | 5,888 | +241% | +16% | 97 | +0% | 0.3298 | IGNITION:mawkzy_ |
-| 14 | Hollow Knight: Silksong | +3.72 | 51 | 7,472 | - | +130% | 96 | - | 0.3286 | ENTRY |
-| 15 | Project Zomboid | +3.66 | 76 | 4,665 | +246% | - | 98 | +32% | 0.3258 | ENTRY |
+| 1 | Rocket League | +6.16 | 15 | 32,295 | +448% | +389% | 93 | -4% | 0.262 |  |
+| 2 | Rainbow Six Siege | +4.99 | 13 | 36,064 | +685% | +89% | 94 | -1% | 0.7957 |  |
+| 3 | Arena Breakout: Infinite | +4.90 | 33 | 12,074 | +187% | - | 100 | +3% | 0.4612 | ENTRY IGNITION:h2p_gucio,lvndmark |
+| 4 | The Serena Villa Files | +4.25 | 45 | 7,805 | - | - | 3 | - | 0.7103 | ENTRY IGNITION:wankilstudio,laink |
+| 5 | nanos world | +3.91 | 28 | 14,076 | - | +8% | 100 | - | 0.2124 | ENTRY IGNITION:mehditdonc,onlyjson |
+| 6 | NARAKA: BLADEPOINT | +3.28 | 56 | 6,485 | - | - | 25 | - | 0.775 | ENTRY IGNITION:xop0 |
+| 7 | Super Bunny Man | +3.25 | 83 | 3,800 | - | - | 2 | - | 0.9982 | ENTRY IGNITION:zentreya |
+| 8 | Queen's Domain | +3.25 | 64 | 5,547 | - | - | 93 | - | 0.5468 | ENTRY IGNITION:phunkroyal |
+| 9 | Dark and Darker | +3.25 | 48 | 7,473 | - | - | 38 | - | 0.7131 | ENTRY IGNITION:bonjwa |
+| 10 | Dark Souls: Remastered | +3.25 | 60 | 5,697 | - | - | 70 | - | 0.8029 | ENTRY IGNITION:lilaggy |
+| 11 | Harry Potter and the Chamber of Secrets | +3.25 | 79 | 4,257 | - | - | 4 | - | 0.9951 | ENTRY IGNITION:agraelus |
+| 12 | The Thing | +3.25 | 86 | 3,605 | - | - | 1 | - | 1.0 | ENTRY IGNITION:baitybait |
+| 13 | Scawy Game | +3.25 | 52 | 7,340 | - | - | 15 | - | 0.8827 | ENTRY IGNITION:antoinedaniel |
+| 14 | Playrooms | +3.25 | 39 | 9,726 | - | - | 90 | - | 0.2598 | ENTRY IGNITION:ray |
+| 15 | Phantom Blade Zero | +3.23 | 89 | 3,220 | - | - | 94 | - | 0.5826 | ENTRY IGNITION:dariomocciatwitch |
 
 ## Ignition alerts
 
@@ -30,31 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Split Fiction | illojuan | 268,511 | 16,300 | 96% | 25 |
-| ARK: Survival Ascended | handofblood | 16,814 | 9,536 | 80% | 33 |
-| Winter Burrow | elajjaz | 10,082 | 8,343 | 99% | 48 |
-| The Isle | hutchmf | 19,352 | 7,550 | 71% | 36 |
-| Super Mario Maker 2 | batora324 | 15,464 | 7,467 | 98% | 52 |
-| DARK SOULS III | missmikkaa | 6,192 | 5,299 | 90% | 67 |
-| Heroes of Might and Magic III: The Restoration of Erathia | msstudio | 3,800 | 3,800 | 58% | 60 |
-| No Asteroids | agustin51 | 3,765 | 3,765 | 99% | 93 |
-| Perceptum | blackufa | 4,458 | 3,587 | 100% | 91 |
-| DOOM Eternal | barbarousking | 4,917 | 3,174 | 99% | 99 |
+| Split Fiction | illojuan | 268,511 | 19,352 | 96% | 23 |
+| The Isle | hutchmf | 19,352 | 12,019 | 86% | 29 |
+| Scawy Game | antoinedaniel | 11,874 | 6,479 | 88% | 52 |
+| Winter Burrow | elajjaz | 10,082 | 5,759 | 99% | 58 |
+| The Serena Villa Files | wankilstudio | 9,825 | 5,544 | 71% | 45 |
+| Dark and Darker | bonjwa | 10,237 | 5,329 | 71% | 48 |
+| NARAKA: BLADEPOINT | xop0 | 6,569 | 5,026 | 78% | 56 |
+| Dark Souls: Remastered | lilaggy | 4,574 | 4,574 | 80% | 60 |
+| Harry Potter and the Chamber of Secrets | agraelus | 4,650 | 4,236 | 100% | 79 |
+| Abyssal Lapidary | limealicious | 4,558 | 3,829 | 68% | 63 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 1.963 | Grand Theft Auto V | 127,595 | 65,012 |
-| 0.323 | ARC Raiders | 14,271 | 44,235 |
-| 0.322 | ARK: Survival Ascended | 11,991 | 37,225 |
-| 0.259 | Overwatch | 13,236 | 51,102 |
-| 0.259 | Dead by Daylight | 15,342 | 59,124 |
-| 0.054 | Warframe | 4,455 | 82,432 |
-| 0.051 | Rainbow Six Siege | 4,592 | 90,528 |
-| 0.046 | Counter-Strike | 55,638 | 1,211,235 |
-| 0.042 | Apex Legends | 8,342 | 197,101 |
-| 0.009 | PUBG: BATTLEGROUNDS | 7,767 | 817,795 |
+| 1.094 | Rocket League | 32,295 | 29,516 |
+| 0.573 | Grand Theft Auto V | 37,262 | 65,012 |
+| 0.544 | Arena Breakout: Infinite | 12,074 | 22,197 |
+| 0.482 | Dead by Daylight | 28,498 | 59,124 |
+| 0.398 | Rainbow Six Siege | 36,064 | 90,528 |
+| 0.054 | Red Dead Redemption II | 3,232 | 60,042 |
+| 0.054 | ROB RUN | 21,407 | 396,526 |
+| 0.049 | Apex Legends | 9,658 | 197,101 |
+| 0.046 | Counter-Strike | 55,647 | 1,211,235 |
+| 0.013 | PUBG: BATTLEGROUNDS | 10,477 | 817,795 |
 
 ---
 
