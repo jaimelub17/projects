@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-23T02` (UTC). History: 143 snapshots spanning 1244h.
-Reference windows: short = `2026-12-22T21`, day = `2026-12-21T23`.
+Generated from snapshot `2026-12-23T08` (UTC). History: 144 snapshots spanning 1250h.
+Reference windows: short = `2026-12-23T02`, day = `2026-12-22T06`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | PUBG: BATTLEGROUNDS | +6.79 | 5 | 51,890 | +493% | +515% | 96 | -2% | 0.948 |  |
-| 2 | NBA 2K27 | +4.25 | 34 | 8,296 | - | - | 97 | - | 0.5464 | ENTRY IGNITION:kamet0,nicewigg |
-| 3 | Dark Souls: Remastered | +3.74 | 54 | 4,699 | - | +18% | 71 | - | 0.8993 | ENTRY IGNITION:lilaggy |
-| 4 | Virtual Casino | +3.59 | 24 | 15,255 | +54% | +104% | 48 | +50% | 0.0871 |  |
-| 5 | Madden NFL 27 | +3.28 | 55 | 3,249 | - | +28% | 100 | - | 0.2321 | ENTRY |
-| 6 | The Legend of Zelda: Twilight Princess | +3.25 | 76 | 3,466 | - | - | 36 | - | 0.7259 | ENTRY IGNITION:aldo_geo |
-| 7 | Unharvest | +3.25 | 72 | 3,634 | - | - | 4 | - | 0.7025 | ENTRY IGNITION:therealmarzaa |
-| 8 | Puzzle & Dragons | +3.25 | 63 | 3,981 | - | - | 4 | - | 0.9992 | ENTRY IGNITION:shinjifromjapanxd |
-| 9 | Fear Not: Christmas Night | +3.25 | 30 | 10,291 | - | - | 18 | - | 0.9654 | ENTRY IGNITION:elmariana |
-| 10 | Tattletail | +3.25 | 85 | 2,942 | - | - | 6 | - | 0.9844 | ENTRY IGNITION:tminnzy |
-| 11 | Honkai: Star Rail | +3.25 | 36 | 7,916 | - | - | 50 | - | 0.3839 | ENTRY IGNITION:fobm4ster |
-| 12 | A Plague Tale: Requiem | +3.25 | 73 | 3,695 | - | - | 5 | - | 0.9973 | ENTRY IGNITION:realzbluewater2 |
-| 13 | Conker's Bad Fur Day | +3.25 | 83 | 3,074 | - | - | 1 | - | 1.0 | ENTRY IGNITION:erobb221 |
-| 14 | Raft | +3.25 | 75 | 3,534 | - | - | 45 | - | 0.854 | ENTRY IGNITION:realkatieb |
-| 15 | PICO PARK 2 | +3.25 | 41 | 6,436 | - | - | 4 | - | 0.7958 | ENTRY IGNITION:valkyrae |
+| 1 | Eternal Return | +4.25 | 30 | 7,479 | - | - | 43 | - | 0.2091 | ENTRY IGNITION:zerost_s,alfrea |
+| 2 | Arena Breakout: Infinite | +3.87 | 54 | 3,205 | - | +118% | 95 | - | 0.3978 | ENTRY |
+| 3 | I'm Only Sleeping | +3.84 | 22 | 9,707 | +160% | +68% | 98 | -2% | 0.2489 | IGNITION:mooda |
+| 4 | Street Fighter 6 | +3.63 | 23 | 9,720 | +93% | +21% | 97 | -3% | 0.2296 | IGNITION:naru0419045,ikoma_dogura |
+| 5 | The Legend of Zelda: Ocarina of Time | +3.58 | 27 | 8,098 | +131% | +72% | 80 | -17% | 0.7864 | IGNITION:japanglish_chacha |
+| 6 | Knight Online | +3.53 | 55 | 3,063 | - | +101% | 32 | - | 0.2233 | ENTRY |
+| 7 | Hearthstone | +3.41 | 26 | 8,124 | +42% | +99% | 65 | -23% | 0.2248 | IGNITION:jeefhs |
+| 8 | Mir Tankov | +3.35 | 61 | 2,587 | - | +4% | 79 | - | 0.4066 | ENTRY IGNITION:c1ymba_mt |
+| 9 | NTE: Neverness to Everness | +3.25 | 46 | 4,131 | - | - | 100 | - | 0.5856 | ENTRY IGNITION:zrush |
+| 10 | Pickle Factory | +3.25 | 49 | 3,900 | - | - | 3 | - | 0.9974 | ENTRY IGNITION:mynthos |
+| 11 | Put Out the Sun | +3.25 | 89 | 1,578 | - | - | 3 | - | 0.993 | ENTRY IGNITION:gtimetv |
+| 12 | Deliver Us The Moon | +3.25 | 87 | 1,606 | - | - | 1 | - | 1.0 | ENTRY IGNITION:gronkhtv |
+| 13 | How to Fish | +3.25 | 83 | 1,742 | - | - | 8 | - | 0.9879 | ENTRY IGNITION:fanfan |
+| 14 | Lost Ark | +3.25 | 56 | 2,948 | - | - | 15 | - | 0.3341 | ENTRY IGNITION:mattshew |
+| 15 | World of Tanks | +2.83 | 31 | 7,087 | +43% | +0% | 100 | +4% | 0.3034 | IGNITION:dakillzor,dezgamez |
 
 ## Ignition alerts
 
@@ -30,31 +30,28 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Fear Not: Christmas Night | elmariana | 13,335 | 9,935 | 97% | 30 |
-| Rocket League | anyme023 | 43,141 | 6,648 | 52% | 25 |
-| PICO PARK 2 | valkyrae | 8,416 | 5,122 | 80% | 41 |
-| NBA 2K27 | kamet0 | 112,274 | 4,533 | 55% | 34 |
-| Dark Souls: Remastered | lilaggy | 4,408 | 4,226 | 90% | 54 |
-| Detroit: Become Human | squeex | 6,301 | 4,038 | 98% | 61 |
-| Puzzle & Dragons | shinjifromjapanxd | 6,983 | 3,978 | 100% | 63 |
-| A Plague Tale: Requiem | realzbluewater2 | 5,269 | 3,685 | 100% | 73 |
-| Conker's Bad Fur Day | erobb221 | 3,885 | 3,074 | 100% | 83 |
-| Raft | realkatieb | 10,015 | 3,018 | 85% | 75 |
+| The Legend of Zelda: Ocarina of Time | japanglish_chacha | 6,368 | 6,368 | 79% | 27 |
+| Puzzle & Dragons | shinjifromjapanxd | 6,983 | 5,758 | 100% | 35 |
+| Pickle Factory | mynthos | 6,624 | 3,890 | 100% | 49 |
+| NTE: Neverness to Everness | zrush | 5,892 | 2,419 | 59% | 46 |
+| How to Fish | fanfan | 4,775 | 1,721 | 99% | 83 |
+| Deliver Us The Moon | gronkhtv | 3,595 | 1,606 | 100% | 87 |
+| Put Out the Sun | gtimetv | 4,771 | 1,567 | 99% | 89 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 0.578 | Dead by Daylight | 27,984 | 48,410 |
-| 0.435 | Grand Theft Auto V | 28,882 | 66,364 |
-| 0.422 | Rocket League | 12,663 | 29,974 |
-| 0.417 | Marvel Rivals | 31,858 | 76,471 |
-| 0.401 | Wuthering Waves | 3,473 | 8,667 |
-| 0.039 | Rust | 4,673 | 121,058 |
-| 0.034 | Warframe | 2,996 | 87,386 |
-| 0.03 | Apex Legends | 5,905 | 194,982 |
-| 0.028 | Counter-Strike | 33,196 | 1,182,415 |
-| 0.021 | Dota 2 | 16,046 | 774,961 |
+| 0.296 | Street Fighter 6 | 9,720 | 32,883 |
+| 0.238 | Wuthering Waves | 6,808 | 28,596 |
+| 0.237 | Overwatch | 12,121 | 51,102 |
+| 0.19 | Grand Theft Auto V | 12,359 | 65,012 |
+| 0.177 | Marvel Rivals | 13,707 | 77,640 |
+| 0.029 | Project Zomboid | 1,348 | 46,058 |
+| 0.029 | Probably Stolen | 1,311 | 44,509 |
+| 0.025 | Rainbow Six Siege | 2,290 | 90,528 |
+| 0.02 | Warframe | 1,620 | 82,432 |
+| 0.004 | PUBG: BATTLEGROUNDS | 3,597 | 817,795 |
 
 ---
 
