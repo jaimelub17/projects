@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-23T22` (UTC). History: 146 snapshots spanning 1264h.
-Reference windows: short = `2026-12-23T17`, day = `2026-12-22T21`.
+Generated from snapshot `2026-12-24T06` (UTC). History: 147 snapshots spanning 1272h.
+Reference windows: short = `2026-12-23T22`, day = `2026-12-23T08`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Rocket League | +6.16 | 15 | 32,295 | +448% | +389% | 93 | -4% | 0.262 |  |
-| 2 | Rainbow Six Siege | +4.99 | 13 | 36,064 | +685% | +89% | 94 | -1% | 0.7957 |  |
-| 3 | Arena Breakout: Infinite | +4.90 | 33 | 12,074 | +187% | - | 100 | +3% | 0.4612 | ENTRY IGNITION:h2p_gucio,lvndmark |
-| 4 | The Serena Villa Files | +4.25 | 45 | 7,805 | - | - | 3 | - | 0.7103 | ENTRY IGNITION:wankilstudio,laink |
-| 5 | nanos world | +3.91 | 28 | 14,076 | - | +8% | 100 | - | 0.2124 | ENTRY IGNITION:mehditdonc,onlyjson |
-| 6 | NARAKA: BLADEPOINT | +3.28 | 56 | 6,485 | - | - | 25 | - | 0.775 | ENTRY IGNITION:xop0 |
-| 7 | Super Bunny Man | +3.25 | 83 | 3,800 | - | - | 2 | - | 0.9982 | ENTRY IGNITION:zentreya |
-| 8 | Queen's Domain | +3.25 | 64 | 5,547 | - | - | 93 | - | 0.5468 | ENTRY IGNITION:phunkroyal |
-| 9 | Dark and Darker | +3.25 | 48 | 7,473 | - | - | 38 | - | 0.7131 | ENTRY IGNITION:bonjwa |
-| 10 | Dark Souls: Remastered | +3.25 | 60 | 5,697 | - | - | 70 | - | 0.8029 | ENTRY IGNITION:lilaggy |
-| 11 | Harry Potter and the Chamber of Secrets | +3.25 | 79 | 4,257 | - | - | 4 | - | 0.9951 | ENTRY IGNITION:agraelus |
-| 12 | The Thing | +3.25 | 86 | 3,605 | - | - | 1 | - | 1.0 | ENTRY IGNITION:baitybait |
-| 13 | Scawy Game | +3.25 | 52 | 7,340 | - | - | 15 | - | 0.8827 | ENTRY IGNITION:antoinedaniel |
-| 14 | Playrooms | +3.25 | 39 | 9,726 | - | - | 90 | - | 0.2598 | ENTRY IGNITION:ray |
-| 15 | Phantom Blade Zero | +3.23 | 89 | 3,220 | - | - | 94 | - | 0.5826 | ENTRY IGNITION:dariomocciatwitch |
+| 1 | Super Smash Bros. Ultimate | +3.25 | 96 | 1,758 | - | - | 51 | - | 0.5068 | ENTRY IGNITION:hungrybox |
+| 2 | It Takes Two | +3.25 | 33 | 7,101 | - | - | 21 | - | 0.9948 | ENTRY IGNITION:rdcgaming |
+| 3 | Standard Procedures | +3.25 | 46 | 4,826 | - | - | 14 | - | 0.6252 | ENTRY IGNITION:smii7y |
+| 4 | Moon Sweepers | +2.88 | 67 | 2,783 | - | +51% | 87 | - | 0.3245 | ENTRY |
+| 5 | ROBLOX | +2.68 | 27 | 3,607 | +19% | +195% | 96 | -3% | 0.1949 |  |
+| 6 | Deadlock | +2.54 | 7 | 23,569 | +97% | +110% | 94 | -5% | 0.394 |  |
+| 7 | STALZONE | +2.28 | 100 | 1,656 | - | - | 42 | - | 0.5018 | ENTRY |
+| 8 | Geometry Dash | +2.26 | 87 | 1,980 | - | - | 88 | - | 0.7949 | ENTRY |
+| 9 | Marbles on Stream | +2.25 | 84 | 2,049 | - | - | 78 | - | 0.1425 | ENTRY |
+| 10 | Subnautica 2 | +2.25 | 82 | 1,588 | - | - | 45 | - | 0.4125 | ENTRY |
+| 11 | Goose Goose Duck | +2.25 | 2 | 47,955 | - | - | 20 | - | 0.9737 | ENTRY |
+| 12 | RESIDENT EVIL 7 biohazard | +2.25 | 95 | 1,740 | - | - | 28 | - | 0.9345 | ENTRY |
+| 13 | Viscera Cleanup Detail: Santa's Rampage | +2.25 | 83 | 2,063 | - | - | 6 | - | 0.968 | ENTRY |
+| 14 | EA Sports UFC 6 | +2.25 | 94 | 1,752 | - | - | 22 | - | 0.8208 | ENTRY |
+| 15 | The Outlast Trials | +2.25 | 89 | 1,896 | - | - | 99 | - | 0.2806 | ENTRY |
 
 ## Ignition alerts
 
@@ -30,31 +30,28 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Split Fiction | illojuan | 268,511 | 19,352 | 96% | 23 |
-| The Isle | hutchmf | 19,352 | 12,019 | 86% | 29 |
-| Scawy Game | antoinedaniel | 11,874 | 6,479 | 88% | 52 |
-| Winter Burrow | elajjaz | 10,082 | 5,759 | 99% | 58 |
-| The Serena Villa Files | wankilstudio | 9,825 | 5,544 | 71% | 45 |
-| Dark and Darker | bonjwa | 10,237 | 5,329 | 71% | 48 |
-| NARAKA: BLADEPOINT | xop0 | 6,569 | 5,026 | 78% | 56 |
-| Dark Souls: Remastered | lilaggy | 4,574 | 4,574 | 80% | 60 |
-| Harry Potter and the Chamber of Secrets | agraelus | 4,650 | 4,236 | 100% | 79 |
-| Abyssal Lapidary | limealicious | 4,558 | 3,829 | 68% | 63 |
+| It Takes Two | rdcgaming | 11,133 | 7,064 | 99% | 33 |
+| Rainbow Six Siege | ricci | 5,454 | 5,454 | 63% | 24 |
+| Dark Souls: Remastered | lilaggy | 5,246 | 5,246 | 95% | 38 |
+| Puzzle & Dragons | shinjifromjapanxd | 6,983 | 3,118 | 100% | 59 |
+| Standard Procedures | smii7y | 3,017 | 3,017 | 63% | 46 |
+| Scawy Game | skermz | 5,123 | 2,798 | 83% | 57 |
+| Super Smash Bros. Ultimate | hungrybox | 4,148 | 891 | 51% | 96 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 1.094 | Rocket League | 32,295 | 29,516 |
-| 0.573 | Grand Theft Auto V | 37,262 | 65,012 |
-| 0.544 | Arena Breakout: Infinite | 12,074 | 22,197 |
-| 0.482 | Dead by Daylight | 28,498 | 59,124 |
-| 0.398 | Rainbow Six Siege | 36,064 | 90,528 |
-| 0.054 | Red Dead Redemption II | 3,232 | 60,042 |
-| 0.054 | ROB RUN | 21,407 | 396,526 |
-| 0.049 | Apex Legends | 9,658 | 197,101 |
-| 0.046 | Counter-Strike | 55,647 | 1,211,235 |
-| 0.013 | PUBG: BATTLEGROUNDS | 10,477 | 817,795 |
+| 0.244 | Marvel Rivals | 18,902 | 77,589 |
+| 0.231 | Grand Theft Auto V | 15,061 | 65,306 |
+| 0.205 | Overwatch | 10,193 | 49,779 |
+| 0.166 | Aniimo | 2,536 | 15,290 |
+| 0.164 | Dead by Daylight | 9,666 | 59,109 |
+| 0.027 | Rust | 2,933 | 108,378 |
+| 0.025 | Dota 2 | 19,616 | 769,977 |
+| 0.024 | ROB RUN | 9,073 | 380,250 |
+| 0.012 | Counter-Strike | 15,593 | 1,311,476 |
+| 0.003 | PUBG: BATTLEGROUNDS | 2,643 | 841,541 |
 
 ---
 
