@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-25T06` (UTC). History: 151 snapshots spanning 1296h.
-Reference windows: short = `2026-12-25T00`, day = `2026-12-24T06`.
+Generated from snapshot `2026-12-25T13` (UTC). History: 152 snapshots spanning 1303h.
+Reference windows: short = `2026-12-25T06`, day = `2026-12-24T13`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Silver Palace | +5.50 | 32 | 6,334 | +72% | +181% | 99 | -1% | 0.3511 | IGNITION:failverde,german_intelligence |
-| 2 | Marathon | +4.78 | 43 | 4,522 | - | +118% | 96 | - | 0.3686 | ENTRY IGNITION:berleezy |
-| 3 | Wuthering Waves | +3.54 | 57 | 3,126 | - | +40% | 96 | - | 0.5246 | ENTRY IGNITION:fobm4ster |
-| 4 | Mir Tankov | +3.52 | 48 | 3,978 | +24% | +108% | 44 | -20% | 0.3889 | IGNITION:c1ymba_mt |
-| 5 | Anno 1800 | +3.25 | 81 | 1,679 | - | - | 1 | - | 1.0 | ENTRY IGNITION:gronkhtv |
-| 6 | Nancy Drew: The White Wolf of Icicle Creek | +3.25 | 76 | 1,895 | - | - | 2 | - | 0.6623 | ENTRY IGNITION:lilaggy |
-| 7 | Mega Man Battle Network 4: Blue Moon | +3.25 | 28 | 8,195 | - | - | 1 | - | 1.0 | ENTRY IGNITION:rtainjapan |
-| 8 | Supermarket Simulator | +3.25 | 25 | 8,986 | - | - | 11 | - | 0.9964 | ENTRY IGNITION:casimito |
-| 9 | Mario's Balls | +3.25 | 27 | 8,440 | - | - | 1 | - | 1.0 | ENTRY IGNITION:vinesauce |
-| 10 | Super Smash Bros. Melee | +2.25 | 82 | 1,646 | - | - | 19 | - | 0.9544 | ENTRY |
-| 11 | Where Winds Meet | +2.25 | 79 | 1,712 | - | - | 52 | - | 0.5818 | ENTRY |
-| 12 | Lost Ark | +2.25 | 77 | 1,790 | - | - | 36 | - | 0.4933 | ENTRY |
-| 13 | Parasite Eve | +2.25 | 85 | 1,602 | - | - | 20 | - | 0.6067 | ENTRY |
-| 14 | Arena Breakout: Infinite | +1.99 | 84 | 1,616 | - | -4% | 92 | - | 0.1256 | ENTRY |
-| 15 | Goose Goose Duck | +1.99 | 2 | 52,374 | - | +9% | 34 | - | 0.8751 | ENTRY |
+| 1 | Abyssal Lapidary | +6.73 | 27 | 8,284 | +390% | +91% | 25 | +39% | 0.9101 | IGNITION:ironmouse |
+| 2 | SCRAPSCRAP | +6.35 | 14 | 17,639 | +1312% | - | 11 | +22% | 0.92 | ENTRY |
+| 3 | ROBLOX | +6.00 | 30 | 5,704 | +212% | +227% | 96 | -2% | 0.7386 | IGNITION:jltomy |
+| 4 | Petit Planet | +5.97 | 38 | 5,923 | +282% | +172% | 99 | +4% | 0.2495 |  |
+| 5 | Grand Theft Auto V | +5.04 | 2 | 144,746 | +1270% | -17% | 99 | +0% | 0.2273 |  |
+| 6 | Mir Tankov | +4.79 | 32 | 7,084 | +78% | +31% | 100 | +127% | 0.2641 | BREADTH IGNITION:c1ymba_mt |
+| 7 | Counter-Strike | +3.84 | 3 | 64,716 | +313% | +108% | 100 | +0% | 0.5119 |  |
+| 8 | Apex Legends | +3.55 | 11 | 15,602 | +208% | +123% | 95 | +1% | 0.3238 |  |
+| 9 | DayZ | +3.43 | 51 | 4,518 | - | +70% | 96 | - | 0.6211 | ENTRY |
+| 10 | RESIDENT EVIL 7 biohazard | +3.25 | 67 | 3,057 | - | - | 20 | - | 0.982 | ENTRY IGNITION:xhalli4x |
+| 11 | Sword of Justice | +3.25 | 99 | 1,858 | - | - | 8 | - | 0.3945 | ENTRY IGNITION:krapycoco |
+| 12 | IncreKnight | +3.25 | 73 | 2,780 | - | - | 1 | - | 1.0 | ENTRY IGNITION:bastighg |
+| 13 | iRacing | +3.25 | 52 | 4,402 | - | - | 36 | - | 0.7785 | ENTRY IGNITION:rencethefence |
+| 14 | Where Winds Meet | +3.15 | 48 | 4,695 | +174% | - | 67 | +29% | 0.2684 | ENTRY |
+| 15 | Dota 2 | +2.97 | 5 | 47,958 | +366% | -15% | 100 | +3% | 0.1798 |  |
 
 ## Ignition alerts
 
@@ -30,29 +30,27 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Supermarket Simulator | casimito | 8,954 | 8,954 | 100% | 25 |
-| Mario's Balls | vinesauce | 11,424 | 8,440 | 100% | 27 |
-| Mega Man Battle Network 4: Blue Moon | rtainjapan | 8,195 | 8,195 | 100% | 28 |
-| World of Tanks | dakillzor | 11,155 | 2,043 | 54% | 51 |
-| Resident Evil 2 | bawkbasoup | 2,980 | 2,022 | 97% | 74 |
-| Anno 1800 | gronkhtv | 3,595 | 1,679 | 100% | 81 |
-| Wuthering Waves | fobm4ster | 3,039 | 1,640 | 52% | 57 |
-| Nancy Drew: The White Wolf of Icicle Creek | lilaggy | 5,246 | 1,255 | 66% | 76 |
+| Abyssal Lapidary | ironmouse | 9,266 | 7,539 | 91% | 27 |
+| ROBLOX | jltomy | 17,463 | 4,213 | 74% | 30 |
+| iRacing | rencethefence | 3,427 | 3,427 | 78% | 52 |
+| RESIDENT EVIL 7 biohazard | xhalli4x | 4,609 | 3,002 | 98% | 67 |
+| IncreKnight | bastighg | 11,950 | 2,780 | 100% | 73 |
+| Feierabend | blackufa | 4,458 | 2,778 | 100% | 74 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 0.223 | Marvel Rivals | 17,606 | 78,842 |
-| 0.191 | Dead by Daylight | 10,794 | 56,530 |
-| 0.167 | Wuthering Waves | 3,126 | 18,758 |
-| 0.165 | Grand Theft Auto V | 10,567 | 64,040 |
-| 0.162 | Overwatch | 7,836 | 48,482 |
-| 0.02 | NARAKA: BLADEPOINT | 1,452 | 73,274 |
-| 0.013 | Dota 2 | 10,281 | 774,351 |
-| 0.012 | Counter-Strike | 15,654 | 1,255,940 |
-| 0.011 | Slay the Spire II | 1,326 | 119,800 |
-| 0.003 | PUBG: BATTLEGROUNDS | 2,590 | 891,468 |
+| 2.26 | Grand Theft Auto V | 144,746 | 64,040 |
+| 0.216 | Street Fighter 6 | 6,866 | 31,754 |
+| 0.189 | Escape from Tarkov | 6,427 | 33,984 |
+| 0.184 | Overwatch | 8,944 | 48,482 |
+| 0.158 | Dead by Daylight | 8,951 | 56,530 |
+| 0.038 | VRChat | 2,312 | 60,212 |
+| 0.036 | Rust | 4,203 | 116,043 |
+| 0.027 | Warframe | 2,139 | 79,300 |
+| 0.022 | Rainbow Six Siege | 1,834 | 84,656 |
+| 0.006 | PUBG: BATTLEGROUNDS | 5,684 | 891,468 |
 
 ---
 
