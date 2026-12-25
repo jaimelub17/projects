@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-25T00` (UTC). History: 150 snapshots spanning 1290h.
-Reference windows: short = `2026-12-24T19`, day = `2026-12-23T22`.
+Generated from snapshot `2026-12-25T06` (UTC). History: 151 snapshots spanning 1296h.
+Reference windows: short = `2026-12-25T00`, day = `2026-12-24T06`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | PUBG: BATTLEGROUNDS | +6.10 | 4 | 45,202 | +474% | +331% | 95 | -5% | 0.9284 |  |
-| 2 | Madden NFL 27 | +4.84 | 49 | 4,881 | +74% | +106% | 100 | +6% | 0.5841 | IGNITION:erobb221 |
-| 3 | Escape from Tarkov | +3.78 | 23 | 13,459 | +30% | +81% | 96 | -4% | 0.4236 | IGNITION:lvndmark,sheefgg |
-| 4 | Abyssal Lapidary | +3.28 | 43 | 6,192 | - | +10% | 35 | - | 0.5486 | ENTRY IGNITION:limealicious |
-| 5 | Geometry Dash | +3.26 | 75 | 3,258 | - | - | 100 | - | 0.8146 | ENTRY IGNITION:zoinkgd |
-| 6 | Resident Evil 2 | +3.25 | 90 | 2,697 | - | - | 31 | - | 0.931 | ENTRY IGNITION:ray |
-| 7 | Assetto Corsa EVO | +3.25 | 29 | 10,628 | - | - | 4 | - | 0.9997 | ENTRY IGNITION:anyme023 |
-| 8 | Star Wars Battlefront II | +3.25 | 32 | 9,053 | - | - | 17 | - | 0.9738 | ENTRY IGNITION:kamet0 |
-| 9 | Hello Kitty Island Adventure | +3.25 | 60 | 4,740 | - | - | 3 | - | 0.9985 | ENTRY IGNITION:squeex |
-| 10 | Can 'Em All | +3.25 | 87 | 2,792 | - | - | 6 | - | 0.986 | ENTRY IGNITION:chibidoki |
-| 11 | Greedy Greedy Gnomes | +3.25 | 45 | 5,928 | - | - | 1 | - | 1.0 | ENTRY IGNITION:phunkroyal |
-| 12 | The Witcher 3: Wild Hunt Remastered | +3.25 | 64 | 4,539 | - | - | 38 | - | 0.7662 | ENTRY IGNITION:chopperinho |
-| 13 | All She Wants For Christmas Is YOU | +3.25 | 62 | 4,647 | - | - | 3 | - | 0.9912 | ENTRY IGNITION:vargskelethor |
-| 14 | Resident Evil 4 | +2.25 | 83 | 2,942 | - | - | 54 | - | 0.9211 | ENTRY |
-| 15 | One More Lawn | +2.25 | 92 | 2,620 | - | - | 20 | - | 0.9385 | ENTRY |
+| 1 | Silver Palace | +5.50 | 32 | 6,334 | +72% | +181% | 99 | -1% | 0.3511 | IGNITION:failverde,german_intelligence |
+| 2 | Marathon | +4.78 | 43 | 4,522 | - | +118% | 96 | - | 0.3686 | ENTRY IGNITION:berleezy |
+| 3 | Wuthering Waves | +3.54 | 57 | 3,126 | - | +40% | 96 | - | 0.5246 | ENTRY IGNITION:fobm4ster |
+| 4 | Mir Tankov | +3.52 | 48 | 3,978 | +24% | +108% | 44 | -20% | 0.3889 | IGNITION:c1ymba_mt |
+| 5 | Anno 1800 | +3.25 | 81 | 1,679 | - | - | 1 | - | 1.0 | ENTRY IGNITION:gronkhtv |
+| 6 | Nancy Drew: The White Wolf of Icicle Creek | +3.25 | 76 | 1,895 | - | - | 2 | - | 0.6623 | ENTRY IGNITION:lilaggy |
+| 7 | Mega Man Battle Network 4: Blue Moon | +3.25 | 28 | 8,195 | - | - | 1 | - | 1.0 | ENTRY IGNITION:rtainjapan |
+| 8 | Supermarket Simulator | +3.25 | 25 | 8,986 | - | - | 11 | - | 0.9964 | ENTRY IGNITION:casimito |
+| 9 | Mario's Balls | +3.25 | 27 | 8,440 | - | - | 1 | - | 1.0 | ENTRY IGNITION:vinesauce |
+| 10 | Super Smash Bros. Melee | +2.25 | 82 | 1,646 | - | - | 19 | - | 0.9544 | ENTRY |
+| 11 | Where Winds Meet | +2.25 | 79 | 1,712 | - | - | 52 | - | 0.5818 | ENTRY |
+| 12 | Lost Ark | +2.25 | 77 | 1,790 | - | - | 36 | - | 0.4933 | ENTRY |
+| 13 | Parasite Eve | +2.25 | 85 | 1,602 | - | - | 20 | - | 0.6067 | ENTRY |
+| 14 | Arena Breakout: Infinite | +1.99 | 84 | 1,616 | - | -4% | 92 | - | 0.1256 | ENTRY |
+| 15 | Goose Goose Duck | +1.99 | 2 | 52,374 | - | +9% | 34 | - | 0.8751 | ENTRY |
 
 ## Ignition alerts
 
@@ -30,31 +30,29 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| The Isle | hutchmf | 19,352 | 12,298 | 89% | 24 |
-| Assetto Corsa EVO | anyme023 | 43,141 | 10,625 | 100% | 29 |
-| Star Wars Battlefront II | kamet0 | 112,274 | 8,816 | 97% | 32 |
-| Greedy Greedy Gnomes | phunkroyal | 5,928 | 5,928 | 100% | 45 |
-| Hello Kitty Island Adventure | squeex | 6,301 | 4,733 | 100% | 60 |
-| All She Wants For Christmas Is YOU | vargskelethor | 4,606 | 4,606 | 99% | 62 |
-| Factorio | quin69 | 17,769 | 4,469 | 95% | 61 |
-| Drunken Goddess Reflux | cottontailva | 4,424 | 4,424 | 86% | 55 |
-| The Witcher 3: Wild Hunt Remastered | chopperinho | 45,783 | 3,478 | 77% | 64 |
-| Queen's Domain | admiralbahroo | 4,913 | 3,418 | 83% | 67 |
+| Supermarket Simulator | casimito | 8,954 | 8,954 | 100% | 25 |
+| Mario's Balls | vinesauce | 11,424 | 8,440 | 100% | 27 |
+| Mega Man Battle Network 4: Blue Moon | rtainjapan | 8,195 | 8,195 | 100% | 28 |
+| World of Tanks | dakillzor | 11,155 | 2,043 | 54% | 51 |
+| Resident Evil 2 | bawkbasoup | 2,980 | 2,022 | 97% | 74 |
+| Anno 1800 | gronkhtv | 3,595 | 1,679 | 100% | 81 |
+| Wuthering Waves | fobm4ster | 3,039 | 1,640 | 52% | 57 |
+| Nancy Drew: The White Wolf of Icicle Creek | lilaggy | 5,246 | 1,255 | 66% | 76 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 0.408 | Escape from Tarkov | 13,459 | 32,968 |
-| 0.272 | Marvel Rivals | 21,070 | 77,589 |
-| 0.27 | Grand Theft Auto V | 17,645 | 65,306 |
-| 0.222 | Drunken Goddess Reflux | 5,132 | 23,166 |
-| 0.221 | Dead by Daylight | 13,036 | 59,109 |
-| 0.044 | Rust | 4,750 | 108,378 |
-| 0.043 | Delta Force | 3,408 | 80,063 |
-| 0.026 | Dota 2 | 19,761 | 769,977 |
-| 0.026 | Apex Legends | 5,302 | 204,289 |
-| 0.023 | Counter-Strike | 29,859 | 1,311,476 |
+| 0.223 | Marvel Rivals | 17,606 | 78,842 |
+| 0.191 | Dead by Daylight | 10,794 | 56,530 |
+| 0.167 | Wuthering Waves | 3,126 | 18,758 |
+| 0.165 | Grand Theft Auto V | 10,567 | 64,040 |
+| 0.162 | Overwatch | 7,836 | 48,482 |
+| 0.02 | NARAKA: BLADEPOINT | 1,452 | 73,274 |
+| 0.013 | Dota 2 | 10,281 | 774,351 |
+| 0.012 | Counter-Strike | 15,654 | 1,255,940 |
+| 0.011 | Slay the Spire II | 1,326 | 119,800 |
+| 0.003 | PUBG: BATTLEGROUNDS | 2,590 | 891,468 |
 
 ---
 
