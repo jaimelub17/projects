@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-25T23` (UTC). History: 154 snapshots spanning 1313h.
-Reference windows: short = `2026-12-25T19`, day = `2026-12-25T00`.
+Generated from snapshot `2026-12-26T05` (UTC). History: 155 snapshots spanning 1319h.
+Reference windows: short = `2026-12-25T23`, day = `2026-12-25T06`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | ROBLOX | +5.78 | 21 | 11,743 | +6% | +455% | 99 | +6% | 0.3214 | BREADTH IGNITION:mazellovvv,betondog |
-| 2 | Rocket League | +4.77 | 20 | 15,797 | +341% | +197% | 100 | +0% | 0.503 |  |
-| 3 | Christmas Day | +3.25 | 63 | 3,829 | - | - | 2 | - | 0.9997 | ENTRY IGNITION:vargskelethor |
-| 4 | Poop Killer: The Golden Fart | +3.25 | 77 | 3,079 | - | - | 1 | - | 1.0 | ENTRY IGNITION:henyathegenius |
-| 5 | Placid Plastic Duck Simulator | +3.25 | 81 | 2,897 | - | - | 11 | - | 0.9834 | ENTRY IGNITION:ray |
-| 6 | Poppy Playtime | +3.25 | 75 | 3,261 | - | - | 11 | - | 0.9868 | ENTRY IGNITION:paache_ |
-| 7 | PowerWash Simulator 2 | +3.25 | 72 | 3,388 | - | - | 13 | - | 0.9699 | ENTRY IGNITION:florence |
-| 8 | Super Mario Maker 2 | +3.25 | 34 | 9,240 | - | - | 11 | - | 0.9685 | ENTRY IGNITION:moonmoon |
-| 9 | Mafia II: Definitive Edition | +3.25 | 67 | 3,637 | - | - | 12 | - | 0.9948 | ENTRY IGNITION:agraelus |
-| 10 | Resident Evil Village | +3.25 | 38 | 7,330 | - | - | 69 | - | 0.8939 | ENTRY IGNITION:distortion2 |
-| 11 | Phantom Blade Zero | +3.24 | 65 | 3,611 | - | - | 98 | - | 0.6043 | ENTRY IGNITION:dariomocciatwitch |
-| 12 | Garry's Mod | +3.20 | 87 | 2,682 | - | - | 48 | - | 0.5123 | ENTRY IGNITION:zongoled0z0 |
-| 13 | nanos world | +3.01 | 29 | 10,272 | +34% | +23% | 100 | +1% | 0.263 | IGNITION:mehditdonc,xrick75 |
-| 14 | Red Dead Redemption II | +2.42 | 68 | 3,323 | +37% | - | 100 | +2% | 0.5227 | ENTRY IGNITION:gronkhtv |
-| 15 | Aniimo | +2.33 | 99 | 2,064 | - | - | 71 | - | 0.3634 | ENTRY |
+| 1 | Super Mario Maker 2 | +6.50 | 19 | 14,888 | +61% | +925% | 11 | +0% | 0.969 |  |
+| 2 | Genshin Impact | +4.45 | 43 | 5,172 | -7% | +336% | 91 | -1% | 0.6761 | IGNITION:zy0xxx |
+| 3 | Rainbow Six Siege | +3.26 | 29 | 4,911 | +27% | +133% | 95 | -5% | 0.661 | IGNITION:ricci |
+| 4 | Overcooked! 2 | +3.25 | 73 | 2,092 | - | - | 7 | - | 0.9842 | ENTRY IGNITION:kaise |
+| 5 | Frostpunk | +3.25 | 46 | 4,827 | - | - | 2 | - | 0.9998 | ENTRY IGNITION:cdawg |
+| 6 | The Backrooms: Threshold | +3.25 | 54 | 3,748 | - | - | 14 | - | 0.9768 | ENTRY IGNITION:skermz |
+| 7 | Marbles on Stream | +3.24 | 32 | 6,767 | +71% | +145% | 98 | -2% | 0.3266 |  |
+| 8 | ROBLOX | +3.08 | 24 | 7,258 | -38% | +296% | 88 | -11% | 0.4188 | IGNITION:mazellovvv,betondog |
+| 9 | Lost Ark | +2.58 | 76 | 2,039 | - | +14% | 32 | - | 0.6704 | ENTRY IGNITION:mattshew |
+| 10 | Anno 1800 | +2.40 | 94 | 1,527 | - | -9% | 2 | - | 0.9411 | ENTRY IGNITION:gronkhtv |
+| 11 | R2 Online: Reign of Revolution | +2.39 | 80 | 1,884 | - | +44% | 37 | - | 0.2134 | ENTRY |
+| 12 | Valheim | +2.36 | 92 | 1,557 | - | - | 90 | - | 0.4066 | ENTRY |
+| 13 | The Isle | +2.27 | 53 | 3,765 | +30% | - | 98 | -1% | 0.3392 | ENTRY IGNITION:fobm4ster |
+| 14 | Donkey Kong 64 | +2.25 | 9 | 24,552 | - | - | 3 | - | 0.9998 | ENTRY |
+| 15 | I Am Jesus Christ | +2.25 | 85 | 1,768 | - | - | 3 | - | 0.996 | ENTRY |
 
 ## Ignition alerts
 
@@ -30,31 +30,28 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Super Mario Maker 2 | moonmoon | 12,395 | 8,949 | 97% | 34 |
-| Escape from Tarkov | lvndmark | 9,170 | 8,394 | 64% | 26 |
-| Resident Evil Village | distortion2 | 6,791 | 6,552 | 89% | 38 |
-| Christmas Day | vargskelethor | 4,606 | 3,828 | 100% | 63 |
-| Mafia II: Definitive Edition | agraelus | 4,650 | 3,618 | 99% | 67 |
-| Genshin Impact | zy0xxx | 5,609 | 3,601 | 65% | 48 |
-| PowerWash Simulator 2 | florence | 3,286 | 3,286 | 97% | 72 |
-| Poppy Playtime | paache_ | 4,805 | 3,218 | 99% | 75 |
-| Poop Killer: The Golden Fart | henyathegenius | 3,851 | 3,079 | 100% | 77 |
-| Placid Plastic Duck Simulator | ray | 3,435 | 2,849 | 98% | 81 |
+| Frostpunk | cdawg | 4,989 | 4,826 | 100% | 46 |
+| The Backrooms: Threshold | skermz | 5,123 | 3,661 | 98% | 54 |
+| Genshin Impact | zy0xxx | 5,609 | 3,497 | 68% | 43 |
+| Rainbow Six Siege | ricci | 5,454 | 3,246 | 66% | 29 |
+| Overcooked! 2 | kaise | 9,996 | 2,059 | 98% | 73 |
+| Anno 1800 | gronkhtv | 3,595 | 1,437 | 94% | 94 |
+| Phantom Blade Zero | asmongold247 | 6,867 | 786 | 52% | 93 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 0.647 | Rocket League | 15,797 | 24,426 |
-| 0.388 | Escape from Tarkov | 13,172 | 33,984 |
-| 0.376 | Grand Theft Auto V | 24,049 | 64,040 |
-| 0.364 | EA Sports FC 27 | 21,558 | 59,223 |
-| 0.228 | Dead by Daylight | 12,871 | 56,530 |
-| 0.041 | Warframe | 3,285 | 79,300 |
-| 0.032 | Dota 2 | 24,498 | 774,351 |
-| 0.03 | Counter-Strike | 37,169 | 1,255,940 |
-| 0.03 | Apex Legends | 6,069 | 200,389 |
-| 0.004 | PUBG: BATTLEGROUNDS | 3,328 | 891,468 |
+| 0.415 | Escape from Tarkov | 14,415 | 34,740 |
+| 0.305 | Marvel Rivals | 22,864 | 75,009 |
+| 0.211 | Overwatch | 10,318 | 48,830 |
+| 0.151 | Grand Theft Auto V | 10,084 | 66,880 |
+| 0.143 | Aniimo | 2,309 | 16,137 |
+| 0.024 | Warframe | 2,001 | 83,086 |
+| 0.023 | ROB RUN | 8,404 | 364,288 |
+| 0.02 | Dota 2 | 16,379 | 809,588 |
+| 0.01 | Counter-Strike | 12,700 | 1,280,744 |
+| 0.003 | PUBG: BATTLEGROUNDS | 3,326 | 1,094,507 |
 
 ---
 
