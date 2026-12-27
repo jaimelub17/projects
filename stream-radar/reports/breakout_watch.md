@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-27T18` (UTC). History: 161 snapshots spanning 1356h.
-Reference windows: short = `2026-12-27T13`, day = `2026-12-26T18`.
+Generated from snapshot `2026-12-27T23` (UTC). History: 162 snapshots spanning 1361h.
+Reference windows: short = `2026-12-27T18`, day = `2026-12-26T23`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Rainbow Six Siege | +7.40 | 21 | 18,951 | +402% | +198% | 100 | +6% | 0.5935 | IGNITION:lacy,mingo |
-| 2 | Rocket League | +5.10 | 29 | 12,722 | +322% | +12% | 98 | -2% | 0.237 | IGNITION:mawkzy_,w1llyv |
-| 3 | Hogwarts Legacy | +5.04 | 39 | 9,143 | +318% | +71% | 95 | -5% | 0.2393 | IGNITION:gleggmire |
-| 4 | nanos world | +4.70 | 37 | 10,076 | - | +67% | 100 | - | 0.1342 | ENTRY IGNITION:onlyjson,xrick75 |
-| 5 | Star Citizen | +4.36 | 53 | 6,624 | +108% | +30% | 98 | -2% | 0.3581 | IGNITION:knebeltv,arkvenger_tv |
-| 6 | Crypto | +4.07 | 56 | 6,361 | +230% | +86% | 96 | -4% | 0.2952 |  |
-| 7 | Hearthstone | +3.92 | 32 | 12,196 | +86% | +35% | 100 | +6% | 0.3487 | IGNITION:silvername,rdulive |
-| 8 | The Legend of Zelda: Ocarina of Time | +3.65 | 50 | 7,334 | +277% | -1% | 100 | +3% | 0.3204 | IGNITION:lazvell |
-| 9 | Where Winds Meet | +3.53 | 58 | 6,275 | -28% | +103% | 91 | +11% | 0.7949 | IGNITION:xop0,prodbydoma |
-| 10 | Minecraft | +3.37 | 7 | 56,039 | +296% | +83% | 95 | -5% | 0.4406 |  |
-| 11 | The Elder Scrolls V: Skyrim - Special Edition | +3.33 | 57 | 6,367 | - | - | 78 | - | 0.7132 | ENTRY IGNITION:5opka |
-| 12 | Pigeon Agents | +3.30 | 27 | 16,550 | - | - | 6 | - | 0.9985 | ENTRY IGNITION:lirik |
-| 13 | Red Dead Redemption II | +3.30 | 97 | 2,367 | - | - | 99 | - | 0.0955 | ENTRY IGNITION:lumenti |
-| 14 | Solitary Singleplayer Offline MMORPG | +3.25 | 74 | 4,544 | - | - | 1 | - | 1.0 | ENTRY IGNITION:phunkroyal |
-| 15 | Denshattack! | +3.25 | 99 | 2,990 | - | - | 4 | - | 0.9963 | ENTRY IGNITION:barbarousking |
+| 1 | Potato Please | +6.48 | 28 | 13,965 | - | +400% | 10 | - | 0.9955 | ENTRY IGNITION:emiru |
+| 2 | Clash Royale | +6.47 | 32 | 11,178 | +152% | +117% | 71 | +31% | 0.1872 | IGNITION:spicysushi_poe,bigspincr |
+| 3 | Red Dead Redemption II | +5.60 | 59 | 4,683 | +98% | +118% | 98 | -1% | 0.3096 | IGNITION:gronkhtv,lumenti |
+| 4 | Drunken Goddess Reflux | +4.26 | 34 | 9,353 | - | - | 90 | - | 0.441 | ENTRY IGNITION:shylily,chibidoki |
+| 5 | Rocket League | +3.33 | 26 | 12,002 | -6% | +118% | 94 | -4% | 0.4085 | IGNITION:paache_,mawkzy_ |
+| 6 | Lost Ark | +3.25 | 96 | 2,422 | - | - | 21 | - | 0.8357 | ENTRY IGNITION:stoopzz |
+| 7 | Oaken Tower | +3.25 | 51 | 6,332 | - | - | 3 | - | 0.9992 | ENTRY IGNITION:krokoboss |
+| 8 | The Christmas Shift | +3.25 | 100 | 2,329 | - | - | 2 | - | 0.9884 | ENTRY IGNITION:marco_scm |
+| 9 | L.A. Noire | +3.25 | 78 | 3,603 | - | - | 2 | - | 0.9944 | ENTRY IGNITION:stormfall33 |
+| 10 | Abyssal Lapidary | +3.25 | 48 | 7,202 | - | - | 36 | - | 0.5279 | ENTRY IGNITION:limealicious |
+| 11 | Dark Souls: Remastered | +3.25 | 83 | 3,066 | - | - | 72 | - | 0.4501 | ENTRY IGNITION:lilaggy |
+| 12 | Yu-Gi-Oh! Master Duel | +3.23 | 69 | 4,297 | - | - | 47 | - | 0.7249 | ENTRY IGNITION:dkayed |
+| 13 | Call of Duty: Modern Warfare 4 | +2.61 | 37 | 5,769 | +56% | +34% | 97 | -2% | 0.1298 | IGNITION:methodz |
+| 14 | Deadlock | +2.43 | 24 | 15,576 | +24% | -3% | 100 | +3% | 0.1377 | IGNITION:quarterjade,masayoshi |
+| 15 | Cyberpunk 2077 | +2.31 | 95 | 2,320 | - | - | 99 | - | 0.3862 | ENTRY |
 
 ## Ignition alerts
 
@@ -30,31 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Pigeon Agents | lirik | 19,271 | 16,526 | 100% | 27 |
-| Rainbow Six Siege | lacy | 18,968 | 11,248 | 59% | 21 |
-| The Lord of the Rings: The Third Age | elajjaz | 10,082 | 8,212 | 100% | 46 |
-| Scawy Game | knekro | 8,919 | 6,891 | 79% | 43 |
-| DARK SOULS III | missmikkaa | 6,192 | 5,505 | 90% | 60 |
-| Where Winds Meet | xop0 | 6,569 | 4,988 | 79% | 58 |
-| Heroes of Might and Magic III: The Restoration of Erathia | msstudio | 4,958 | 4,958 | 82% | 63 |
-| Solitary Singleplayer Offline MMORPG | phunkroyal | 5,928 | 4,544 | 100% | 74 |
-| The Elder Scrolls V: Skyrim - Special Edition | 5opka | 14,065 | 4,541 | 71% | 57 |
-| Not for Broadcast | kopsteep | 21,081 | 4,157 | 100% | 81 |
+| Potato Please | emiru | 14,287 | 13,902 | 100% | 28 |
+| Oaken Tower | krokoboss | 12,447 | 6,327 | 100% | 51 |
+| Abyssal Lapidary | limealicious | 4,558 | 3,802 | 53% | 48 |
+| Mafia II: Definitive Edition | agraelus | 4,650 | 3,721 | 100% | 76 |
+| L.A. Noire | stormfall33 | 3,827 | 3,583 | 99% | 78 |
+| Knight Online | domenicowaccoo | 3,383 | 3,375 | 70% | 64 |
+| Geometry Dash | zoinkgd | 3,513 | 3,228 | 81% | 71 |
+| Yu-Gi-Oh! Master Duel | dkayed | 4,016 | 3,115 | 72% | 69 |
+| Denshattack! | barbarousking | 4,917 | 2,740 | 100% | 90 |
+| The Christmas Shift | marco_scm | 4,121 | 2,302 | 99% | 100 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 3.612 | Escape from Tarkov | 183,736 | 50,863 |
-| 1.276 | Pigeon Agents | 16,550 | 12,974 |
-| 0.665 | Grand Theft Auto V | 48,305 | 72,691 |
-| 0.464 | Rocket League | 12,722 | 27,432 |
-| 0.449 | EA Sports FC 27 | 32,440 | 72,223 |
-| 0.042 | VRChat | 3,744 | 89,979 |
-| 0.037 | Rust | 5,049 | 135,745 |
-| 0.035 | Red Dead Redemption II | 2,367 | 67,352 |
-| 0.032 | Warframe | 2,664 | 82,536 |
-| 0.009 | PUBG: BATTLEGROUNDS | 8,498 | 927,766 |
+| 3.685 | Escape from Tarkov | 187,440 | 50,863 |
+| 0.55 | Grand Theft Auto V | 39,992 | 72,691 |
+| 0.438 | Rocket League | 12,002 | 27,432 |
+| 0.386 | Drunken Goddess Reflux | 9,353 | 24,257 |
+| 0.304 | Hogwarts Legacy | 7,352 | 24,178 |
+| 0.034 | Dota 2 | 29,022 | 862,540 |
+| 0.034 | Cyberpunk 2077 | 2,320 | 67,523 |
+| 0.028 | Rust | 3,840 | 135,745 |
+| 0.02 | Slay the Spire II | 2,614 | 131,014 |
+| 0.005 | PUBG: BATTLEGROUNDS | 4,261 | 927,766 |
 
 ---
 
