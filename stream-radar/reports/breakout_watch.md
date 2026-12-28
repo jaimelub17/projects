@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-27T23` (UTC). History: 162 snapshots spanning 1361h.
-Reference windows: short = `2026-12-27T18`, day = `2026-12-26T23`.
+Generated from snapshot `2026-12-28T06` (UTC). History: 163 snapshots spanning 1368h.
+Reference windows: short = `2026-12-27T23`, day = `2026-12-27T05`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Potato Please | +6.48 | 28 | 13,965 | - | +400% | 10 | - | 0.9955 | ENTRY IGNITION:emiru |
-| 2 | Clash Royale | +6.47 | 32 | 11,178 | +152% | +117% | 71 | +31% | 0.1872 | IGNITION:spicysushi_poe,bigspincr |
-| 3 | Red Dead Redemption II | +5.60 | 59 | 4,683 | +98% | +118% | 98 | -1% | 0.3096 | IGNITION:gronkhtv,lumenti |
-| 4 | Drunken Goddess Reflux | +4.26 | 34 | 9,353 | - | - | 90 | - | 0.441 | ENTRY IGNITION:shylily,chibidoki |
-| 5 | Rocket League | +3.33 | 26 | 12,002 | -6% | +118% | 94 | -4% | 0.4085 | IGNITION:paache_,mawkzy_ |
-| 6 | Lost Ark | +3.25 | 96 | 2,422 | - | - | 21 | - | 0.8357 | ENTRY IGNITION:stoopzz |
-| 7 | Oaken Tower | +3.25 | 51 | 6,332 | - | - | 3 | - | 0.9992 | ENTRY IGNITION:krokoboss |
-| 8 | The Christmas Shift | +3.25 | 100 | 2,329 | - | - | 2 | - | 0.9884 | ENTRY IGNITION:marco_scm |
-| 9 | L.A. Noire | +3.25 | 78 | 3,603 | - | - | 2 | - | 0.9944 | ENTRY IGNITION:stormfall33 |
-| 10 | Abyssal Lapidary | +3.25 | 48 | 7,202 | - | - | 36 | - | 0.5279 | ENTRY IGNITION:limealicious |
-| 11 | Dark Souls: Remastered | +3.25 | 83 | 3,066 | - | - | 72 | - | 0.4501 | ENTRY IGNITION:lilaggy |
-| 12 | Yu-Gi-Oh! Master Duel | +3.23 | 69 | 4,297 | - | - | 47 | - | 0.7249 | ENTRY IGNITION:dkayed |
-| 13 | Call of Duty: Modern Warfare 4 | +2.61 | 37 | 5,769 | +56% | +34% | 97 | -2% | 0.1298 | IGNITION:methodz |
-| 14 | Deadlock | +2.43 | 24 | 15,576 | +24% | -3% | 100 | +3% | 0.1377 | IGNITION:quarterjade,masayoshi |
-| 15 | Cyberpunk 2077 | +2.31 | 95 | 2,320 | - | - | 99 | - | 0.3862 | ENTRY |
+| 1 | Call of Duty: Modern Warfare 4 | +3.54 | 18 | 13,030 | +126% | +277% | 96 | -1% | 0.6657 |  |
+| 2 | Mir Tankov | +3.41 | 69 | 2,157 | - | -2% | 44 | - | 0.3718 | ENTRY IGNITION:c1ymba_mt |
+| 3 | DARK SOULS III | +3.25 | 45 | 4,238 | - | - | 43 | - | 0.8563 | ENTRY IGNITION:lilaggy |
+| 4 | Grim Dawn | +3.25 | 92 | 1,580 | - | - | 6 | - | 0.8506 | ENTRY IGNITION:gronkhtv |
+| 5 | Lingering Shadow | +3.25 | 82 | 1,810 | - | - | 1 | - | 1.0 | ENTRY IGNITION:sumomo_x |
+| 6 | Avatar Legends: The Fighting Game | +3.25 | 40 | 5,258 | - | - | 8 | - | 0.9977 | ENTRY IGNITION:maximilian_dood |
+| 7 | Ramen Shop Simulator | +3.25 | 34 | 6,934 | - | - | 2 | - | 0.9997 | ENTRY IGNITION:ironmouse |
+| 8 | Alan Wake II | +3.25 | 74 | 2,050 | - | - | 12 | - | 0.9693 | ENTRY IGNITION:carolinekwan |
+| 9 | HELLDIVERS 2 | +3.22 | 65 | 2,243 | - | - | 95 | - | 0.7013 | ENTRY IGNITION:asmongold247 |
+| 10 | Street Fighter 6 | +3.18 | 51 | 3,458 | +45% | +48% | 99 | +5% | 0.2782 | IGNITION:naru0419045 |
+| 11 | Teamfight Tactics | +3.15 | 21 | 14,522 | +61% | +10% | 99 | +0% | 0.2678 | IGNITION:boxbox,greentea |
+| 12 | Kingdom Come: Deliverance II | +3.08 | 68 | 2,190 | - | -10% | 29 | - | 0.9516 | ENTRY IGNITION:penta |
+| 13 | Days Gone | +2.25 | 88 | 1,704 | - | - | 11 | - | 0.973 | ENTRY |
+| 14 | The Serena Villa Files | +2.25 | 81 | 1,825 | - | - | 1 | - | 1.0 | ENTRY |
+| 15 | Little Nightmares II | +2.25 | 84 | 1,779 | - | - | 3 | - | 0.9989 | ENTRY |
 
 ## Ignition alerts
 
@@ -30,31 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Potato Please | emiru | 14,287 | 13,902 | 100% | 28 |
-| Oaken Tower | krokoboss | 12,447 | 6,327 | 100% | 51 |
-| Abyssal Lapidary | limealicious | 4,558 | 3,802 | 53% | 48 |
-| Mafia II: Definitive Edition | agraelus | 4,650 | 3,721 | 100% | 76 |
-| L.A. Noire | stormfall33 | 3,827 | 3,583 | 99% | 78 |
-| Knight Online | domenicowaccoo | 3,383 | 3,375 | 70% | 64 |
-| Geometry Dash | zoinkgd | 3,513 | 3,228 | 81% | 71 |
-| Yu-Gi-Oh! Master Duel | dkayed | 4,016 | 3,115 | 72% | 69 |
-| Denshattack! | barbarousking | 4,917 | 2,740 | 100% | 90 |
-| The Christmas Shift | marco_scm | 4,121 | 2,302 | 99% | 100 |
+| Ramen Shop Simulator | ironmouse | 10,473 | 6,932 | 100% | 34 |
+| Avatar Legends: The Fighting Game | maximilian_dood | 11,917 | 5,246 | 100% | 40 |
+| DARK SOULS III | lilaggy | 5,246 | 3,629 | 86% | 45 |
+| Wuthering Waves | zy0xxx | 5,609 | 2,122 | 57% | 49 |
+| Kingdom Come: Deliverance II | penta | 3,333 | 2,084 | 95% | 68 |
+| Alan Wake II | carolinekwan | 4,720 | 1,987 | 97% | 74 |
+| Lingering Shadow | sumomo_x | 12,674 | 1,810 | 100% | 82 |
+| HELLDIVERS 2 | asmongold247 | 6,867 | 1,573 | 70% | 65 |
+| Grim Dawn | gronkhtv | 3,595 | 1,344 | 85% | 92 |
+| Geometry Dash | wpopoff | 4,237 | 989 | 72% | 100 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 3.685 | Escape from Tarkov | 187,440 | 50,863 |
-| 0.55 | Grand Theft Auto V | 39,992 | 72,691 |
-| 0.438 | Rocket League | 12,002 | 27,432 |
-| 0.386 | Drunken Goddess Reflux | 9,353 | 24,257 |
-| 0.304 | Hogwarts Legacy | 7,352 | 24,178 |
-| 0.034 | Dota 2 | 29,022 | 862,540 |
-| 0.034 | Cyberpunk 2077 | 2,320 | 67,523 |
-| 0.028 | Rust | 3,840 | 135,745 |
-| 0.02 | Slay the Spire II | 2,614 | 131,014 |
-| 0.005 | PUBG: BATTLEGROUNDS | 4,261 | 927,766 |
+| 1.757 | Escape from Tarkov | 108,137 | 61,531 |
+| 0.235 | Grand Theft Auto V | 16,218 | 69,013 |
+| 0.226 | Wuthering Waves | 3,735 | 16,530 |
+| 0.196 | Overwatch | 10,862 | 55,504 |
+| 0.138 | Marvel Rivals | 11,822 | 85,929 |
+| 0.023 | Rust | 2,954 | 130,478 |
+| 0.022 | Dota 2 | 19,074 | 856,713 |
+| 0.013 | Slay the Spire II | 1,672 | 126,031 |
+| 0.012 | Counter-Strike | 15,715 | 1,344,773 |
+| 0.004 | PUBG: BATTLEGROUNDS | 4,073 | 919,950 |
 
 ---
 
