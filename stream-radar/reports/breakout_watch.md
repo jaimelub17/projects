@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-28T18` (UTC). History: 164 snapshots spanning 1380h.
-Reference windows: short = `2026-12-28T06`, day = `2026-12-27T18`.
+Generated from snapshot `2026-12-29T02` (UTC). History: 165 snapshots spanning 1388h.
+Reference windows: short = `2026-12-28T18`, day = `2026-12-27T23`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | World of Tanks | +6.75 | 14 | 45,032 | +1482% | +102% | 98 | +26% | 0.2109 |  |
-| 2 | Queen's Domain | +6.17 | 35 | 10,215 | - | +136% | 76 | - | 0.6382 | ENTRY IGNITION:cohhcarnage,revenant |
-| 3 | Old School RuneScape | +5.87 | 38 | 9,384 | +187% | +69% | 100 | +1% | 0.1646 | IGNITION:b0aty,sick_nerd |
-| 4 | Petit Planet | +5.58 | 65 | 5,550 | +260% | +102% | 96 | -4% | 0.5389 | IGNITION:shxtou |
-| 5 | Rocket League | +4.76 | 20 | 21,499 | +619% | +69% | 92 | -3% | 0.134 |  |
-| 6 | Apex Legends | +4.71 | 22 | 18,530 | +212% | +42% | 97 | -3% | 0.386 | IGNITION:recrent,iq200yukaf |
-| 7 | Call of Duty: Warzone | +4.47 | 25 | 13,526 | +121% | +60% | 100 | +6% | 0.2019 | IGNITION:camy,swagg |
-| 8 | Minecraft | +4.26 | 8 | 57,550 | +749% | +3% | 97 | -1% | 0.3817 |  |
-| 9 | Abyssal Lapidary | +4.25 | 34 | 10,440 | - | - | 32 | - | 0.343 | ENTRY IGNITION:kspksp,buffpup |
-| 10 | Mir Tankov | +4.17 | 76 | 4,736 | +120% | -27% | 100 | +127% | 0.2413 | BREADTH IGNITION:jamside,c1ymba_mt |
-| 11 | Hollow Knight: Silksong | +3.94 | 77 | 4,344 | +206% | - | 98 | -1% | 0.6982 | ENTRY IGNITION:bluesr |
-| 12 | RimWorld | +3.89 | 67 | 5,739 | - | +62% | 61 | - | 0.5926 | ENTRY IGNITION:serega_pirat |
-| 13 | Mobile Legends: Bang Bang | +3.81 | 59 | 6,388 | - | +53% | 100 | - | 0.2918 | ENTRY IGNITION:stray228 |
-| 14 | MARVEL Contest of Champions | +3.60 | 87 | 3,513 | - | -3% | 33 | - | 0.6006 | ENTRY IGNITION:pepe,anabanana |
-| 15 | Genshin Impact | +3.45 | 60 | 6,045 | +359% | +11% | 100 | +5% | 0.2682 |  |
+| 1 | NBA 2K27 | +6.04 | 31 | 7,928 | - | +316% | 97 | - | 0.594 | ENTRY IGNITION:kamet0 |
+| 2 | ROB RUN | +4.63 | 2 | 192,557 | +341% | +294% | 99 | +0% | 0.8589 |  |
+| 3 | Super Mario Maker 2 | +3.25 | 23 | 14,051 | - | - | 33 | - | 0.9273 | ENTRY IGNITION:moonmoon |
+| 4 | Megabonk | +3.25 | 92 | 2,142 | - | - | 17 | - | 0.7591 | ENTRY IGNITION:agraelus |
+| 5 | Rat Game | +3.25 | 70 | 3,323 | - | - | 3 | - | 0.6262 | ENTRY IGNITION:aicandii |
+| 6 | Mario's Balls | +3.25 | 41 | 7,241 | - | - | 1 | - | 1.0 | ENTRY IGNITION:vinesauce |
+| 7 | The Backrooms: Threshold | +3.25 | 46 | 6,671 | - | - | 12 | - | 0.8216 | ENTRY IGNITION:smii7y |
+| 8 | Kiosco Simulator | +3.25 | 29 | 10,048 | - | - | 2 | - | 0.9988 | ENTRY IGNITION:elmariana |
+| 9 | Mewgenics | +3.25 | 77 | 2,566 | - | - | 18 | - | 0.8944 | ENTRY IGNITION:barbarousking |
+| 10 | Quadrillion Carrots | +3.25 | 38 | 7,519 | - | - | 20 | - | 0.9645 | ENTRY IGNITION:rivers_gg |
+| 11 | Dub Night Live | +3.24 | 50 | 6,050 | +93% | - | 34 | -41% | 0.5952 | ENTRY IGNITION:erobb221,coconutb |
+| 12 | Phantom Blade Zero | +3.17 | 99 | 2,001 | - | - | 95 | - | 0.5787 | ENTRY IGNITION:icedoutakahiro |
+| 13 | I'm Only Sleeping | +2.97 | 66 | 3,914 | - | +54% | 100 | - | 0.2034 | ENTRY |
+| 14 | Once Human | +2.85 | 73 | 3,118 | - | +35% | 100 | - | 0.3544 | ENTRY |
+| 15 | Silver Palace | +2.83 | 60 | 4,232 | +18% | +66% | 100 | +0% | 0.5147 | IGNITION:fobm4ster |
 
 ## Ignition alerts
 
@@ -30,31 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Towers of Babble | northernlion | 12,901 | 10,950 | 99% | 33 |
-| The Lord of the Rings: The Third Age | elajjaz | 10,082 | 7,503 | 100% | 51 |
-| Boktai 2: Solar Boy Django | rtainjapan | 34,452 | 7,379 | 100% | 52 |
-| Resident Evil 2 | roger9527 | 13,946 | 7,141 | 99% | 53 |
-| Queen's Domain | cohhcarnage | 10,248 | 6,519 | 64% | 35 |
-| Fever Meme | knekro | 8,919 | 6,002 | 100% | 66 |
-| DARK SOULS III | missmikkaa | 6,192 | 5,746 | 90% | 61 |
-| World of Warships | worldofwarships | 10,955 | 4,738 | 71% | 58 |
-| Resident Evil Village | distortion2 | 6,791 | 4,447 | 89% | 73 |
-| Worming from Home | insym | 4,922 | 3,831 | 100% | 85 |
+| Super Mario Maker 2 | moonmoon | 14,426 | 13,029 | 93% | 23 |
+| Kiosco Simulator | elmariana | 13,335 | 10,036 | 100% | 29 |
+| Quadrillion Carrots | rivers_gg | 37,640 | 7,252 | 96% | 38 |
+| Mario's Balls | vinesauce | 11,424 | 7,241 | 100% | 41 |
+| The Backrooms: Threshold | smii7y | 5,481 | 5,481 | 82% | 46 |
+| NBA 2K27 | kamet0 | 112,274 | 4,709 | 59% | 31 |
+| Dub Night Live | erobb221 | 3,885 | 3,601 | 60% | 50 |
+| Mewgenics | barbarousking | 4,917 | 2,295 | 89% | 77 |
+| Silver Palace | fobm4ster | 3,039 | 2,178 | 51% | 60 |
+| Lost Ark | stoopzz | 9,955 | 1,820 | 84% | 93 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 2.97 | Escape from Tarkov | 182,768 | 61,531 |
-| 0.736 | Rocket League | 21,499 | 29,199 |
-| 0.526 | Grand Theft Auto V | 36,273 | 69,013 |
-| 0.385 | EA Sports FC 27 | 28,421 | 73,889 |
-| 0.252 | Hogwarts Legacy | 7,398 | 29,392 |
-| 0.05 | Counter-Strike | 67,587 | 1,344,773 |
-| 0.037 | Red Dead Redemption II | 2,499 | 68,311 |
-| 0.036 | Warframe | 2,961 | 82,394 |
-| 0.024 | Slay the Spire II | 3,053 | 126,031 |
-| 0.011 | PUBG: BATTLEGROUNDS | 10,021 | 919,950 |
+| 2.988 | Escape from Tarkov | 171,893 | 57,528 |
+| 0.497 | ROB RUN | 192,557 | 387,694 |
+| 0.338 | Grand Theft Auto V | 22,297 | 66,033 |
+| 0.217 | Dub Night Live | 6,050 | 27,863 |
+| 0.209 | Marvel Rivals | 18,411 | 88,081 |
+| 0.033 | Rust | 4,402 | 134,099 |
+| 0.023 | Dota 2 | 17,242 | 756,707 |
+| 0.017 | Slay the Spire II | 2,107 | 124,651 |
+| 0.015 | Counter-Strike | 18,345 | 1,238,338 |
+| 0.003 | PUBG: BATTLEGROUNDS | 2,729 | 896,419 |
 
 ---
 
