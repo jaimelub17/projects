@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-29T02` (UTC). History: 165 snapshots spanning 1388h.
-Reference windows: short = `2026-12-28T18`, day = `2026-12-27T23`.
+Generated from snapshot `2026-12-29T12` (UTC). History: 166 snapshots spanning 1398h.
+Reference windows: short = `2026-12-29T02`, day = `2026-12-28T06`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | NBA 2K27 | +6.04 | 31 | 7,928 | - | +316% | 97 | - | 0.594 | ENTRY IGNITION:kamet0 |
-| 2 | ROB RUN | +4.63 | 2 | 192,557 | +341% | +294% | 99 | +0% | 0.8589 |  |
-| 3 | Super Mario Maker 2 | +3.25 | 23 | 14,051 | - | - | 33 | - | 0.9273 | ENTRY IGNITION:moonmoon |
-| 4 | Megabonk | +3.25 | 92 | 2,142 | - | - | 17 | - | 0.7591 | ENTRY IGNITION:agraelus |
-| 5 | Rat Game | +3.25 | 70 | 3,323 | - | - | 3 | - | 0.6262 | ENTRY IGNITION:aicandii |
-| 6 | Mario's Balls | +3.25 | 41 | 7,241 | - | - | 1 | - | 1.0 | ENTRY IGNITION:vinesauce |
-| 7 | The Backrooms: Threshold | +3.25 | 46 | 6,671 | - | - | 12 | - | 0.8216 | ENTRY IGNITION:smii7y |
-| 8 | Kiosco Simulator | +3.25 | 29 | 10,048 | - | - | 2 | - | 0.9988 | ENTRY IGNITION:elmariana |
-| 9 | Mewgenics | +3.25 | 77 | 2,566 | - | - | 18 | - | 0.8944 | ENTRY IGNITION:barbarousking |
-| 10 | Quadrillion Carrots | +3.25 | 38 | 7,519 | - | - | 20 | - | 0.9645 | ENTRY IGNITION:rivers_gg |
-| 11 | Dub Night Live | +3.24 | 50 | 6,050 | +93% | - | 34 | -41% | 0.5952 | ENTRY IGNITION:erobb221,coconutb |
-| 12 | Phantom Blade Zero | +3.17 | 99 | 2,001 | - | - | 95 | - | 0.5787 | ENTRY IGNITION:icedoutakahiro |
-| 13 | I'm Only Sleeping | +2.97 | 66 | 3,914 | - | +54% | 100 | - | 0.2034 | ENTRY |
-| 14 | Once Human | +2.85 | 73 | 3,118 | - | +35% | 100 | - | 0.3544 | ENTRY |
-| 15 | Silver Palace | +2.83 | 60 | 4,232 | +18% | +66% | 100 | +0% | 0.5147 | IGNITION:fobm4ster |
+| 1 | PUBG: BATTLEGROUNDS | +8.23 | 10 | 30,457 | +1016% | +648% | 97 | +2% | 0.1403 |  |
+| 2 | World of Tanks | +6.58 | 25 | 13,921 | +101% | +389% | 100 | +3% | 0.3199 | IGNITION:dakillzor,quickybaby |
+| 3 | Grand Theft Auto V | +4.75 | 3 | 87,189 | +291% | +438% | 98 | -1% | 0.2446 |  |
+| 4 | Dub Night Live | +4.64 | 30 | 9,650 | +60% | - | 91 | +168% | 0.3055 | BREADTH ENTRY IGNITION:godjj |
+| 5 | Mir Tankov | +4.22 | 57 | 4,043 | - | +87% | 100 | - | 0.3082 | ENTRY IGNITION:c1ymba_mt |
+| 6 | Project Zomboid | +4.21 | 35 | 8,301 | +256% | - | 94 | -1% | 0.3661 | ENTRY IGNITION:gerrit |
+| 7 | AION 2 | +3.93 | 36 | 7,495 | +44% | +96% | 100 | +2% | 0.1817 | IGNITION:fanfan,tororo_vtuber |
+| 8 | Super Mario 64 | +3.25 | 28 | 10,851 | - | - | 24 | - | 0.9428 | ENTRY IGNITION:batora324 |
+| 9 | Abyssal Lapidary | +3.25 | 43 | 6,157 | - | - | 23 | - | 0.9362 | ENTRY IGNITION:mynthos |
+| 10 | Super Smash Bros. Ultimate | +3.25 | 34 | 8,965 | - | - | 27 | - | 0.9671 | ENTRY IGNITION:yaritaiji |
+| 11 | Warhammer 40,000: Dawn of War IV | +3.25 | 90 | 1,904 | - | - | 22 | - | 0.615 | ENTRY IGNITION:preachlfw |
+| 12 | Lycans | +3.25 | 45 | 5,629 | - | - | 15 | - | 0.7216 | ENTRY IGNITION:ponce |
+| 13 | BanG Dream! Our Notes | +3.25 | 54 | 4,286 | - | - | 4 | - | 0.5821 | ENTRY IGNITION:failverde |
+| 14 | ARKNIGHTS: ENDFIELD | +3.25 | 24 | 14,441 | - | - | 100 | - | 0.1352 | ENTRY IGNITION:sweetily |
+| 15 | Apex Legends | +3.24 | 22 | 11,202 | +23% | +88% | 100 | +3% | 0.1741 | IGNITION:mande,euriece |
 
 ## Ignition alerts
 
@@ -30,31 +30,28 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Super Mario Maker 2 | moonmoon | 14,426 | 13,029 | 93% | 23 |
-| Kiosco Simulator | elmariana | 13,335 | 10,036 | 100% | 29 |
-| Quadrillion Carrots | rivers_gg | 37,640 | 7,252 | 96% | 38 |
-| Mario's Balls | vinesauce | 11,424 | 7,241 | 100% | 41 |
-| The Backrooms: Threshold | smii7y | 5,481 | 5,481 | 82% | 46 |
-| NBA 2K27 | kamet0 | 112,274 | 4,709 | 59% | 31 |
-| Dub Night Live | erobb221 | 3,885 | 3,601 | 60% | 50 |
-| Mewgenics | barbarousking | 4,917 | 2,295 | 89% | 77 |
-| Silver Palace | fobm4ster | 3,039 | 2,178 | 51% | 60 |
-| Lost Ark | stoopzz | 9,955 | 1,820 | 84% | 93 |
+| Super Mario 64 | batora324 | 15,464 | 10,230 | 94% | 28 |
+| Super Smash Bros. Ultimate | yaritaiji | 23,136 | 8,670 | 97% | 34 |
+| Abyssal Lapidary | mynthos | 6,624 | 5,764 | 94% | 43 |
+| Lycans | ponce | 4,315 | 4,062 | 72% | 45 |
+| The Serena Villa Files | iceicell | 3,792 | 2,502 | 100% | 75 |
+| BanG Dream! Our Notes | failverde | 3,169 | 2,495 | 58% | 54 |
+| Warhammer 40,000: Dawn of War IV | preachlfw | 3,228 | 1,171 | 62% | 90 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 2.988 | Escape from Tarkov | 171,893 | 57,528 |
-| 0.497 | ROB RUN | 192,557 | 387,694 |
-| 0.338 | Grand Theft Auto V | 22,297 | 66,033 |
-| 0.217 | Dub Night Live | 6,050 | 27,863 |
-| 0.209 | Marvel Rivals | 18,411 | 88,081 |
-| 0.033 | Rust | 4,402 | 134,099 |
-| 0.023 | Dota 2 | 17,242 | 756,707 |
-| 0.017 | Slay the Spire II | 2,107 | 124,651 |
-| 0.015 | Counter-Strike | 18,345 | 1,238,338 |
-| 0.003 | PUBG: BATTLEGROUNDS | 2,729 | 896,419 |
+| 1.882 | Escape from Tarkov | 108,255 | 57,528 |
+| 1.32 | Grand Theft Auto V | 87,189 | 66,033 |
+| 0.346 | Dub Night Live | 9,650 | 27,863 |
+| 0.203 | Dead by Daylight | 11,210 | 55,279 |
+| 0.175 | Street Fighter 6 | 5,350 | 30,500 |
+| 0.034 | PUBG: BATTLEGROUNDS | 30,457 | 896,419 |
+| 0.031 | Rust | 4,111 | 134,099 |
+| 0.028 | VRChat | 1,702 | 60,033 |
+| 0.026 | Counter-Strike | 32,560 | 1,238,338 |
+| 0.022 | Warframe | 1,787 | 81,752 |
 
 ---
 
