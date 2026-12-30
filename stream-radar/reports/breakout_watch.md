@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-29T21` (UTC). History: 167 snapshots spanning 1407h.
-Reference windows: short = `2026-12-29T12`, day = `2026-12-28T18`.
+Generated from snapshot `2026-12-30T02` (UTC). History: 168 snapshots spanning 1412h.
+Reference windows: short = `2026-12-29T21`, day = `2026-12-29T02`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | ROBLOX | +9.80 | 15 | 32,416 | +2638% | +677% | 96 | +1% | 0.7075 |  |
-| 2 | The Legend of Zelda: Ocarina of Time | +7.01 | 33 | 13,497 | +583% | +65% | 100 | +23% | 0.399 | IGNITION:kyinreallife,lazvell |
-| 3 | Hogwarts Legacy | +5.35 | 34 | 12,152 | +448% | +64% | 100 | +1% | 0.136 | IGNITION:gleggmire |
-| 4 | Silver Palace | +5.32 | 57 | 6,427 | +280% | +79% | 96 | +4% | 0.6616 | IGNITION:xop0 |
-| 5 | Clash Royale | +5.01 | 14 | 39,689 | - | +494% | 71 | - | 0.4624 | ENTRY |
-| 6 | Scawy Game | +4.25 | 46 | 8,749 | - | - | 29 | - | 0.426 | ENTRY IGNITION:byilhann,tomato |
-| 7 | HUNGER | +4.25 | 93 | 3,704 | - | - | 99 | - | 0.2022 | ENTRY IGNITION:psychoghost,rachtaz |
-| 8 | Heroes of Might and Magic III: The Restoration of Erathia | +4.12 | 56 | 7,225 | +167% | +62% | 36 | -5% | 0.5594 | IGNITION:voodoosh |
-| 9 | nanos world | +3.91 | 39 | 11,009 | - | +33% | 99 | - | 0.2592 | ENTRY IGNITION:onlyjson,xrick75 |
-| 10 | Overwatch | +3.85 | 25 | 15,252 | +139% | +19% | 99 | -1% | 0.1653 | IGNITION:emongg,aspen |
-| 11 | Wuthering Waves | +3.82 | 61 | 6,626 | +172% | - | 100 | +10% | 0.5804 | ENTRY IGNITION:shylily |
-| 12 | Call of Duty: Modern Warfare 4 | +3.70 | 43 | 7,541 | +147% | +40% | 100 | +5% | 0.3616 | IGNITION:zoomaa |
-| 13 | Red Dead Redemption II | +3.67 | 77 | 3,946 | - | +58% | 100 | - | 0.2048 | ENTRY IGNITION:lumenti |
-| 14 | Slay the Spire II | +3.66 | 83 | 4,503 | - | +47% | 76 | - | 0.571 | ENTRY IGNITION:barbarousking |
-| 15 | Crypto | +3.66 | 64 | 6,362 | +251% | +57% | 99 | -1% | 0.2658 |  |
+| 1 | Rainbow Six Siege | +4.45 | 25 | 10,646 | +145% | +56% | 100 | +6% | 0.2457 | IGNITION:mingo,ricci |
+| 2 | Eat the Earth | +4.25 | 28 | 13,924 | - | - | 31 | - | 0.8278 | ENTRY IGNITION:elmariana,agraelus |
+| 3 | Genshin Impact | +3.49 | 49 | 5,225 | - | +43% | 96 | - | 0.5472 | ENTRY IGNITION:zy0xxx |
+| 4 | Trees Hate You | +3.25 | 22 | 16,266 | - | - | 20 | - | 0.9856 | ENTRY IGNITION:vanillamace |
+| 5 | The Caribou Trail | +3.25 | 84 | 2,738 | - | - | 1 | - | 1.0 | ENTRY IGNITION:tminnzy |
+| 6 | ARKNIGHTS: ENDFIELD | +3.25 | 69 | 3,671 | - | - | 55 | - | 0.608 | ENTRY IGNITION:fobm4ster |
+| 7 | KORRIDOR | +3.25 | 90 | 2,514 | - | - | 5 | - | 0.9861 | ENTRY IGNITION:barbarousking |
+| 8 | Peg Champ | +3.25 | 80 | 2,828 | - | - | 1 | - | 1.0 | ENTRY IGNITION:therealmarzaa |
+| 9 | HELLDIVERS 2 | +3.24 | 93 | 2,264 | - | - | 99 | - | 0.5481 | ENTRY IGNITION:caspervandien |
+| 10 | Super Mario Galaxy 2 | +3.18 | 31 | 12,640 | +28% | - | 4 | +33% | 0.9993 | BREADTH ENTRY IGNITION:batora324 |
+| 11 | Super Mario Maker 2 | +2.94 | 26 | 14,310 | +129% | +2% | 21 | +62% | 0.963 | IGNITION:moonmoon |
+| 12 | Madden NFL 27 | +2.69 | 61 | 2,842 | - | +85% | 95 | - | 0.2579 | ENTRY |
+| 13 | Marathon | +2.68 | 79 | 2,740 | - | +41% | 100 | - | 0.2489 | ENTRY |
+| 14 | Geometry Dash | +2.25 | 66 | 3,715 | - | - | 96 | - | 0.6501 | ENTRY |
+| 15 | MapleStory | +2.25 | 100 | 2,157 | - | - | 75 | - | 0.108 | ENTRY |
 
 ## Ignition alerts
 
@@ -30,31 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| No, I'm Not A Human | dangerlyoha | 44,261 | 22,850 | 92% | 21 |
-| Mario Party DS | rtainjapan | 38,846 | 22,386 | 100% | 23 |
-| LEGO Party! | kamet0 | 112,274 | 14,199 | 100% | 32 |
-| Super Mario Galaxy 2 | batora324 | 15,464 | 9,861 | 100% | 45 |
-| CHORDOSIS | elajjaz | 10,082 | 8,451 | 83% | 42 |
-| REMATCH | bonjwa | 10,237 | 8,031 | 98% | 50 |
-| Poly Bridge 3 | h2p_gucio | 8,859 | 7,188 | 100% | 55 |
-| Super Mario Maker 2 | squeex | 6,301 | 5,996 | 96% | 67 |
-| Starship Troopers: Extermination | caspervandien | 5,834 | 5,834 | 100% | 69 |
-| DARK SOULS III | missmikkaa | 6,192 | 5,735 | 88% | 63 |
+| Trees Hate You | vanillamace | 20,135 | 16,032 | 99% | 22 |
+| Super Mario Maker 2 | moonmoon | 14,426 | 13,780 | 96% | 26 |
+| Super Mario Galaxy 2 | batora324 | 15,464 | 12,631 | 100% | 31 |
+| Eat the Earth | elmariana | 13,335 | 11,526 | 83% | 28 |
+| CHORDOSIS | vinesauce | 11,424 | 6,433 | 65% | 33 |
+| The Backrooms: Threshold | gh005tie | 3,281 | 3,281 | 94% | 71 |
+| Genshin Impact | zy0xxx | 5,609 | 2,859 | 55% | 49 |
+| Peg Champ | therealmarzaa | 8,456 | 2,828 | 100% | 80 |
+| The Caribou Trail | tminnzy | 3,086 | 2,738 | 100% | 84 |
+| KORRIDOR | barbarousking | 4,917 | 2,479 | 99% | 90 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 7.312 | Escape from Tarkov | 420,618 | 57,528 |
-| 0.904 | Grand Theft Auto V | 59,664 | 66,033 |
-| 0.463 | Wuthering Waves | 6,626 | 14,298 |
-| 0.42 | Hogwarts Legacy | 12,152 | 28,931 |
-| 0.347 | Rocket League | 10,419 | 30,029 |
-| 0.044 | Rust | 5,919 | 134,099 |
-| 0.044 | Rainbow Six Siege | 4,337 | 99,295 |
-| 0.042 | Warframe | 3,461 | 81,752 |
-| 0.036 | Slay the Spire II | 4,503 | 124,651 |
-| 0.008 | PUBG: BATTLEGROUNDS | 7,344 | 896,419 |
+| 2.904 | Escape from Tarkov | 164,740 | 56,730 |
+| 0.502 | Grand Theft Auto V | 31,140 | 62,010 |
+| 0.251 | Rocket League | 7,428 | 29,647 |
+| 0.215 | Dead by Daylight | 11,931 | 55,576 |
+| 0.205 | Overwatch | 11,014 | 53,715 |
+| 0.034 | Warframe | 2,594 | 75,917 |
+| 0.028 | Dota 2 | 21,510 | 779,730 |
+| 0.022 | Counter-Strike | 27,368 | 1,227,608 |
+| 0.021 | War Thunder | 2,014 | 97,872 |
+| 0.003 | PUBG: BATTLEGROUNDS | 2,532 | 872,122 |
 
 ---
 
