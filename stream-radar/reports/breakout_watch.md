@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-31T17` (UTC). History: 173 snapshots spanning 1451h.
-Reference windows: short = `2026-12-31T09`, day = `2026-12-30T11`.
+Generated from snapshot `2026-12-31T23` (UTC). History: 174 snapshots spanning 1457h.
+Reference windows: short = `2026-12-31T17`, day = `2026-12-30T23`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Minecraft | +6.64 | 4 | 56,275 | +554% | +644% | 100 | +1% | 0.3644 |  |
-| 2 | VRChat | +6.62 | 31 | 10,416 | +105% | +378% | 100 | +32% | 0.2717 | IGNITION:xhalli4x |
-| 3 | Old School RuneScape | +6.45 | 37 | 8,746 | +256% | +154% | 98 | +9% | 0.1636 | IGNITION:b0aty,sick_nerd |
-| 4 | Queen's Domain | +6.33 | 41 | 8,152 | - | +402% | 55 | - | 0.9084 | ENTRY IGNITION:cohhcarnage |
-| 5 | Dub Night Live | +5.69 | 33 | 9,159 | - | +264% | 98 | - | 0.2434 | ENTRY IGNITION:qttsix |
-| 6 | Rocket League | +5.66 | 32 | 8,460 | +249% | +230% | 95 | -4% | 0.2696 | IGNITION:w1llyv |
-| 7 | Call of Duty: Warzone | +5.11 | 27 | 12,881 | +206% | +93% | 97 | -3% | 0.2529 | IGNITION:camy,fifakillvizualz |
-| 8 | Hogwarts Legacy | +5.03 | 51 | 4,899 | +210% | +212% | 94 | +1% | 0.3088 |  |
-| 9 | Quadrillion Carrots | +4.89 | 90 | 2,814 | +110% | - | 13 | +117% | 0.9247 | BREADTH ENTRY IGNITION:saruei |
-| 10 | Hollow Knight: Silksong | +4.32 | 69 | 3,745 | +123% | +115% | 100 | +22% | 0.5797 | IGNITION:bluesr |
-| 11 | Project Zomboid | +4.25 | 54 | 4,933 | +109% | +80% | 98 | +48% | 0.3487 | IGNITION:edopeh |
-| 12 | EA Sports FC 27 | +3.91 | 25 | 15,812 | +87% | +63% | 100 | +0% | 0.2129 | IGNITION:auziomf,lestwins |
-| 13 | Knight Online | +3.84 | 68 | 3,857 | +152% | - | 64 | +129% | 0.1631 | ENTRY |
-| 14 | World of Tanks | +3.51 | 13 | 29,264 | +132% | +224% | 99 | +1% | 0.2964 |  |
-| 15 | Apex Legends | +3.46 | 26 | 11,357 | +98% | +11% | 99 | +5% | 0.2193 | IGNITION:imperialhal__,nicewigg |
+| 1 | Warframe | +4.93 | 46 | 5,774 | +133% | +93% | 99 | +0% | 0.5275 | IGNITION:zentreya |
+| 2 | ELDEN RING | +4.83 | 22 | 19,783 | +388% | -16% | 99 | +0% | 0.4578 | IGNITION:distortion2,eccobladee2k |
+| 3 | Street Fighter 6 | +4.32 | 69 | 3,429 | - | +6% | 88 | - | 0.2934 | ENTRY IGNITION:sajam,hcjustin |
+| 4 | The Legend of Zelda: Ocarina of Time | +4.22 | 42 | 6,953 | - | +74% | 97 | - | 0.316 | ENTRY IGNITION:zfg1 |
+| 5 | FINAL FANTASY XIV ONLINE | +4.22 | 45 | 6,056 | +43% | +115% | 100 | +0% | 0.3567 | IGNITION:preachlfw |
+| 6 | VRChat | +3.53 | 25 | 17,312 | +66% | +107% | 98 | -2% | 0.5075 | IGNITION:vrchat |
+| 7 | Paint Drying Simulator | +3.25 | 85 | 2,548 | - | - | 1 | - | 1.0 | ENTRY IGNITION:ray |
+| 8 | Fireworks Mania | +3.25 | 96 | 2,145 | - | - | 34 | - | 0.5189 | ENTRY IGNITION:donkaaklijn |
+| 9 | Prison Escape Simulator | +3.25 | 33 | 10,768 | - | - | 1 | - | 1.0 | ENTRY IGNITION:sylvainlyve |
+| 10 | Resident Evil | +3.25 | 79 | 2,838 | - | - | 8 | - | 0.9482 | ENTRY IGNITION:bawkbasoup |
+| 11 | CRACK | +3.25 | 62 | 4,250 | - | - | 10 | - | 0.9951 | ENTRY IGNITION:admiralbahroo |
+| 12 | Backrooms: Escape Together | +3.25 | 87 | 2,425 | - | - | 14 | - | 0.9431 | ENTRY IGNITION:s_chilla |
+| 13 | UNHOLY PEPPERONI | +3.25 | 72 | 3,169 | - | - | 1 | - | 1.0 | ENTRY IGNITION:kingwoolz |
+| 14 | Stardew Valley | +3.23 | 73 | 3,169 | - | - | 93 | - | 0.7876 | ENTRY IGNITION:lilsimsie |
+| 15 | Call of Duty: Modern Warfare 4 | +2.98 | 32 | 7,958 | +79% | -13% | 91 | -5% | 0.2937 | IGNITION:zoomaa,methodz |
 
 ## Ignition alerts
 
@@ -30,31 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Resident Evil 3 | distortion2 | 9,352 | 9,352 | 98% | 34 |
-| Towers of Babble | northernlion | 12,901 | 8,640 | 99% | 36 |
-| Queen's Domain | cohhcarnage | 10,248 | 7,405 | 91% | 41 |
-| Trees Hate You | livewithmelina | 10,506 | 5,935 | 92% | 45 |
-| Worst Class Ever | bbbb87 | 4,630 | 4,630 | 97% | 56 |
-| Bills Must Be Paid | admiralbahroo | 5,120 | 4,340 | 100% | 62 |
-| A Weird Game About Sausage | shxtou | 3,761 | 3,521 | 100% | 79 |
-| Jump King | assarisyoko1 | 4,110 | 3,451 | 95% | 72 |
-| Abyssal Lapidary | geminitay | 4,289 | 3,136 | 88% | 78 |
-| Momotaro Dentetsu 2: Anata no Machi mo Kitto aru | dmf_kyochan | 4,225 | 2,990 | 63% | 55 |
+| ROB RUN | tfue | 16,250 | 12,661 | 66% | 21 |
+| Prison Escape Simulator | sylvainlyve | 10,851 | 10,768 | 100% | 33 |
+| VRChat | vrchat | 8,786 | 8,786 | 51% | 25 |
+| CRACK | admiralbahroo | 5,120 | 4,229 | 100% | 62 |
+| Abyssal Lapidary | limealicious | 4,558 | 3,390 | 82% | 64 |
+| Mafia II: Definitive Edition | xakyplz | 3,236 | 3,236 | 100% | 71 |
+| Geometry Dash | zoinkgd | 3,513 | 3,175 | 77% | 61 |
+| UNHOLY PEPPERONI | kingwoolz | 3,882 | 3,169 | 100% | 72 |
+| Warframe | zentreya | 4,699 | 3,046 | 53% | 46 |
+| Jump King | assarisyoko1 | 4,110 | 2,821 | 99% | 78 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 2.77 | Escape from Tarkov | 155,156 | 56,010 |
-| 0.441 | Grand Theft Auto V | 26,510 | 60,169 |
-| 0.322 | Dead by Daylight | 17,523 | 54,395 |
-| 0.301 | AION 2 | 24,916 | 82,810 |
-| 0.292 | Dub Night Live | 9,159 | 31,347 |
-| 0.03 | NARAKA: BLADEPOINT | 2,426 | 79,576 |
-| 0.03 | Dota 2 | 23,402 | 770,898 |
-| 0.029 | Slay the Spire II | 3,592 | 125,283 |
-| 0.026 | Counter-Strike | 34,580 | 1,311,202 |
-| 0.008 | PUBG: BATTLEGROUNDS | 7,009 | 882,601 |
+| 3.187 | Escape from Tarkov | 178,476 | 56,010 |
+| 0.563 | Dead by Daylight | 30,650 | 54,395 |
+| 0.42 | ELDEN RING | 19,783 | 47,149 |
+| 0.357 | Grand Theft Auto V | 21,466 | 60,169 |
+| 0.289 | VRChat | 17,312 | 59,863 |
+| 0.031 | Stardew Valley | 3,169 | 101,836 |
+| 0.026 | Dota 2 | 19,895 | 770,898 |
+| 0.025 | Rainbow Six Siege | 2,541 | 101,092 |
+| 0.015 | Counter-Strike | 19,905 | 1,311,202 |
+| 0.004 | PUBG: BATTLEGROUNDS | 3,932 | 882,601 |
 
 ---
 
