@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2026-12-31T09` (UTC). History: 172 snapshots spanning 1443h.
-Reference windows: short = `2026-12-31T01`, day = `2026-12-30T11`.
+Generated from snapshot `2026-12-31T17` (UTC). History: 173 snapshots spanning 1451h.
+Reference windows: short = `2026-12-31T09`, day = `2026-12-30T11`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Momotaro Dentetsu 2: Anata no Machi mo Kitto aru | +4.25 | 31 | 6,515 | - | - | 7 | - | 0.6485 | ENTRY IGNITION:dmf_kyochan,clutch_fii |
-| 2 | Call of Duty: Modern Warfare 4 | +3.61 | 21 | 10,445 | +18% | +201% | 99 | -1% | 0.6436 | IGNITION:rdcgaming |
-| 3 | Rust | +3.31 | 32 | 6,491 | +104% | +36% | 97 | -2% | 0.6762 | IGNITION:yakov |
-| 4 | Akami Karubi's Hectic Burger Shop | +3.25 | 43 | 4,537 | - | - | 1 | - | 1.0 | ENTRY IGNITION:akamikarubi |
-| 5 | TEKKEN 8 | +3.25 | 54 | 3,056 | - | - | 50 | - | 0.7948 | ENTRY IGNITION:ren_kisaragi__ |
-| 6 | Moon Sweepers | +3.24 | 34 | 5,340 | - | - | 50 | - | 0.826 | ENTRY IGNITION:maxim |
-| 7 | MapleStory | +2.95 | 70 | 1,916 | - | +31% | 72 | - | 0.2145 | ENTRY |
-| 8 | Mir Tankov | +2.79 | 47 | 4,021 | - | +8% | 90 | - | 0.4422 | ENTRY IGNITION:c1ymba_mt |
-| 9 | Little Nightmares II | +2.25 | 73 | 1,879 | - | - | 4 | - | 0.8042 | ENTRY |
-| 10 | Kingdoms of Amalur: Re-Reckoning | +2.25 | 59 | 2,821 | - | - | 3 | - | 0.9986 | ENTRY |
-| 11 | Knight Online | +2.25 | 84 | 1,528 | - | - | 28 | - | 0.3449 | ENTRY |
-| 12 | Bloodborne | +2.25 | 62 | 2,491 | - | - | 22 | - | 0.931 | ENTRY |
-| 13 | Potato Please | +2.25 | 76 | 1,703 | - | - | 11 | - | 0.9196 | ENTRY |
-| 14 | Once Human | +2.25 | 60 | 2,664 | - | - | 94 | - | 0.4212 | ENTRY |
-| 15 | Total War: WARHAMMER III | +2.25 | 68 | 2,075 | - | - | 6 | - | 0.9904 | ENTRY |
+| 1 | Minecraft | +6.64 | 4 | 56,275 | +554% | +644% | 100 | +1% | 0.3644 |  |
+| 2 | VRChat | +6.62 | 31 | 10,416 | +105% | +378% | 100 | +32% | 0.2717 | IGNITION:xhalli4x |
+| 3 | Old School RuneScape | +6.45 | 37 | 8,746 | +256% | +154% | 98 | +9% | 0.1636 | IGNITION:b0aty,sick_nerd |
+| 4 | Queen's Domain | +6.33 | 41 | 8,152 | - | +402% | 55 | - | 0.9084 | ENTRY IGNITION:cohhcarnage |
+| 5 | Dub Night Live | +5.69 | 33 | 9,159 | - | +264% | 98 | - | 0.2434 | ENTRY IGNITION:qttsix |
+| 6 | Rocket League | +5.66 | 32 | 8,460 | +249% | +230% | 95 | -4% | 0.2696 | IGNITION:w1llyv |
+| 7 | Call of Duty: Warzone | +5.11 | 27 | 12,881 | +206% | +93% | 97 | -3% | 0.2529 | IGNITION:camy,fifakillvizualz |
+| 8 | Hogwarts Legacy | +5.03 | 51 | 4,899 | +210% | +212% | 94 | +1% | 0.3088 |  |
+| 9 | Quadrillion Carrots | +4.89 | 90 | 2,814 | +110% | - | 13 | +117% | 0.9247 | BREADTH ENTRY IGNITION:saruei |
+| 10 | Hollow Knight: Silksong | +4.32 | 69 | 3,745 | +123% | +115% | 100 | +22% | 0.5797 | IGNITION:bluesr |
+| 11 | Project Zomboid | +4.25 | 54 | 4,933 | +109% | +80% | 98 | +48% | 0.3487 | IGNITION:edopeh |
+| 12 | EA Sports FC 27 | +3.91 | 25 | 15,812 | +87% | +63% | 100 | +0% | 0.2129 | IGNITION:auziomf,lestwins |
+| 13 | Knight Online | +3.84 | 68 | 3,857 | +152% | - | 64 | +129% | 0.1631 | ENTRY |
+| 14 | World of Tanks | +3.51 | 13 | 29,264 | +132% | +224% | 99 | +1% | 0.2964 |  |
+| 15 | Apex Legends | +3.46 | 26 | 11,357 | +98% | +11% | 99 | +5% | 0.2193 | IGNITION:imperialhal__,nicewigg |
 
 ## Ignition alerts
 
@@ -30,30 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Call of Duty: Modern Warfare 4 | rdcgaming | 11,483 | 6,722 | 64% | 21 |
-| Akami Karubi's Hectic Burger Shop | akamikarubi | 8,028 | 4,537 | 100% | 43 |
-| Moon Sweepers | maxim | 4,411 | 4,411 | 83% | 34 |
-| Rust | yakov | 4,389 | 4,389 | 68% | 32 |
-| Momotaro Dentetsu 2: Anata no Machi mo Kitto aru | dmf_kyochan | 4,225 | 4,225 | 65% | 31 |
-| PUBG: BATTLEGROUNDS | mellstroy | 49,192 | 4,013 | 51% | 27 |
-| TEKKEN 8 | ren_kisaragi__ | 5,539 | 2,429 | 79% | 54 |
-| Cleo: A Pirate's Tale | gronkhtv | 3,595 | 1,382 | 100% | 94 |
-| Quadrillion Carrots | dhalucard | 3,763 | 1,321 | 99% | 96 |
+| Resident Evil 3 | distortion2 | 9,352 | 9,352 | 98% | 34 |
+| Towers of Babble | northernlion | 12,901 | 8,640 | 99% | 36 |
+| Queen's Domain | cohhcarnage | 10,248 | 7,405 | 91% | 41 |
+| Trees Hate You | livewithmelina | 10,506 | 5,935 | 92% | 45 |
+| Worst Class Ever | bbbb87 | 4,630 | 4,630 | 97% | 56 |
+| Bills Must Be Paid | admiralbahroo | 5,120 | 4,340 | 100% | 62 |
+| A Weird Game About Sausage | shxtou | 3,761 | 3,521 | 100% | 79 |
+| Jump King | assarisyoko1 | 4,110 | 3,451 | 95% | 72 |
+| Abyssal Lapidary | geminitay | 4,289 | 3,136 | 88% | 78 |
+| Momotaro Dentetsu 2: Anata no Machi mo Kitto aru | dmf_kyochan | 4,225 | 2,990 | 63% | 55 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 1.802 | Escape from Tarkov | 100,939 | 56,010 |
-| 0.266 | AION 2 | 22,068 | 82,810 |
-| 0.234 | Overwatch | 12,688 | 54,296 |
-| 0.189 | Moon Sweepers | 5,340 | 28,249 |
-| 0.167 | Grand Theft Auto V | 10,077 | 60,169 |
-| 0.023 | Dota 2 | 17,400 | 770,898 |
-| 0.022 | Red Dead Redemption II | 1,237 | 57,060 |
-| 0.021 | Delta Force | 1,608 | 77,360 |
-| 0.013 | Counter-Strike | 17,650 | 1,311,202 |
-| 0.009 | PUBG: BATTLEGROUNDS | 7,801 | 882,601 |
+| 2.77 | Escape from Tarkov | 155,156 | 56,010 |
+| 0.441 | Grand Theft Auto V | 26,510 | 60,169 |
+| 0.322 | Dead by Daylight | 17,523 | 54,395 |
+| 0.301 | AION 2 | 24,916 | 82,810 |
+| 0.292 | Dub Night Live | 9,159 | 31,347 |
+| 0.03 | NARAKA: BLADEPOINT | 2,426 | 79,576 |
+| 0.03 | Dota 2 | 23,402 | 770,898 |
+| 0.029 | Slay the Spire II | 3,592 | 125,283 |
+| 0.026 | Counter-Strike | 34,580 | 1,311,202 |
+| 0.008 | PUBG: BATTLEGROUNDS | 7,009 | 882,601 |
 
 ---
 
