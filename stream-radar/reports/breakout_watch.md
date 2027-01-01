@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2027-01-01T16` (UTC). History: 85 snapshots spanning 744h.
-Reference windows: short = `2027-01-01T06`, day = `2026-12-31T17`.
+Generated from snapshot `2027-01-01T23` (UTC). History: 86 snapshots spanning 751h.
+Reference windows: short = `2027-01-01T16`, day = `2026-12-31T23`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Genshin Impact | +6.67 | 32 | 8,793 | +399% | +160% | 94 | -6% | 0.3728 | IGNITION:manuki |
-| 2 | Mir Tankov | +5.84 | 50 | 6,203 | +239% | +58% | 98 | +133% | 0.2014 | IGNITION:c1ymba_mt |
-| 3 | Hearthstone | +5.38 | 25 | 13,936 | +213% | +73% | 100 | +79% | 0.3655 | IGNITION:silvername |
-| 4 | Project Zomboid | +5.20 | 36 | 8,799 | +296% | +78% | 96 | +12% | 0.3938 | IGNITION:edopeh |
-| 5 | FINAL FANTASY VII | +5.03 | 64 | 4,905 | +207% | - | 16 | +100% | 0.904 | ENTRY IGNITION:alexelcapo |
-| 6 | EA Sports FC 27 | +4.60 | 24 | 14,196 | +281% | -10% | 99 | +0% | 0.2939 | IGNITION:dannyaarons,auziomf |
-| 7 | Trackmania | +4.25 | 35 | 8,861 | - | - | 80 | - | 0.4549 | ENTRY IGNITION:wirtual,granadyy |
-| 8 | MARVEL Contest of Champions | +4.25 | 93 | 2,739 | - | - | 26 | - | 0.3622 | ENTRY IGNITION:pepe,mc0cnoob |
-| 9 | World of Tanks | +3.95 | 14 | 24,837 | +515% | -15% | 99 | +41% | 0.2983 |  |
-| 10 | Queen's Domain | +3.62 | 28 | 10,914 | - | +34% | 83 | - | 0.8561 | ENTRY IGNITION:cohhcarnage |
-| 11 | Dota 2 | +3.50 | 10 | 38,580 | +282% | +65% | 98 | +1% | 0.2644 |  |
-| 12 | Enshrouded | +3.48 | 68 | 4,142 | +143% | +48% | 99 | +41% | 0.1596 |  |
-| 13 | Street Fighter 6 | +3.44 | 51 | 6,092 | +281% | - | 99 | +1% | 0.2802 | ENTRY |
-| 14 | Heroes of Might and Magic III: The Restoration of Erathia | +3.39 | 63 | 4,908 | - | +76% | 42 | - | 0.209 | ENTRY |
-| 15 | Knight Online | +3.39 | 79 | 3,408 | +145% | -12% | 79 | +172% | 0.1215 | BREADTH |
+| 1 | Rainbow Six Siege | +9.34 | 8 | 45,188 | +914% | +1678% | 96 | +0% | 0.8771 |  |
+| 2 | MARVEL Contest of Champions | +5.57 | 35 | 10,919 | +299% | - | 27 | +4% | 0.5266 | ENTRY IGNITION:pepe,cesgod |
+| 3 | Madden NFL 27 | +4.92 | 51 | 5,392 | +128% | +187% | 94 | +3% | 0.623 | IGNITION:bigerictv |
+| 4 | Red Dead Redemption II | +3.89 | 65 | 4,517 | - | +94% | 98 | - | 0.3843 | ENTRY IGNITION:gronkhtv |
+| 5 | Hogwarts Legacy | +3.64 | 26 | 15,772 | +183% | +143% | 98 | -2% | 0.1602 |  |
+| 6 | Rocket League | +3.33 | 31 | 10,286 | +53% | +138% | 98 | -2% | 0.4431 | IGNITION:kaydop |
+| 7 | Agefield High: Rock the School | +3.25 | 49 | 7,202 | - | - | 2 | - | 0.9997 | ENTRY IGNITION:squeex |
+| 8 | THE FINALS | +3.25 | 77 | 3,628 | - | - | 94 | - | 0.7197 | ENTRY IGNITION:repaz |
+| 9 | Unfit | +3.25 | 29 | 14,298 | - | - | 2 | - | 0.9997 | ENTRY IGNITION:kamet0 |
+| 10 | CHORDOSIS | +3.25 | 89 | 3,072 | - | - | 4 | - | 0.8717 | ENTRY IGNITION:kingwoolz |
+| 11 | Scawy Game | +3.25 | 78 | 3,766 | - | - | 10 | - | 0.9798 | ENTRY IGNITION:chibidoki |
+| 12 | Superliminal | +3.25 | 30 | 12,994 | - | - | 2 | - | 0.9992 | ENTRY IGNITION:valkyrae |
+| 13 | Resident Evil 2 | +3.25 | 81 | 3,654 | - | - | 45 | - | 0.8875 | ENTRY IGNITION:bawkbasoup |
+| 14 | Slots | +3.25 | 23 | 20,820 | - | - | 4 | - | 0.9998 | ENTRY IGNITION:lacy |
+| 15 | Jeopardy | +3.25 | 57 | 6,478 | - | - | 1 | - | 1.0 | ENTRY IGNITION:therealmarzaa |
 
 ## Ignition alerts
 
@@ -30,31 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Danganronpa: Trigger Happy Havoc | yaritaiji | 23,136 | 15,222 | 100% | 23 |
-| Queen's Domain | cohhcarnage | 10,064 | 9,343 | 86% | 28 |
-| The Witcher 3: Wild Hunt | elajjaz | 10,082 | 8,442 | 98% | 37 |
-| Animal Crossing: New Horizons | yuyuta0702 | 10,364 | 7,856 | 88% | 34 |
-| DARK SOULS III | missmikkaa | 6,490 | 6,490 | 82% | 42 |
-| Trees Hate You | schradin | 11,796 | 5,734 | 99% | 54 |
-| Gartic Phone | deda_dar1n_099 | 5,034 | 5,034 | 95% | 58 |
-| FINAL FANTASY VII | alexelcapo | 4,434 | 4,434 | 90% | 64 |
-| Stuck on Me | gutitubo | 6,035 | 4,178 | 90% | 65 |
-| Berry Bury Berry | agustin51 | 4,085 | 4,085 | 100% | 70 |
+| Slots | lacy | 20,816 | 20,816 | 100% | 23 |
+| Unfit | kamet0 | 25,948 | 14,293 | 100% | 29 |
+| Superliminal | valkyrae | 12,984 | 12,984 | 100% | 30 |
+| Lies of P | distortion2 | 9,709 | 9,709 | 95% | 37 |
+| Agefield High: Rock the School | squeex | 7,200 | 7,200 | 100% | 49 |
+| Jeopardy | therealmarzaa | 6,478 | 6,478 | 100% | 57 |
+| MARVEL Contest of Champions | pepe | 11,575 | 5,750 | 53% | 35 |
+| The Bridge Curse: Road to Salvation | realzbluewater2 | 7,125 | 5,263 | 100% | 64 |
+| Poppy Playtime: Chapter 2 - Fly in a Web | paache_ | 4,903 | 4,064 | 99% | 72 |
+| Warframe | zentreya | 4,699 | 3,991 | 58% | 53 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 2.954 | Escape from Tarkov | 165,465 | 56,010 |
-| 0.712 | Grand Theft Auto V | 42,843 | 60,169 |
-| 0.317 | The Witcher 3: Wild Hunt | 8,577 | 27,018 |
-| 0.307 | Zenless Zone Zero | 2,502 | 8,153 |
-| 0.251 | Dead by Daylight | 13,664 | 54,395 |
-| 0.046 | ROB RUN | 17,091 | 375,325 |
-| 0.044 | Rainbow Six Siege | 4,457 | 101,092 |
-| 0.035 | Delta Force | 2,726 | 77,360 |
-| 0.028 | Counter-Strike | 37,298 | 1,311,202 |
-| 0.007 | PUBG: BATTLEGROUNDS | 5,935 | 882,601 |
+| 2.561 | Escape from Tarkov | 143,429 | 56,010 |
+| 0.531 | Grand Theft Auto V | 31,932 | 60,169 |
+| 0.515 | Hogwarts Legacy | 15,772 | 30,652 |
+| 0.447 | Rainbow Six Siege | 45,188 | 101,092 |
+| 0.362 | EA Sports FC 27 | 24,309 | 67,191 |
+| 0.05 | Rust | 5,931 | 117,648 |
+| 0.037 | Delta Force | 2,830 | 77,360 |
+| 0.036 | Dota 2 | 27,755 | 770,898 |
+| 0.03 | Counter-Strike | 38,916 | 1,311,202 |
+| 0.006 | PUBG: BATTLEGROUNDS | 5,330 | 882,601 |
 
 ---
 
