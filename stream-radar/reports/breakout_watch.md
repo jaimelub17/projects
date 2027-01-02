@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2027-01-01T23` (UTC). History: 86 snapshots spanning 751h.
-Reference windows: short = `2027-01-01T16`, day = `2026-12-31T23`.
+Generated from snapshot `2027-01-02T06` (UTC). History: 87 snapshots spanning 758h.
+Reference windows: short = `2027-01-01T23`, day = `2027-01-01T06`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Rainbow Six Siege | +9.34 | 8 | 45,188 | +914% | +1678% | 96 | +0% | 0.8771 |  |
-| 2 | MARVEL Contest of Champions | +5.57 | 35 | 10,919 | +299% | - | 27 | +4% | 0.5266 | ENTRY IGNITION:pepe,cesgod |
-| 3 | Madden NFL 27 | +4.92 | 51 | 5,392 | +128% | +187% | 94 | +3% | 0.623 | IGNITION:bigerictv |
-| 4 | Red Dead Redemption II | +3.89 | 65 | 4,517 | - | +94% | 98 | - | 0.3843 | ENTRY IGNITION:gronkhtv |
-| 5 | Hogwarts Legacy | +3.64 | 26 | 15,772 | +183% | +143% | 98 | -2% | 0.1602 |  |
-| 6 | Rocket League | +3.33 | 31 | 10,286 | +53% | +138% | 98 | -2% | 0.4431 | IGNITION:kaydop |
-| 7 | Agefield High: Rock the School | +3.25 | 49 | 7,202 | - | - | 2 | - | 0.9997 | ENTRY IGNITION:squeex |
-| 8 | THE FINALS | +3.25 | 77 | 3,628 | - | - | 94 | - | 0.7197 | ENTRY IGNITION:repaz |
-| 9 | Unfit | +3.25 | 29 | 14,298 | - | - | 2 | - | 0.9997 | ENTRY IGNITION:kamet0 |
-| 10 | CHORDOSIS | +3.25 | 89 | 3,072 | - | - | 4 | - | 0.8717 | ENTRY IGNITION:kingwoolz |
-| 11 | Scawy Game | +3.25 | 78 | 3,766 | - | - | 10 | - | 0.9798 | ENTRY IGNITION:chibidoki |
-| 12 | Superliminal | +3.25 | 30 | 12,994 | - | - | 2 | - | 0.9992 | ENTRY IGNITION:valkyrae |
-| 13 | Resident Evil 2 | +3.25 | 81 | 3,654 | - | - | 45 | - | 0.8875 | ENTRY IGNITION:bawkbasoup |
-| 14 | Slots | +3.25 | 23 | 20,820 | - | - | 4 | - | 0.9998 | ENTRY IGNITION:lacy |
-| 15 | Jeopardy | +3.25 | 57 | 6,478 | - | - | 1 | - | 1.0 | ENTRY IGNITION:therealmarzaa |
+| 1 | Super Mario Maker 2 | +7.39 | 23 | 14,326 | - | +782% | 11 | - | 0.9738 | ENTRY IGNITION:moonmoon |
+| 2 | Street Fighter 6 | +5.51 | 44 | 5,468 | - | +242% | 95 | - | 0.7171 | ENTRY IGNITION:wenlobong |
+| 3 | PUBG: BATTLEGROUNDS | +3.63 | 30 | 8,101 | +52% | +68% | 98 | -2% | 0.3091 | IGNITION:mchobnksrndysvg,mellstroy |
+| 4 | CLeM | +3.25 | 32 | 8,295 | - | - | 2 | - | 0.9975 | ENTRY IGNITION:valkyrae |
+| 5 | Grim Dawn | +3.25 | 99 | 1,726 | - | - | 2 | - | 0.9994 | ENTRY IGNITION:gronkhtv |
+| 6 | Pokémon Mystery Dungeon: Rescue Team DX | +3.25 | 51 | 4,561 | - | - | 2 | - | 0.9998 | ENTRY IGNITION:shinjifromjapanxd |
+| 7 | Genshin Impact | +3.07 | 48 | 4,737 | +1% | +169% | 96 | +0% | 0.711 | IGNITION:zy0xxx |
+| 8 | Drunken Goddess Reflux | +2.44 | 55 | 3,728 | - | +76% | 74 | - | 0.5432 | ENTRY |
+| 9 | EA Sports College Football 27 | +2.42 | 67 | 2,303 | - | +44% | 92 | - | 0.5541 | ENTRY |
+| 10 | I'm Only Sleeping | +2.35 | 52 | 4,181 | - | +9% | 100 | - | 0.2265 | ENTRY IGNITION:jakeydavies |
+| 11 | Alan Wake II | +2.25 | 78 | 2,142 | - | - | 11 | - | 0.9748 | ENTRY |
+| 12 | Street Fighter V | +2.25 | 81 | 2,258 | - | - | 2 | - | 0.9982 | ENTRY |
+| 13 | Shin Megami Tensei if... | +2.25 | 82 | 2,247 | - | - | 2 | - | 0.9973 | ENTRY |
+| 14 | Playrooms | +2.25 | 97 | 1,739 | - | - | 28 | - | 0.5014 | ENTRY |
+| 15 | Resident Evil 0 | +2.25 | 73 | 2,548 | - | - | 11 | - | 0.7681 | ENTRY |
 
 ## Ignition alerts
 
@@ -30,31 +30,28 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Slots | lacy | 20,816 | 20,816 | 100% | 23 |
-| Unfit | kamet0 | 25,948 | 14,293 | 100% | 29 |
-| Superliminal | valkyrae | 12,984 | 12,984 | 100% | 30 |
-| Lies of P | distortion2 | 9,709 | 9,709 | 95% | 37 |
-| Agefield High: Rock the School | squeex | 7,200 | 7,200 | 100% | 49 |
-| Jeopardy | therealmarzaa | 6,478 | 6,478 | 100% | 57 |
-| MARVEL Contest of Champions | pepe | 11,575 | 5,750 | 53% | 35 |
-| The Bridge Curse: Road to Salvation | realzbluewater2 | 7,125 | 5,263 | 100% | 64 |
-| Poppy Playtime: Chapter 2 - Fly in a Web | paache_ | 4,903 | 4,064 | 99% | 72 |
-| Warframe | zentreya | 4,699 | 3,991 | 58% | 53 |
+| Slots | lacy | 20,816 | 15,396 | 99% | 21 |
+| Super Mario Maker 2 | moonmoon | 14,426 | 13,951 | 97% | 23 |
+| CLeM | valkyrae | 12,984 | 8,274 | 100% | 32 |
+| Pokémon Mystery Dungeon: Rescue Team DX | shinjifromjapanxd | 6,983 | 4,560 | 100% | 51 |
+| Street Fighter 6 | wenlobong | 5,985 | 3,921 | 72% | 44 |
+| Genshin Impact | zy0xxx | 5,609 | 3,368 | 71% | 48 |
+| Grim Dawn | gronkhtv | 3,595 | 1,725 | 100% | 99 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 2.561 | Escape from Tarkov | 143,429 | 56,010 |
-| 0.531 | Grand Theft Auto V | 31,932 | 60,169 |
-| 0.515 | Hogwarts Legacy | 15,772 | 30,652 |
-| 0.447 | Rainbow Six Siege | 45,188 | 101,092 |
-| 0.362 | EA Sports FC 27 | 24,309 | 67,191 |
-| 0.05 | Rust | 5,931 | 117,648 |
-| 0.037 | Delta Force | 2,830 | 77,360 |
-| 0.036 | Dota 2 | 27,755 | 770,898 |
-| 0.03 | Counter-Strike | 38,916 | 1,311,202 |
-| 0.006 | PUBG: BATTLEGROUNDS | 5,330 | 882,601 |
+| 2.971 | Escape from Tarkov | 166,398 | 56,010 |
+| 0.252 | Drunken Goddess Reflux | 3,728 | 14,784 |
+| 0.242 | Overwatch | 13,144 | 54,296 |
+| 0.235 | Dead by Daylight | 12,773 | 54,395 |
+| 0.23 | Grand Theft Auto V | 13,858 | 60,169 |
+| 0.025 | Dota 2 | 19,649 | 770,898 |
+| 0.022 | Delta Force | 1,667 | 77,360 |
+| 0.017 | Slay the Spire II | 2,091 | 125,283 |
+| 0.011 | Counter-Strike | 14,793 | 1,311,202 |
+| 0.009 | PUBG: BATTLEGROUNDS | 8,101 | 882,601 |
 
 ---
 
