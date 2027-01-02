@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2027-01-02T06` (UTC). History: 87 snapshots spanning 758h.
-Reference windows: short = `2027-01-01T23`, day = `2027-01-01T06`.
+Generated from snapshot `2027-01-02T13` (UTC). History: 88 snapshots spanning 765h.
+Reference windows: short = `2027-01-02T06`, day = `2027-01-01T16`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Super Mario Maker 2 | +7.39 | 23 | 14,326 | - | +782% | 11 | - | 0.9738 | ENTRY IGNITION:moonmoon |
-| 2 | Street Fighter 6 | +5.51 | 44 | 5,468 | - | +242% | 95 | - | 0.7171 | ENTRY IGNITION:wenlobong |
-| 3 | PUBG: BATTLEGROUNDS | +3.63 | 30 | 8,101 | +52% | +68% | 98 | -2% | 0.3091 | IGNITION:mchobnksrndysvg,mellstroy |
-| 4 | CLeM | +3.25 | 32 | 8,295 | - | - | 2 | - | 0.9975 | ENTRY IGNITION:valkyrae |
-| 5 | Grim Dawn | +3.25 | 99 | 1,726 | - | - | 2 | - | 0.9994 | ENTRY IGNITION:gronkhtv |
-| 6 | Pokémon Mystery Dungeon: Rescue Team DX | +3.25 | 51 | 4,561 | - | - | 2 | - | 0.9998 | ENTRY IGNITION:shinjifromjapanxd |
-| 7 | Genshin Impact | +3.07 | 48 | 4,737 | +1% | +169% | 96 | +0% | 0.711 | IGNITION:zy0xxx |
-| 8 | Drunken Goddess Reflux | +2.44 | 55 | 3,728 | - | +76% | 74 | - | 0.5432 | ENTRY |
-| 9 | EA Sports College Football 27 | +2.42 | 67 | 2,303 | - | +44% | 92 | - | 0.5541 | ENTRY |
-| 10 | I'm Only Sleeping | +2.35 | 52 | 4,181 | - | +9% | 100 | - | 0.2265 | ENTRY IGNITION:jakeydavies |
-| 11 | Alan Wake II | +2.25 | 78 | 2,142 | - | - | 11 | - | 0.9748 | ENTRY |
-| 12 | Street Fighter V | +2.25 | 81 | 2,258 | - | - | 2 | - | 0.9982 | ENTRY |
-| 13 | Shin Megami Tensei if... | +2.25 | 82 | 2,247 | - | - | 2 | - | 0.9973 | ENTRY |
-| 14 | Playrooms | +2.25 | 97 | 1,739 | - | - | 28 | - | 0.5014 | ENTRY |
-| 15 | Resident Evil 0 | +2.25 | 73 | 2,548 | - | - | 11 | - | 0.7681 | ENTRY |
+| 1 | Pogostuck: Rage With Your Friends | +6.23 | 19 | 19,348 | - | +449% | 17 | - | 0.7091 | ENTRY |
+| 2 | Abyssal Lapidary | +6.22 | 31 | 11,893 | +264% | +198% | 28 | -12% | 0.6973 | IGNITION:ironmouse |
+| 3 | Mir Tankov | +5.10 | 38 | 6,884 | +121% | +11% | 100 | +156% | 0.2451 | BREADTH IGNITION:c1ymba_mt |
+| 4 | Hearthstone | +3.82 | 29 | 12,074 | +116% | -13% | 99 | +48% | 0.2058 | IGNITION:jeefhs,qq7925168 |
+| 5 | Delta Force | +3.80 | 57 | 4,847 | +191% | +78% | 100 | +1% | 0.2315 |  |
+| 6 | World of Tanks | +3.52 | 26 | 13,983 | +412% | -44% | 100 | +22% | 0.2688 | IGNITION:dezgamez |
+| 7 | Dub Night Live | +3.42 | 46 | 5,422 | +185% | +20% | 100 | +45% | 0.2506 |  |
+| 8 | Counter-Strike | +3.25 | 4 | 56,549 | +282% | +52% | 99 | -1% | 0.0995 |  |
+| 9 | Peel the Earth | +3.25 | 43 | 6,352 | - | - | 4 | - | 0.9995 | ENTRY IGNITION:rumathra |
+| 10 | Just Dance: Decades of Hits | +3.25 | 70 | 3,632 | - | - | 4 | - | 0.9689 | ENTRY IGNITION:bebahan |
+| 11 | Super Smash Bros. Ultimate | +3.25 | 28 | 12,171 | - | - | 43 | - | 0.8473 | ENTRY IGNITION:yuyuta0702 |
+| 12 | Drink the Ocean | +3.25 | 41 | 6,465 | - | - | 4 | - | 0.9975 | ENTRY IGNITION:bonjwa |
+| 13 | Unfit | +3.25 | 42 | 6,386 | - | - | 7 | - | 0.889 | ENTRY IGNITION:kr1stw |
+| 14 | BOMBANANA! | +3.25 | 74 | 3,387 | - | - | 19 | - | 0.9855 | ENTRY IGNITION:gssspotted |
+| 15 | ARK: Survival Ascended | +3.25 | 60 | 4,379 | - | - | 96 | - | 0.4887 | ENTRY IGNITION:gtimetv |
 
 ## Ignition alerts
 
@@ -30,28 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Slots | lacy | 20,816 | 15,396 | 99% | 21 |
-| Super Mario Maker 2 | moonmoon | 14,426 | 13,951 | 97% | 23 |
-| CLeM | valkyrae | 12,984 | 8,274 | 100% | 32 |
-| Pokémon Mystery Dungeon: Rescue Team DX | shinjifromjapanxd | 6,983 | 4,560 | 100% | 51 |
-| Street Fighter 6 | wenlobong | 5,985 | 3,921 | 72% | 44 |
-| Genshin Impact | zy0xxx | 5,609 | 3,368 | 71% | 48 |
-| Grim Dawn | gronkhtv | 3,595 | 1,725 | 100% | 99 |
+| Five Hearts Under One Roof 2 | indegnasen0706 | 23,309 | 17,400 | 100% | 23 |
+| Super Smash Bros. Ultimate | yuyuta0702 | 10,364 | 10,312 | 85% | 28 |
+| Abyssal Lapidary | ironmouse | 10,473 | 8,293 | 70% | 31 |
+| Drink the Ocean | bonjwa | 9,573 | 6,449 | 100% | 41 |
+| Peel the Earth | rumathra | 6,512 | 6,349 | 100% | 43 |
+| Unfit | kr1stw | 8,728 | 5,677 | 89% | 42 |
+| Zombies Aren't Real | mobilmobil | 6,074 | 5,280 | 100% | 55 |
+| Mega Man 3 | blusewilly_retry | 4,419 | 4,419 | 100% | 59 |
+| Super Mario Odyssey | huebi | 3,826 | 3,826 | 98% | 68 |
+| Just Dance: Decades of Hits | bebahan | 3,519 | 3,519 | 97% | 70 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 2.971 | Escape from Tarkov | 166,398 | 56,010 |
-| 0.252 | Drunken Goddess Reflux | 3,728 | 14,784 |
-| 0.242 | Overwatch | 13,144 | 54,296 |
-| 0.235 | Dead by Daylight | 12,773 | 54,395 |
-| 0.23 | Grand Theft Auto V | 13,858 | 60,169 |
-| 0.025 | Dota 2 | 19,649 | 770,898 |
-| 0.022 | Delta Force | 1,667 | 77,360 |
-| 0.017 | Slay the Spire II | 2,091 | 125,283 |
-| 0.011 | Counter-Strike | 14,793 | 1,311,202 |
-| 0.009 | PUBG: BATTLEGROUNDS | 8,101 | 882,601 |
+| 2.026 | Escape from Tarkov | 113,472 | 56,010 |
+| 0.592 | Grand Theft Auto V | 35,644 | 60,169 |
+| 0.416 | Zenless Zone Zero | 3,393 | 8,153 |
+| 0.405 | Street Fighter 6 | 11,597 | 28,618 |
+| 0.255 | EA Sports FC 27 | 17,120 | 67,191 |
+| 0.044 | Rust | 5,120 | 117,648 |
+| 0.044 | Rainbow Six Siege | 4,477 | 101,092 |
+| 0.043 | ROB RUN | 16,028 | 375,325 |
+| 0.043 | Counter-Strike | 56,549 | 1,311,202 |
+| 0.005 | PUBG: BATTLEGROUNDS | 4,580 | 882,601 |
 
 ---
 
