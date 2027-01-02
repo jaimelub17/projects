@@ -1,27 +1,27 @@
 # Breakout Watch
 
-Generated from snapshot `2027-01-02T13` (UTC). History: 88 snapshots spanning 765h.
-Reference windows: short = `2027-01-02T06`, day = `2027-01-01T16`.
+Generated from snapshot `2027-01-02T19` (UTC). History: 89 snapshots spanning 771h.
+Reference windows: short = `2027-01-02T13`, day = `2027-01-01T16`.
 
 ## Leaderboard (momentum score v0.1)
 
 | # | game | score | rank | viewers | Δ6h | Δ24h | channels | chΔ6h | top1 share | flags |
 |---|------|-------|------|---------|-----|------|----------|-------|-----------|-------|
-| 1 | Pogostuck: Rage With Your Friends | +6.23 | 19 | 19,348 | - | +449% | 17 | - | 0.7091 | ENTRY |
-| 2 | Abyssal Lapidary | +6.22 | 31 | 11,893 | +264% | +198% | 28 | -12% | 0.6973 | IGNITION:ironmouse |
-| 3 | Mir Tankov | +5.10 | 38 | 6,884 | +121% | +11% | 100 | +156% | 0.2451 | BREADTH IGNITION:c1ymba_mt |
-| 4 | Hearthstone | +3.82 | 29 | 12,074 | +116% | -13% | 99 | +48% | 0.2058 | IGNITION:jeefhs,qq7925168 |
-| 5 | Delta Force | +3.80 | 57 | 4,847 | +191% | +78% | 100 | +1% | 0.2315 |  |
-| 6 | World of Tanks | +3.52 | 26 | 13,983 | +412% | -44% | 100 | +22% | 0.2688 | IGNITION:dezgamez |
-| 7 | Dub Night Live | +3.42 | 46 | 5,422 | +185% | +20% | 100 | +45% | 0.2506 |  |
-| 8 | Counter-Strike | +3.25 | 4 | 56,549 | +282% | +52% | 99 | -1% | 0.0995 |  |
-| 9 | Peel the Earth | +3.25 | 43 | 6,352 | - | - | 4 | - | 0.9995 | ENTRY IGNITION:rumathra |
-| 10 | Just Dance: Decades of Hits | +3.25 | 70 | 3,632 | - | - | 4 | - | 0.9689 | ENTRY IGNITION:bebahan |
-| 11 | Super Smash Bros. Ultimate | +3.25 | 28 | 12,171 | - | - | 43 | - | 0.8473 | ENTRY IGNITION:yuyuta0702 |
-| 12 | Drink the Ocean | +3.25 | 41 | 6,465 | - | - | 4 | - | 0.9975 | ENTRY IGNITION:bonjwa |
-| 13 | Unfit | +3.25 | 42 | 6,386 | - | - | 7 | - | 0.889 | ENTRY IGNITION:kr1stw |
-| 14 | BOMBANANA! | +3.25 | 74 | 3,387 | - | - | 19 | - | 0.9855 | ENTRY IGNITION:gssspotted |
-| 15 | ARK: Survival Ascended | +3.25 | 60 | 4,379 | - | - | 96 | - | 0.4887 | ENTRY IGNITION:gtimetv |
+| 1 | ELDEN RING | +9.34 | 9 | 58,337 | +1551% | +859% | 97 | -3% | 0.9267 |  |
+| 2 | Hogwarts Legacy | +5.52 | 26 | 16,583 | +437% | +198% | 100 | +2% | 0.1577 |  |
+| 3 | Knight Online | +5.43 | 48 | 8,789 | +203% | +158% | 99 | +77% | 0.3388 |  |
+| 4 | MARVEL Contest of Champions | +5.01 | 72 | 5,079 | +34% | +85% | 25 | +39% | 0.5036 | BREADTH IGNITION:anabanana,mc0cnoob |
+| 5 | Virtual Casino | +4.19 | 54 | 6,702 | +162% | +75% | 24 | +50% | 0.2786 |  |
+| 6 | Call of Duty: Warzone | +4.18 | 30 | 13,529 | +137% | +73% | 96 | -4% | 0.2054 | IGNITION:repaz,camy |
+| 7 | Rainbow Six Siege | +4.02 | 35 | 9,608 | +115% | +116% | 99 | -1% | 0.2161 | IGNITION:mingo |
+| 8 | Minecraft | +3.97 | 6 | 51,981 | +213% | +274% | 98 | +1% | 0.3719 |  |
+| 9 | Pogostuck: Rage With Your Friends | +3.84 | 31 | 16,881 | -13% | +379% | 7 | -59% | 0.7111 | IGNITION:batora324,mago2dgod |
+| 10 | Marvel Rivals | +3.47 | 24 | 15,265 | +61% | +42% | 100 | +5% | 0.2519 | IGNITION:necros,kingsman265_twitch |
+| 11 | Call of Duty: Modern Warfare 4 | +3.40 | 42 | 7,469 | +192% | +73% | 99 | +2% | 0.1299 |  |
+| 12 | SONIC PICO PARK | +3.25 | 29 | 17,014 | - | - | 2 | - | 0.9999 | ENTRY IGNITION:joe_bartolozzi |
+| 13 | osu! | +3.25 | 88 | 3,842 | - | - | 92 | - | 0.8277 | ENTRY IGNITION:ivaxaosu |
+| 14 | A Game About Chopping Trees | +3.25 | 83 | 3,849 | - | - | 4 | - | 0.994 | ENTRY IGNITION:insym |
+| 15 | Uncharted 4: A Thief's End | +3.25 | 45 | 9,128 | - | - | 16 | - | 0.9959 | ENTRY IGNITION:valkyrae |
 
 ## Ignition alerts
 
@@ -30,31 +30,31 @@ Big-reach streamers currently dominating a game outside the top 20 — the
 
 | game | streamer | their max reach | viewers now | share of game | game rank |
 |------|----------|----------------|-------------|--------------|-----------|
-| Five Hearts Under One Roof 2 | indegnasen0706 | 23,309 | 17,400 | 100% | 23 |
-| Super Smash Bros. Ultimate | yuyuta0702 | 10,364 | 10,312 | 85% | 28 |
-| Abyssal Lapidary | ironmouse | 10,473 | 8,293 | 70% | 31 |
-| Drink the Ocean | bonjwa | 9,573 | 6,449 | 100% | 41 |
-| Peel the Earth | rumathra | 6,512 | 6,349 | 100% | 43 |
-| Unfit | kr1stw | 8,728 | 5,677 | 89% | 42 |
-| Zombies Aren't Real | mobilmobil | 6,074 | 5,280 | 100% | 55 |
-| Mega Man 3 | blusewilly_retry | 4,419 | 4,419 | 100% | 59 |
-| Super Mario Odyssey | huebi | 3,826 | 3,826 | 98% | 68 |
-| Just Dance: Decades of Hits | bebahan | 3,519 | 3,519 | 97% | 70 |
+| SONIC PICO PARK | joe_bartolozzi | 33,820 | 17,013 | 100% | 29 |
+| Pogostuck: Rage With Your Friends | batora324 | 15,464 | 12,004 | 71% | 31 |
+| Uncharted 4: A Thief's End | valkyrae | 12,984 | 9,091 | 100% | 45 |
+| RESIDENT EVIL 7 biohazard | distortion2 | 9,709 | 7,782 | 96% | 50 |
+| The Witcher 3: Wild Hunt | elajjaz | 10,082 | 7,458 | 82% | 46 |
+| PAWN SHIFT | knekro | 7,737 | 6,876 | 100% | 53 |
+| DARK SOULS III | missmikkaa | 6,490 | 5,271 | 86% | 61 |
+| Dark Souls: Remastered | bonjwa | 9,573 | 4,631 | 86% | 66 |
+| The Backrooms: Threshold | zentreya | 4,699 | 4,418 | 87% | 71 |
+| Am I Nima | laink | 4,687 | 3,963 | 100% | 81 |
 
 ## Watched vs played (Twitch viewers ÷ Steam daily peak)
 
 | ratio | game | twitch viewers | steam peak |
 |-------|------|----------------|------------|
-| 2.026 | Escape from Tarkov | 113,472 | 56,010 |
-| 0.592 | Grand Theft Auto V | 35,644 | 60,169 |
-| 0.416 | Zenless Zone Zero | 3,393 | 8,153 |
-| 0.405 | Street Fighter 6 | 11,597 | 28,618 |
-| 0.255 | EA Sports FC 27 | 17,120 | 67,191 |
-| 0.044 | Rust | 5,120 | 117,648 |
-| 0.044 | Rainbow Six Siege | 4,477 | 101,092 |
-| 0.043 | ROB RUN | 16,028 | 375,325 |
-| 0.043 | Counter-Strike | 56,549 | 1,311,202 |
-| 0.005 | PUBG: BATTLEGROUNDS | 4,580 | 882,601 |
+| 2.817 | Escape from Tarkov | 157,774 | 56,010 |
+| 1.237 | ELDEN RING | 58,337 | 47,149 |
+| 0.541 | Hogwarts Legacy | 16,583 | 30,652 |
+| 0.513 | Grand Theft Auto V | 30,847 | 60,169 |
+| 0.362 | EA Sports FC 27 | 24,304 | 67,191 |
+| 0.048 | Geometry Dash | 2,707 | 56,451 |
+| 0.043 | Rust | 5,115 | 117,648 |
+| 0.035 | Warframe | 2,590 | 74,464 |
+| 0.035 | Dota 2 | 27,088 | 770,898 |
+| 0.006 | PUBG: BATTLEGROUNDS | 5,102 | 882,601 |
 
 ---
 
